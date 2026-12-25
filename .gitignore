@@ -1,0 +1,21 @@
+# Données (1,4 Go, jeux tiers Roboflow / Kaggle / Hugging Face) : non publiées, voir README section 3
+data/*
+# ... sauf 3 petits fichiers dérivés (1,3 Mo) : notebook et vérification du gel sur un clone
+!data/caracteres_synthetiques.npz
+!data/caracteres_reels_hf_validation.npz
+!data/caracteres_reels_hf_test.npz
+# Anciens modèles de caractères (version 1), gardés en local seulement (README section 8.4)
+models/caracteres_v1/
+# Plaques rognées à annoter / vérifier (extraites des jeux de données, dont le test marocain)
+results/a_annoter/
+results/a_verifier_hf_test/
+# Python, Jupyter, environnements
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Divers
+*.zip
+*.tmp
+.vscode/
