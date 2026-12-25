@@ -1,0 +1,50 @@
+[
+ {
+  "part": 0.0,
+  "C": 10,
+  "synth_test": 0.9597,
+  "val_toutes_classes": 0.8365,
+  "val_latines": 0.8794,
+  "val_1": 0.505,
+  "val_4": 0.812,
+  "1->ar_A": 262,
+  "4->Z": 22,
+  "s": 11.8
+ },
+ {
+  "part": 0.2,
+  "C": 10,
+  "synth_test": 0.962,
+  "val_toutes_classes": 0.8264,
+  "val_latines": 0.8861,
+  "val_1": 0.528,
+  "val_4": 0.661,
+  "1->ar_A": 279,
+  "4->Z": 20,
+  "s": 15.7
+ },
+ {
+  "part": 0.333,
+  "C": 10,
+  "synth_test": 0.9628,
+  "val_toutes_classes": 0.8733,
+  "val_latines": 0.9024,
+  "val_1": 0.744,
+  "val_4": 0.792,
+  "1->ar_A": 114,
+  "4->Z": 15,
+  "s": 17.4
+ },
+ {
+  "part": 0.5,
+  "C": 10,
+  "synth_test": 0.9674,
+  "val_toutes_classes": 0.8571,
+  "val_latines": 0.8935,
+  "val_1": 0.642,
+  "val_4": 0.745,
+  "1->ar_A": 163,
+  "4->Z": 21,
+  "s": 15.3
+ }
+]

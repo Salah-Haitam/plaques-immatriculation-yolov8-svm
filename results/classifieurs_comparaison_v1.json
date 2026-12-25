@@ -1,0 +1,92 @@
+{
+ "synthetique": [
+  {
+   "modele": "K-NN",
+   "descripteur": "pixels",
+   "reglage": {
+    "n_neighbors": 1,
+    "weights": "uniform"
+   },
+   "precision_cv_train": 0.9242,
+   "precision": 0.931,
+   "ms_par_caractere": 1.486
+  },
+  {
+   "modele": "SVM",
+   "descripteur": "pixels",
+   "reglage": {
+    "C": 10
+   },
+   "precision_cv_train": 0.9643,
+   "precision": 0.9729,
+   "ms_par_caractere": 0.43
+  },
+  {
+   "modele": "K-NN",
+   "descripteur": "hog",
+   "reglage": {
+    "n_neighbors": 5,
+    "weights": "distance"
+   },
+   "precision_cv_train": 0.9384,
+   "precision": 0.9504,
+   "ms_par_caractere": 0.111
+  },
+  {
+   "modele": "SVM",
+   "descripteur": "hog",
+   "reglage": {
+    "C": 10
+   },
+   "precision_cv_train": 0.9603,
+   "precision": 0.9597,
+   "ms_par_caractere": 0.479
+  }
+ ],
+ "reels_hf_validation": [
+  {
+   "modele": "K-NN",
+   "descripteur": "pixels",
+   "reglage": {
+    "n_neighbors": 1,
+    "weights": "uniform"
+   },
+   "precision_cv_train": 0.9242,
+   "precision": 0.7169,
+   "ms_par_caractere": 0.083
+  },
+  {
+   "modele": "SVM",
+   "descripteur": "pixels",
+   "reglage": {
+    "C": 10
+   },
+   "precision_cv_train": 0.9643,
+   "precision": 0.7949,
+   "ms_par_caractere": 0.37
+  },
+  {
+   "modele": "K-NN",
+   "descripteur": "hog",
+   "reglage": {
+    "n_neighbors": 5,
+    "weights": "distance"
+   },
+   "precision_cv_train": 0.9384,
+   "precision": 0.7325,
+   "ms_par_caractere": 0.065
+  },
+  {
+   "modele": "SVM",
+   "descripteur": "hog",
+   "reglage": {
+    "C": 10
+   },
+   "precision_cv_train": 0.9603,
+   "precision": 0.8365,
+   "ms_par_caractere": 0.423
+  }
+ ],
+ "n_reels": 3267,
+ "n_plaques_reelles": 407
+}

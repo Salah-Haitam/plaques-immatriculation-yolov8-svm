@@ -1,0 +1,100 @@
+[
+ {
+  "config": "base",
+  "exactes": 0.1943,
+  "vn1_exactes": 0.4474,
+  "CER": 0.5164,
+  "gardee": "référence"
+ },
+ {
+  "config": "A1 rotation, image agrandie",
+  "exactes": 0.1561,
+  "vn1_exactes": 0.3579,
+  "CER": 0.5437,
+  "gardee": "non"
+ },
+ {
+  "config": "A2 bande vide",
+  "exactes": 0.1943,
+  "vn1_exactes": 0.4474,
+  "CER": 0.5147,
+  "gardee": "oui"
+ },
+ {
+  "config": "A1 rotation agrandie + A2",
+  "exactes": 0.1561,
+  "vn1_exactes": 0.3579,
+  "CER": 0.5409,
+  "gardee": "non"
+ },
+ {
+  "config": "B cadre",
+  "exactes": 0.1861,
+  "vn1_exactes": 0.4281,
+  "CER": 0.5205,
+  "gardee": "non"
+ },
+ {
+  "config": "C cassés (1re version, sans protection des barres)",
+  "exactes": 0.1956,
+  "vn1_exactes": 0.4509,
+  "CER": 0.5127,
+  "gardee": "remplacée"
+ },
+ {
+  "config": "A + B + C (1re versions)",
+  "exactes": 0.1466,
+  "vn1_exactes": 0.3368,
+  "CER": 0.5446,
+  "gardee": "non"
+ },
+ {
+  "config": "A1 rotation sans agrandir",
+  "exactes": 0.1663,
+  "vn1_exactes": 0.386,
+  "CER": 0.5252,
+  "gardee": "non"
+ },
+ {
+  "config": "A1 rotation si meilleur score",
+  "exactes": 0.1704,
+  "vn1_exactes": 0.3895,
+  "CER": 0.5252,
+  "gardee": "non"
+ },
+ {
+  "config": "C cassés (barres protégées)",
+  "exactes": 0.1956,
+  "vn1_exactes": 0.4509,
+  "CER": 0.5127,
+  "gardee": "oui"
+ },
+ {
+  "config": "A1 cisaillement",
+  "exactes": 0.197,
+  "vn1_exactes": 0.4509,
+  "CER": 0.5128,
+  "gardee": "oui"
+ },
+ {
+  "config": "A1 cisaillement si meilleur score",
+  "exactes": 0.197,
+  "vn1_exactes": 0.4491,
+  "CER": 0.5193,
+  "gardee": "non"
+ },
+ {
+  "config": "B 2e essai",
+  "exactes": 0.1936,
+  "vn1_exactes": 0.4456,
+  "CER": 0.5169,
+  "gardee": "non"
+ },
+ {
+  "config": "A1 cisaillement + A2 + C (retenue)",
+  "exactes": 0.1984,
+  "vn1_exactes": 0.4544,
+  "CER": 0.5051,
+  "gardee": "retenue"
+ }
+]

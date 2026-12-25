@@ -1,0 +1,726 @@
+{
+ "bilan": {
+  "|": {
+   "écarté « trop petit »": 15,
+   "gardé, bonne place": 7,
+   "aucune tache (trait absent de l'image binaire, ou collé à un voisin)": 5,
+   "gardé, lu « 1 » (plaque typée Latine)": 5,
+   "écarté « barre fine » → remis en « | »": 3,
+   "gardé, lu « J » (plaque typée Latine)": 2,
+   "gardé, lu « D » (plaque typée Latine)": 1,
+   "gardé, lu « A » (plaque typée Latine)": 1,
+   "gardé, lu « P » (plaque typée Latine)": 1,
+   "gardé, lu « S » (plaque typée Latine)": 1,
+   "gardé, lu « 9 » (plaque typée Latine)": 1,
+   "gardé, lu « I » (plaque typée Latine)": 1,
+   "écarté « barre fine » → perdu (plaque typée Latine)": 1
+  },
+  "1": {
+   "gardé, bonne place": 14,
+   "écarté « trop petit »": 3,
+   "aucune tache (trait absent de l'image binaire, ou collé à un voisin)": 1,
+   "gardé, lu « ar_A »": 1
+  },
+  "ar_A": {
+   "aucune tache (trait absent de l'image binaire, ou collé à un voisin)": 2,
+   "gardé, bonne place": 2,
+   "gardé, lu « 1 » (plaque typée Latine)": 1,
+   "gardé, lu « I » (plaque typée Latine)": 1,
+   "gardé, lu « 9 » (plaque typée Latine)": 1,
+   "écarté « trop petit »": 1
+  }
+ },
+ "mesures_taches_ecartees": {
+  "|": [
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 5.0
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.42,
+    "hauteur/chiffres": 12.0
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 0.13
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.67,
+    "hauteur/chiffres": 0.11
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.67,
+    "hauteur/chiffres": 0.17
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 0.11
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 0.2
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.25,
+    "hauteur/chiffres": 0.09
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.67,
+    "hauteur/chiffres": 0.14
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 0.15
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.5,
+    "hauteur/chiffres": 0.1
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.67,
+    "hauteur/chiffres": 0.09
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.2,
+    "hauteur/chiffres": 0.26
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.5,
+    "hauteur/chiffres": 0.19
+   },
+   {
+    "raison": "barre séparatrice",
+    "largeur/hauteur": 0.09,
+    "hauteur/chiffres": 1.11
+   },
+   {
+    "raison": "barre séparatrice",
+    "largeur/hauteur": 0.1,
+    "hauteur/chiffres": 0.87
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.09,
+    "hauteur/chiffres": 0.47
+   },
+   {
+    "raison": "barre séparatrice",
+    "largeur/hauteur": 0.07,
+    "hauteur/chiffres": 0.65
+   },
+   {
+    "raison": "barre séparatrice",
+    "largeur/hauteur": 0.07,
+    "hauteur/chiffres": 0.93
+   }
+  ],
+  "1": [
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.5,
+    "hauteur/chiffres": 0.23
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 1.0,
+    "hauteur/chiffres": 0.2
+   },
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.5,
+    "hauteur/chiffres": 0.3
+   }
+  ],
+  "ar_A": [
+   {
+    "raison": "trop petit",
+    "largeur/hauteur": 0.23,
+    "hauteur/chiffres": 0.55
+   }
+  ]
+ },
+ "details": [
+  {
+   "image": "ma_20200614_131921_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "A61EEJD",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « D » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_131921_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "A61EEJD",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « A » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_131924_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_131924_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_131928_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "EN7446",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_131928_contrast.jpg",
+   "annote": "68254|H|6",
+   "lu": "EN7446",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_131947_contrast.jpg",
+   "annote": "82141|D|6",
+   "lu": "82141J6",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_131947_contrast.jpg",
+   "annote": "82141|D|6",
+   "lu": "82141J6",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_131947_contrast.jpg",
+   "annote": "82141|D|6",
+   "lu": "82141J6",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « J » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_131947_contrast.jpg",
+   "annote": "82141|D|6",
+   "lu": "82141J6",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_132000_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "EFIL",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_132000_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "EFIL",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_132000_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "EFIL",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_132001_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "PEE",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_132001_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "PEE",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « P » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_132001_contrast.jpg",
+   "annote": "46756|B|1",
+   "lu": "PEE",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161347-0-_contrast.jpg",
+   "annote": "67566|H|6",
+   "lu": "675SS4",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « S » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161347-0-_contrast.jpg",
+   "annote": "67566|H|6",
+   "lu": "675SS4",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161354_contrast.jpg",
+   "annote": "26008|A|2",
+   "lu": "2600811",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161354_contrast.jpg",
+   "annote": "26008|A|2",
+   "lu": "2600811",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161354_contrast.jpg",
+   "annote": "26008|A|2",
+   "lu": "2600811",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161518_contrast.jpg",
+   "annote": "70426|B|8",
+   "lu": "7D6149",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161518_contrast.jpg",
+   "annote": "70426|B|8",
+   "lu": "7D6149",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 9 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161522_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "107117Z",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_161522_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "107117Z",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_161522_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "107117Z",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_161522_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "107117Z",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_161522_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "107117Z",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161550_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "10JIJ",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_161550_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "10JIJ",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161550_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "10JIJ",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161550_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "10JIJ",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "gardé, lu « I » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161550_contrast.jpg",
+   "annote": "1071|A|72",
+   "lu": "10JIJ",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161557_contrast.jpg",
+   "annote": "28209|A|61",
+   "lu": "2N491961",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161557_contrast.jpg",
+   "annote": "28209|A|61",
+   "lu": "2N491961",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "gardé, lu « 9 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161557_contrast.jpg",
+   "annote": "28209|A|61",
+   "lu": "2N491961",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161557_contrast.jpg",
+   "annote": "28209|A|61",
+   "lu": "2N491961",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_161606_contrast.jpg",
+   "annote": "31067|W|6",
+   "lu": "1NINN17JFI",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_161606_contrast.jpg",
+   "annote": "31067|W|6",
+   "lu": "1NINN17JFI",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « J » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_161606_contrast.jpg",
+   "annote": "31067|W|6",
+   "lu": "1NINN17JFI",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161953_contrast.jpg",
+   "annote": "28800|B|8",
+   "lu": "ZFI6",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200614_161953_contrast.jpg",
+   "annote": "28800|B|8",
+   "lu": "ZFI6",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « I » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200614_162641b_contrast.jpg",
+   "annote": "27069|A|18",
+   "lu": "027089",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_162641b_contrast.jpg",
+   "annote": "27069|A|18",
+   "lu": "027089",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_162641b_contrast.jpg",
+   "annote": "27069|A|18",
+   "lu": "027089",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_162641b_contrast.jpg",
+   "annote": "27069|A|18",
+   "lu": "027089",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_190254b_contrast.jpg",
+   "annote": "58445|H|1",
+   "lu": "58445|H|1",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "écarté « barre fine » → remis en « | »"
+  },
+  {
+   "image": "ma_20200614_190254b_contrast.jpg",
+   "annote": "58445|H|1",
+   "lu": "58445|H|1",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190254b_contrast.jpg",
+   "annote": "58445|H|1",
+   "lu": "58445|H|1",
+   "type": "Maroc normale",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190921b_contrast.jpg",
+   "annote": "30028|W|6",
+   "lu": "028|W|6",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190921b_contrast.jpg",
+   "annote": "30028|W|6",
+   "lu": "028|W|6",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190927-0-b_contrast.jpg",
+   "annote": "91815|B|6",
+   "lu": "3A815|B|6",
+   "type": "Maroc normale",
+   "trait": "1",
+   "cas": "gardé, lu « ar_A »"
+  },
+  {
+   "image": "ma_20200614_190927-0-b_contrast.jpg",
+   "annote": "91815|B|6",
+   "lu": "3A815|B|6",
+   "type": "Maroc normale",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190927-0-b_contrast.jpg",
+   "annote": "91815|B|6",
+   "lu": "3A815|B|6",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_190927-0-b_contrast.jpg",
+   "annote": "91815|B|6",
+   "lu": "3A815|B|6",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200614_204507-0-b_contrast.jpg",
+   "annote": "35987|W|6",
+   "lu": "I916",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "aucune tache (trait absent de l'image binaire, ou collé à un voisin)"
+  },
+  {
+   "image": "ma_20200614_204507-0-b_contrast.jpg",
+   "annote": "35987|W|6",
+   "lu": "I916",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "gardé, lu « 1 » (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « barre fine » → perdu (plaque typée Latine)"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "ar_A",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "|",
+   "cas": "écarté « trop petit »"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200617_193945b_contrast.jpg",
+   "annote": "50616|A|11",
+   "lu": "SU81611",
+   "type": "Latine",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_094711b_contrast.jpg",
+   "annote": "76138|A|72",
+   "lu": "76138|A|72",
+   "type": "Maroc normale",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_094711b_contrast.jpg",
+   "annote": "76138|A|72",
+   "lu": "76138|A|72",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_094711b_contrast.jpg",
+   "annote": "76138|A|72",
+   "lu": "76138|A|72",
+   "type": "Maroc normale",
+   "trait": "ar_A",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_094711b_contrast.jpg",
+   "annote": "76138|A|72",
+   "lu": "76138|A|72",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_095520b_contrast.jpg",
+   "annote": "45278|A|10",
+   "lu": "45278|A|10",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "écarté « barre fine » → remis en « | »"
+  },
+  {
+   "image": "ma_20200618_095520b_contrast.jpg",
+   "annote": "45278|A|10",
+   "lu": "45278|A|10",
+   "type": "Maroc normale",
+   "trait": "ar_A",
+   "cas": "gardé, bonne place"
+  },
+  {
+   "image": "ma_20200618_095520b_contrast.jpg",
+   "annote": "45278|A|10",
+   "lu": "45278|A|10",
+   "type": "Maroc normale",
+   "trait": "|",
+   "cas": "écarté « barre fine » → remis en « | »"
+  },
+  {
+   "image": "ma_20200618_095520b_contrast.jpg",
+   "annote": "45278|A|10",
+   "lu": "45278|A|10",
+   "type": "Maroc normale",
+   "trait": "1",
+   "cas": "gardé, bonne place"
+  }
+ ]
+}

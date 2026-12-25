@@ -1,0 +1,45 @@
+{
+ "plaques_lisibles": 24,
+ "correctes": [
+  "#1 609008WW",
+  "#18 58445|H|1",
+  "#23 76138|A|72",
+  "#24 45278|A|10"
+ ],
+ "echecs_par_cause": {
+  "1. lettre bien découpée, mais type « Latine » ou lettre mal lue (barres non trouvées) — corrigeable par la structure": [
+   "#5 82141|D|6 (د lu J)",
+   "#11 1071|A|72 (barres trop pâles)",
+   "#20 91815|B|6 (1 lu أ dans les chiffres)"
+  ],
+  "2. plaque sombre, floue ou très penchée : plusieurs caractères perdus": [
+   "#2 68254|H|6",
+   "#3 68254|H|6",
+   "#4 68254|H|6",
+   "#6 46756|B|1",
+   "#7 46756|B|1",
+   "#15 31067|W|6",
+   "#16 28800|B|8",
+   "#12 1071|A|72 (floue)"
+  ],
+  "3. caractère perdu au bout de la plaque (zone sombre)": [
+   "#8 67566|H|6 (le 6 de la région)",
+   "#9 26008|A|2 (le 2 de la région)",
+   "#19 30028|W|6 (le 3 et le 0 du début)"
+  ],
+  "4. caractères collés entre eux ou à un autre texte": [
+   "#10 70426|B|8 (ب collé au texte du bas)",
+   "#13 28209|A|61",
+   "#21 35987|W|6 (5 chiffres en une seule tache)"
+  ],
+  "5. WW coupé en W + V + V": [
+   "#14 573470WW"
+  ],
+  "6. trop petite / cachée": [
+   "#17 27069|A|18 (44 px)"
+  ],
+  "7. chiffre cassé (0 lu U)": [
+   "#22 50616|A|11"
+  ]
+ }
+}

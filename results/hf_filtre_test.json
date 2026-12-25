@@ -1,0 +1,35 @@
+{
+  "split": "test",
+  "plaques_total": 902,
+  "images_total": 882,
+  "plaques_gardees": 733,
+  "plaques_retirees": 169,
+  "raisons": {
+    "trop court (< 4 caractères)": 163,
+    "trop long (> 10 caractères)": 6
+  },
+  "exemples_retires": {
+    "trop court (< 4 caractères)": [
+      "2.59",
+      "***",
+      "ZE",
+      "2.88",
+      "-",
+      "SR",
+      "EE",
+      "8.88",
+      "8.8",
+      "***",
+      "0.29",
+      "B"
+    ],
+    "trop long (> 10 caractères)": [
+      "CASH DISPLAY",
+      "AMOUNT SALAD",
+      "TAX 21:52:0768",
+      "SOLD QUALITY",
+      "FMH12BG7237",
+      "SALESTRY WITH RECEIPT FOR ANY FOR ANY WITH WITH WITH WITH WITH WITH"
+    ]
+  }
+}

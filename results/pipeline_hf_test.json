@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-25 15:26:57",
+ "gel": "2026-12-25 15:24:17",
+ "toutes": {
+  "plaques": 733,
+  "exactes_nb": 153,
+  "exactes": 0.2087,
+  "exactes_IC95": [
+   0.1809,
+   0.2396
+  ],
+  "CER": 0.4956,
+  "CER_IC95": [
+   0.4639,
+   0.5264
+  ],
+  "causes": {
+   "mauvaise segmentation": 358,
+   "caractère mal lu": 159,
+   "correcte": 153,
+   "non détectée": 48,
+   "trop petite (< 30 px)": 15
+  }
+ },
+ "format vietnamien, 1 ligne": {
+  "plaques": 291,
+  "exactes_nb": 140,
+  "exactes": 0.4811,
+  "exactes_IC95": [
+   0.4243,
+   0.5384
+  ],
+  "CER": 0.1394,
+  "CER_IC95": [
+   0.1175,
+   0.1644
+  ],
+  "causes": {
+   "mauvaise segmentation": 74,
+   "correcte": 140,
+   "caractère mal lu": 72,
+   "non détectée": 5
+  }
+ },
+ "1 ligne": {
+  "plaques": 481,
+  "exactes_nb": 147,
+  "exactes": 0.3056,
+  "exactes_IC95": [
+   0.2661,
+   0.3482
+  ],
+  "CER": 0.3273,
+  "CER_IC95": [
+   0.2953,
+   0.3603
+  ],
+  "causes": {
+   "mauvaise segmentation": 173,
+   "caractère mal lu": 120,
+   "correcte": 147,
+   "non détectée": 31,
+   "trop petite (< 30 px)": 10
+  }
+ },
+ "2 lignes": {
+  "plaques": 252,
+  "exactes_nb": 6,
+  "exactes": 0.0238,
+  "exactes_IC95": [
+   0.011,
+   0.051
+  ],
+  "CER": 0.9298,
+  "CER_IC95": [
+   0.8777,
+   0.983
+  ],
+  "causes": {
+   "mauvaise segmentation": 185,
+   "non détectée": 17,
+   "caractère mal lu": 39,
+   "correcte": 6,
+   "trop petite (< 30 px)": 5
+  }
+ },
+ "verifiees_texte_corrige": {
+  "plaques": 82,
+  "exactes_nb": 24,
+  "exactes": 0.2927,
+  "exactes_IC95": [
+   0.2053,
+   0.3987
+  ],
+  "CER": 0.3281,
+  "CER_IC95": [
+   0.2539,
+   0.418
+  ],
+  "causes": {
+   "mauvaise segmentation": 34,
+   "correcte": 24,
+   "caractère mal lu": 21,
+   "non détectée": 3
+  }
+ },
+ "verifiees_texte_hf_d_origine": {
+  "plaques": 82,
+  "exactes_nb": 21,
+  "exactes": 0.2561,
+  "exactes_IC95": [
+   0.174,
+   0.36
+  ],
+  "CER": 0.4131,
+  "CER_IC95": [
+   0.319,
+   0.5209
+  ],
+  "causes": {
+   "mauvaise segmentation": 38,
+   "correcte": 21,
+   "caractère mal lu": 20,
+   "non détectée": 3
+  }
+ },
+ "verification_bilan": {
+  "non vérifiée": 2,
+  "juste": 49,
+  "faux": 33,
+  "illisible": 16
+ },
+ "types_lus": {
+  "Latine": 666,
+  "non détectée": 61,
+  "Maroc normale": 6
+ },
+ "latines_prises_pour_marocaines": {
+  "normales": 6,
+  "WW": 0,
+  "lues": 672
+ },
+ "detectees": {
+  "nb": 672,
+  "sur": 733,
+  "IC95": [
+   0.8945,
+   0.9347
+  ]
+ },
+ "duree_par_image_ms": {
+  "moyenne": 44.9,
+  "mediane": 44.5,
+  "p95": 64.5,
+  "max": 275.0,
+  "images": 719
+ },
+ "duree_totale_s": 34
+}

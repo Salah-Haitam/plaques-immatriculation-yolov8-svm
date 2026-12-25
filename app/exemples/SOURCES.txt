@@ -1,0 +1,7 @@
+Images d'exemple pour la page Démo du dashboard (aucune image de test) :
+- hf_validation_1.jpg, hf_validation_2.jpg, hf_validation_3.jpg : base Hugging Face, split VALIDATION (image_id 1620, 1705, 1589).
+- maroc_train_2.jpg, maroc_train_3.jpg : base marocaine Roboflow (naima-el-menani, licence CC BY 4.0), split TRAIN
+  (ma_20200614_151741_contrast.jpg, ma_20200614_151657_contrast.jpg).
+- maroc_validation_1.jpg : même base marocaine, split VALIDATION (ma_20200614_131939_contrast.jpg), plaque WW « 609008 WW »
+  annotée par le binôme et lue exactement par la chaîne figée. Elle remplace maroc_train_1.jpg (ma_20200614_162337_contrast.jpg),
+  dont la plaque 557330 WW était lue 57930 WW.

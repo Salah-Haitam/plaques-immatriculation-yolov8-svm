@@ -1,0 +1,113 @@
+{
+ "reference": {
+  "photos_exactes": 9,
+  "photos": 60,
+  "CER_photos": 0.5263,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1657,
+   "CER": 0.5013
+  },
+  "hf_exactes": 291,
+  "hf_n": 1467,
+  "hf_latin_en_maroc_normale": 15,
+  "hf_latin_en_ww": 0,
+  "hf_lues": 1343,
+  "types_maroc": {
+   "Maroc provisoire (WW)": 6,
+   "Latine": 43,
+   "Maroc normale": 11
+  },
+  "causes": {
+   "correcte": 9,
+   "caractère mal lu": 16,
+   "mauvaise segmentation": 35
+  },
+  "temps_ms": 69.5
+ },
+ "candidat": {
+  "photos_exactes": 10,
+  "photos": 60,
+  "CER_photos": 0.5126,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1752,
+   "CER": 0.4941
+  },
+  "hf_exactes": 291,
+  "hf_n": 1467,
+  "hf_latin_en_maroc_normale": 15,
+  "hf_latin_en_ww": 2,
+  "hf_lues": 1343,
+  "types_maroc": {
+   "Maroc provisoire (WW)": 8,
+   "Latine": 41,
+   "Maroc normale": 11
+  },
+  "causes": {
+   "correcte": 10,
+   "caractère mal lu": 17,
+   "mauvaise segmentation": 33
+  },
+  "temps_ms": 43.2
+ },
+ "conditions": [
+  true,
+  true,
+  true
+ ],
+ "traits": {
+  "reference": {
+   "|": {
+    "annotes": 99,
+    "lu autre caractère": 28,
+    "perdu": 38,
+    "lu « 1 »": 13,
+    "bonne place": 18,
+    "lu « ar_A »": 2
+   },
+   "1": {
+    "lu en trop": 8,
+    "annotes": 41,
+    "bonne place": 28,
+    "lu autre caractère": 6,
+    "perdu": 5,
+    "lu « ar_A »": 2
+   },
+   "ar_A": {
+    "annotes": 20,
+    "perdu": 9,
+    "lu autre caractère": 5,
+    "lu « 1 »": 1,
+    "bonne place": 5
+   }
+  },
+  "candidat": {
+   "|": {
+    "annotes": 99,
+    "lu autre caractère": 28,
+    "perdu": 38,
+    "lu « 1 »": 13,
+    "bonne place": 18,
+    "lu « ar_A »": 2
+   },
+   "1": {
+    "lu en trop": 9,
+    "annotes": 41,
+    "bonne place": 28,
+    "lu autre caractère": 6,
+    "perdu": 5,
+    "lu « ar_A »": 2
+   },
+   "ar_A": {
+    "annotes": 20,
+    "perdu": 9,
+    "lu autre caractère": 5,
+    "lu « 1 »": 1,
+    "bonne place": 5
+   }
+  }
+ }
+}

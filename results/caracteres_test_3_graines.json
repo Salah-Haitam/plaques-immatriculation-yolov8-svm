@@ -1,0 +1,195 @@
+{
+ "caracteres": 1658,
+ "graines": [
+  42,
+  1,
+  2
+ ],
+ "par_graine": [
+  {
+   "seed": 42,
+   "modele": "K-NN pixels",
+   "reglage": {
+    "n_neighbors": 1,
+    "weights": "uniform"
+   },
+   "synth_test": 0.9248,
+   "test_toutes": 0.769,
+   "test_latines": 0.769
+  },
+  {
+   "seed": 42,
+   "modele": "SVM pixels",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9682,
+   "test_toutes": 0.8341,
+   "test_latines": 0.8432
+  },
+  {
+   "seed": 42,
+   "modele": "K-NN hog",
+   "reglage": {
+    "n_neighbors": 7,
+    "weights": "distance"
+   },
+   "synth_test": 0.9403,
+   "test_toutes": 0.7774,
+   "test_latines": 0.8191
+  },
+  {
+   "seed": 42,
+   "modele": "SVM hog",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9628,
+   "test_toutes": 0.8715,
+   "test_latines": 0.9035
+  },
+  {
+   "seed": 1,
+   "modele": "K-NN pixels",
+   "reglage": {
+    "n_neighbors": 1,
+    "weights": "uniform"
+   },
+   "synth_test": 0.9279,
+   "test_toutes": 0.7165,
+   "test_latines": 0.7165
+  },
+  {
+   "seed": 1,
+   "modele": "SVM pixels",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9636,
+   "test_toutes": 0.8172,
+   "test_latines": 0.8329
+  },
+  {
+   "seed": 1,
+   "modele": "K-NN hog",
+   "reglage": {
+    "n_neighbors": 7,
+    "weights": "distance"
+   },
+   "synth_test": 0.9403,
+   "test_toutes": 0.7738,
+   "test_latines": 0.8034
+  },
+  {
+   "seed": 1,
+   "modele": "SVM hog",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9628,
+   "test_toutes": 0.8595,
+   "test_latines": 0.8993
+  },
+  {
+   "seed": 2,
+   "modele": "K-NN pixels",
+   "reglage": {
+    "n_neighbors": 3,
+    "weights": "distance"
+   },
+   "synth_test": 0.9295,
+   "test_toutes": 0.7805,
+   "test_latines": 0.7919
+  },
+  {
+   "seed": 2,
+   "modele": "SVM pixels",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9667,
+   "test_toutes": 0.8269,
+   "test_latines": 0.8426
+  },
+  {
+   "seed": 2,
+   "modele": "K-NN hog",
+   "reglage": {
+    "n_neighbors": 3,
+    "weights": "distance"
+   },
+   "synth_test": 0.9333,
+   "test_toutes": 0.7835,
+   "test_latines": 0.8088
+  },
+  {
+   "seed": 2,
+   "modele": "SVM hog",
+   "reglage": {
+    "C": 10
+   },
+   "synth_test": 0.9636,
+   "test_toutes": 0.8486,
+   "test_latines": 0.9059
+  }
+ ],
+ "resume": {
+  "K-NN hog": {
+   "synth_test": {
+    "moyenne": 0.938,
+    "ecart_type": 0.004
+   },
+   "test_toutes": {
+    "moyenne": 0.7782,
+    "ecart_type": 0.0049
+   },
+   "test_latines": {
+    "moyenne": 0.8104,
+    "ecart_type": 0.008
+   }
+  },
+  "K-NN pixels": {
+   "synth_test": {
+    "moyenne": 0.9274,
+    "ecart_type": 0.0024
+   },
+   "test_toutes": {
+    "moyenne": 0.7553,
+    "ecart_type": 0.0341
+   },
+   "test_latines": {
+    "moyenne": 0.7591,
+    "ecart_type": 0.0387
+   }
+  },
+  "SVM hog": {
+   "synth_test": {
+    "moyenne": 0.9631,
+    "ecart_type": 0.0005
+   },
+   "test_toutes": {
+    "moyenne": 0.8599,
+    "ecart_type": 0.0115
+   },
+   "test_latines": {
+    "moyenne": 0.9029,
+    "ecart_type": 0.0033
+   }
+  },
+  "SVM pixels": {
+   "synth_test": {
+    "moyenne": 0.9662,
+    "ecart_type": 0.0023
+   },
+   "test_toutes": {
+    "moyenne": 0.8261,
+    "ecart_type": 0.0085
+   },
+   "test_latines": {
+    "moyenne": 0.8396,
+    "ecart_type": 0.0058
+   }
+  }
+ },
+ "note": "Jeu de vrais caractères du test HF découpé en phase 3 (1658 caractères, 207 plaques)."
+}

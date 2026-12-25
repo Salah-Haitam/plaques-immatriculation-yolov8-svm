@@ -1,0 +1,1031 @@
+{
+ "date": "2026-12-25 15:28:34",
+ "gel": "2026-12-25 15:24:17",
+ "images": 53,
+ "detectees": {
+  "nb": 52,
+  "sur": 53,
+  "IC95": [
+   0.9006,
+   0.9967
+  ]
+ },
+ "types_lus": {
+  "Maroc normale": 16,
+  "Latine": 36,
+  "non détectée": 1
+ },
+ "duree_par_image_ms": {
+  "moyenne": 78.4,
+  "mediane": 74.6
+ },
+ "lectures": [
+  {
+   "image": "ma_20200614_130931_contrast.jpg",
+   "largeur_px": 111,
+   "iou": 0.85,
+   "detectee": true,
+   "vraie_boite": [
+    270,
+    115,
+    382,
+    146
+   ],
+   "texte_lu": "75A12AB|8",
+   "affichage": "75A12AB | 8",
+   "type": "Maroc normale",
+   "lu_normalise": "75A12AB8",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_130942-0-_contrast.jpg",
+   "largeur_px": 84,
+   "iou": 0.636,
+   "detectee": true,
+   "vraie_boite": [
+    366,
+    60,
+    451,
+    80
+   ],
+   "texte_lu": "3204011156",
+   "affichage": "3204011156",
+   "type": "Latine",
+   "lu_normalise": "3204011156",
+   "nb_caracteres": 10,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_130942_contrast.jpg",
+   "largeur_px": 82,
+   "iou": 0.763,
+   "detectee": true,
+   "vraie_boite": [
+    312,
+    66,
+    394,
+    82
+   ],
+   "texte_lu": "4WIB",
+   "affichage": "4WIB",
+   "type": "Latine",
+   "lu_normalise": "4WIB",
+   "nb_caracteres": 4,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_130944_contrast.jpg",
+   "largeur_px": 161,
+   "iou": 0.859,
+   "detectee": true,
+   "vraie_boite": [
+    244,
+    95,
+    406,
+    140
+   ],
+   "texte_lu": "8840AA|56",
+   "affichage": "8840AA | 56",
+   "type": "Maroc normale",
+   "lu_normalise": "8840AA56",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_130954_contrast.jpg",
+   "largeur_px": 391,
+   "iou": 0.0,
+   "detectee": false,
+   "vraie_boite": [
+    0,
+    309,
+    391,
+    603
+   ],
+   "texte_lu": "",
+   "affichage": "",
+   "type": "",
+   "lu_normalise": "",
+   "nb_caracteres": 0,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131002_contrast.jpg",
+   "largeur_px": 82,
+   "iou": 0.882,
+   "detectee": true,
+   "vraie_boite": [
+    221,
+    124,
+    303,
+    144
+   ],
+   "texte_lu": "870048",
+   "affichage": "870048",
+   "type": "Latine",
+   "lu_normalise": "870048",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131003_contrast.jpg",
+   "largeur_px": 112,
+   "iou": 0.652,
+   "detectee": true,
+   "vraie_boite": [
+    80,
+    111,
+    192,
+    129
+   ],
+   "texte_lu": "870048",
+   "affichage": "870048",
+   "type": "Latine",
+   "lu_normalise": "870048",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131013_contrast.jpg",
+   "largeur_px": 174,
+   "iou": 0.77,
+   "detectee": true,
+   "vraie_boite": [
+    255,
+    153,
+    429,
+    200
+   ],
+   "texte_lu": "",
+   "affichage": "",
+   "type": "Latine",
+   "lu_normalise": "",
+   "nb_caracteres": 0,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131017_contrast.jpg",
+   "largeur_px": 70,
+   "iou": 0.642,
+   "detectee": true,
+   "vraie_boite": [
+    375,
+    78,
+    445,
+    93
+   ],
+   "texte_lu": "1F84U",
+   "affichage": "1F84U",
+   "type": "Latine",
+   "lu_normalise": "1F84U",
+   "nb_caracteres": 5,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131022_contrast.jpg",
+   "largeur_px": 108,
+   "iou": 0.683,
+   "detectee": true,
+   "vraie_boite": [
+    249,
+    102,
+    357,
+    122
+   ],
+   "texte_lu": "227703",
+   "affichage": "227703",
+   "type": "Latine",
+   "lu_normalise": "227703",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131024_contrast.jpg",
+   "largeur_px": 193,
+   "iou": 0.871,
+   "detectee": true,
+   "vraie_boite": [
+    264,
+    204,
+    457,
+    253
+   ],
+   "texte_lu": "247709",
+   "affichage": "247709",
+   "type": "Latine",
+   "lu_normalise": "247709",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131041_contrast.jpg",
+   "largeur_px": 148,
+   "iou": 0.846,
+   "detectee": true,
+   "vraie_boite": [
+    149,
+    104,
+    297,
+    144
+   ],
+   "texte_lu": "50|A|4",
+   "affichage": "50 | أ | 4",
+   "type": "Maroc normale",
+   "lu_normalise": "50A4",
+   "nb_caracteres": 4,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131042_contrast.jpg",
+   "largeur_px": 172,
+   "iou": 0.879,
+   "detectee": true,
+   "vraie_boite": [
+    97,
+    169,
+    268,
+    227
+   ],
+   "texte_lu": "5|A",
+   "affichage": "5 | أ",
+   "type": "Maroc normale",
+   "lu_normalise": "5A",
+   "nb_caracteres": 2,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131059_contrast.jpg",
+   "largeur_px": 420,
+   "iou": 0.876,
+   "detectee": true,
+   "vraie_boite": [
+    109,
+    274,
+    529,
+    375
+   ],
+   "texte_lu": "",
+   "affichage": "",
+   "type": "Latine",
+   "lu_normalise": "",
+   "nb_caracteres": 0,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131102_contrast.jpg",
+   "largeur_px": 140,
+   "iou": 0.797,
+   "detectee": true,
+   "vraie_boite": [
+    169,
+    225,
+    309,
+    272
+   ],
+   "texte_lu": "41|A71",
+   "affichage": "41 | A71",
+   "type": "Maroc normale",
+   "lu_normalise": "41A71",
+   "nb_caracteres": 5,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131103_contrast.jpg",
+   "largeur_px": 148,
+   "iou": 0.75,
+   "detectee": true,
+   "vraie_boite": [
+    133,
+    210,
+    282,
+    256
+   ],
+   "texte_lu": "BII",
+   "affichage": "BII",
+   "type": "Latine",
+   "lu_normalise": "BII",
+   "nb_caracteres": 3,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131108-0-_contrast.jpg",
+   "largeur_px": 252,
+   "iou": 0.813,
+   "detectee": true,
+   "vraie_boite": [
+    332,
+    156,
+    583,
+    200
+   ],
+   "texte_lu": "73995|B",
+   "affichage": "73995 | ب",
+   "type": "Maroc normale",
+   "lu_normalise": "73995B",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131108_contrast.jpg",
+   "largeur_px": 150,
+   "iou": 0.822,
+   "detectee": true,
+   "vraie_boite": [
+    267,
+    182,
+    417,
+    216
+   ],
+   "texte_lu": "399914",
+   "affichage": "399914",
+   "type": "Latine",
+   "lu_normalise": "399914",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131111_contrast.jpg",
+   "largeur_px": 142,
+   "iou": 0.643,
+   "detectee": true,
+   "vraie_boite": [
+    261,
+    158,
+    403,
+    181
+   ],
+   "texte_lu": "19849|A|72",
+   "affichage": "19849 | أ | 72",
+   "type": "Maroc normale",
+   "lu_normalise": "19849A72",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131119_contrast.jpg",
+   "largeur_px": 282,
+   "iou": 0.799,
+   "detectee": true,
+   "vraie_boite": [
+    231,
+    188,
+    514,
+    234
+   ],
+   "texte_lu": "1083|A11",
+   "affichage": "1083 | A11",
+   "type": "Maroc normale",
+   "lu_normalise": "1083A11",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131122_contrast.jpg",
+   "largeur_px": 154,
+   "iou": 0.83,
+   "detectee": true,
+   "vraie_boite": [
+    157,
+    169,
+    311,
+    201
+   ],
+   "texte_lu": "33820|A|14",
+   "affichage": "33820 | أ | 14",
+   "type": "Maroc normale",
+   "lu_normalise": "33820A14",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131123_contrast.jpg",
+   "largeur_px": 194,
+   "iou": 0.964,
+   "detectee": true,
+   "vraie_boite": [
+    113,
+    152,
+    307,
+    214
+   ],
+   "texte_lu": "33820|A|14",
+   "affichage": "33820 | أ | 14",
+   "type": "Maroc normale",
+   "lu_normalise": "33820A14",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131141_contrast.jpg",
+   "largeur_px": 83,
+   "iou": 0.778,
+   "detectee": true,
+   "vraie_boite": [
+    252,
+    80,
+    336,
+    101
+   ],
+   "texte_lu": "F44YPQ9",
+   "affichage": "F44YPQ9",
+   "type": "Latine",
+   "lu_normalise": "F44YPQ9",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131153_contrast.jpg",
+   "largeur_px": 126,
+   "iou": 0.917,
+   "detectee": true,
+   "vraie_boite": [
+    175,
+    180,
+    301,
+    213
+   ],
+   "texte_lu": "SW3110",
+   "affichage": "SW3110",
+   "type": "Latine",
+   "lu_normalise": "SW3110",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131157_contrast.jpg",
+   "largeur_px": 108,
+   "iou": 0.788,
+   "detectee": true,
+   "vraie_boite": [
+    258,
+    129,
+    366,
+    155
+   ],
+   "texte_lu": "110",
+   "affichage": "110",
+   "type": "Latine",
+   "lu_normalise": "110",
+   "nb_caracteres": 3,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131158_contrast.jpg",
+   "largeur_px": 140,
+   "iou": 0.772,
+   "detectee": true,
+   "vraie_boite": [
+    258,
+    178,
+    398,
+    217
+   ],
+   "texte_lu": "W",
+   "affichage": "W",
+   "type": "Maroc normale",
+   "lu_normalise": "W",
+   "nb_caracteres": 1,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131204-0-_contrast.jpg",
+   "largeur_px": 145,
+   "iou": 0.77,
+   "detectee": true,
+   "vraie_boite": [
+    180,
+    183,
+    324,
+    241
+   ],
+   "texte_lu": "Z11N031116",
+   "affichage": "Z11N031116",
+   "type": "Latine",
+   "lu_normalise": "Z11N031116",
+   "nb_caracteres": 10,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131204_contrast.jpg",
+   "largeur_px": 137,
+   "iou": 0.752,
+   "detectee": true,
+   "vraie_boite": [
+    158,
+    158,
+    294,
+    194
+   ],
+   "texte_lu": "30N0311518",
+   "affichage": "30N0311518",
+   "type": "Latine",
+   "lu_normalise": "30N0311518",
+   "nb_caracteres": 10,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131206_contrast.jpg",
+   "largeur_px": 290,
+   "iou": 0.873,
+   "detectee": true,
+   "vraie_boite": [
+    124,
+    247,
+    414,
+    342
+   ],
+   "texte_lu": "9IIN09111",
+   "affichage": "9IIN09111",
+   "type": "Latine",
+   "lu_normalise": "9IIN09111",
+   "nb_caracteres": 9,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131211-0-_contrast.jpg",
+   "largeur_px": 406,
+   "iou": 0.795,
+   "detectee": true,
+   "vraie_boite": [
+    74,
+    347,
+    480,
+    450
+   ],
+   "texte_lu": "4EA7",
+   "affichage": "4EA7",
+   "type": "Latine",
+   "lu_normalise": "4EA7",
+   "nb_caracteres": 4,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131211_contrast.jpg",
+   "largeur_px": 294,
+   "iou": 0.79,
+   "detectee": true,
+   "vraie_boite": [
+    318,
+    184,
+    612,
+    285
+   ],
+   "texte_lu": "622474",
+   "affichage": "622474",
+   "type": "Latine",
+   "lu_normalise": "622474",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131215_contrast.jpg",
+   "largeur_px": 234,
+   "iou": 0.906,
+   "detectee": true,
+   "vraie_boite": [
+    12,
+    158,
+    245,
+    277
+   ],
+   "texte_lu": "",
+   "affichage": "",
+   "type": "Latine",
+   "lu_normalise": "",
+   "nb_caracteres": 0,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131221_contrast.jpg",
+   "largeur_px": 137,
+   "iou": 0.653,
+   "detectee": true,
+   "vraie_boite": [
+    246,
+    108,
+    383,
+    127
+   ],
+   "texte_lu": "3346D",
+   "affichage": "3346D",
+   "type": "Latine",
+   "lu_normalise": "3346D",
+   "nb_caracteres": 5,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131222_contrast.jpg",
+   "largeur_px": 186,
+   "iou": 0.737,
+   "detectee": true,
+   "vraie_boite": [
+    312,
+    128,
+    499,
+    164
+   ],
+   "texte_lu": "33464",
+   "affichage": "33464",
+   "type": "Latine",
+   "lu_normalise": "33464",
+   "nb_caracteres": 5,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_131226_contrast.jpg",
+   "largeur_px": 154,
+   "iou": 0.823,
+   "detectee": true,
+   "vraie_boite": [
+    242,
+    116,
+    396,
+    144
+   ],
+   "texte_lu": "76660|D|A",
+   "affichage": "76660 | د | أ",
+   "type": "Maroc normale",
+   "lu_normalise": "76660DA",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161630_contrast.jpg",
+   "largeur_px": 118,
+   "iou": 0.732,
+   "detectee": true,
+   "vraie_boite": [
+    404,
+    383,
+    523,
+    452
+   ],
+   "texte_lu": "A648|B|5",
+   "affichage": "A648 | ب | 5",
+   "type": "Maroc normale",
+   "lu_normalise": "A648B5",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161638_contrast.jpg",
+   "largeur_px": 65,
+   "iou": 0.664,
+   "detectee": true,
+   "vraie_boite": [
+    338,
+    83,
+    402,
+    103
+   ],
+   "texte_lu": "",
+   "affichage": "",
+   "type": "Latine",
+   "lu_normalise": "",
+   "nb_caracteres": 0,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161640_contrast.jpg",
+   "largeur_px": 145,
+   "iou": 0.789,
+   "detectee": true,
+   "vraie_boite": [
+    242,
+    86,
+    388,
+    110
+   ],
+   "texte_lu": "358148",
+   "affichage": "358148",
+   "type": "Latine",
+   "lu_normalise": "358148",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161650_contrast.jpg",
+   "largeur_px": 135,
+   "iou": 0.867,
+   "detectee": true,
+   "vraie_boite": [
+    286,
+    94,
+    420,
+    136
+   ],
+   "texte_lu": "2|DA8",
+   "affichage": "2 | DA8",
+   "type": "Maroc normale",
+   "lu_normalise": "2DA8",
+   "nb_caracteres": 4,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161713-0-_contrast.jpg",
+   "largeur_px": 143,
+   "iou": 0.824,
+   "detectee": true,
+   "vraie_boite": [
+    146,
+    190,
+    290,
+    218
+   ],
+   "texte_lu": "L73418",
+   "affichage": "L73418",
+   "type": "Latine",
+   "lu_normalise": "L73418",
+   "nb_caracteres": 6,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161713_contrast.jpg",
+   "largeur_px": 116,
+   "iou": 0.816,
+   "detectee": true,
+   "vraie_boite": [
+    191,
+    230,
+    308,
+    268
+   ],
+   "texte_lu": "7328",
+   "affichage": "7328",
+   "type": "Latine",
+   "lu_normalise": "7328",
+   "nb_caracteres": 4,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161722_contrast.jpg",
+   "largeur_px": 60,
+   "iou": 0.696,
+   "detectee": true,
+   "vraie_boite": [
+    228,
+    93,
+    288,
+    106
+   ],
+   "texte_lu": "Q9ESSAS",
+   "affichage": "Q9ESSAS",
+   "type": "Latine",
+   "lu_normalise": "Q9ESSAS",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161723_contrast.jpg",
+   "largeur_px": 66,
+   "iou": 0.909,
+   "detectee": true,
+   "vraie_boite": [
+    279,
+    90,
+    345,
+    109
+   ],
+   "texte_lu": "FIELEAN",
+   "affichage": "FIELEAN",
+   "type": "Latine",
+   "lu_normalise": "FIELEAN",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161724-0-_contrast.jpg",
+   "largeur_px": 134,
+   "iou": 0.882,
+   "detectee": true,
+   "vraie_boite": [
+    232,
+    82,
+    366,
+    133
+   ],
+   "texte_lu": "7226746",
+   "affichage": "7226746",
+   "type": "Latine",
+   "lu_normalise": "7226746",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161724_contrast.jpg",
+   "largeur_px": 114,
+   "iou": 0.717,
+   "detectee": true,
+   "vraie_boite": [
+    245,
+    85,
+    359,
+    118
+   ],
+   "texte_lu": "722S746",
+   "affichage": "722S746",
+   "type": "Latine",
+   "lu_normalise": "722S746",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161736_contrast.jpg",
+   "largeur_px": 95,
+   "iou": 0.67,
+   "detectee": true,
+   "vraie_boite": [
+    260,
+    178,
+    354,
+    219
+   ],
+   "texte_lu": "SS3AS",
+   "affichage": "SS3AS",
+   "type": "Latine",
+   "lu_normalise": "SS3AS",
+   "nb_caracteres": 5,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161742_contrast.jpg",
+   "largeur_px": 152,
+   "iou": 0.84,
+   "detectee": true,
+   "vraie_boite": [
+    346,
+    143,
+    498,
+    218
+   ],
+   "texte_lu": "IIIJI117",
+   "affichage": "IIIJI117",
+   "type": "Latine",
+   "lu_normalise": "IIIJI117",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161747-0-_contrast.jpg",
+   "largeur_px": 374,
+   "iou": 0.971,
+   "detectee": true,
+   "vraie_boite": [
+    9,
+    222,
+    383,
+    363
+   ],
+   "texte_lu": "S5RSEP14115",
+   "affichage": "S5RSEP14115",
+   "type": "Latine",
+   "lu_normalise": "S5RSEP14115",
+   "nb_caracteres": 11,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_161747_noise.jpg",
+   "largeur_px": 313,
+   "iou": 0.933,
+   "detectee": true,
+   "vraie_boite": [
+    60,
+    99,
+    372,
+    237
+   ],
+   "texte_lu": "4E184HSS",
+   "affichage": "4E184HSS",
+   "type": "Latine",
+   "lu_normalise": "4E184HSS",
+   "nb_caracteres": 8,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_204830b_contrast.jpg",
+   "largeur_px": 189,
+   "iou": 0.861,
+   "detectee": true,
+   "vraie_boite": [
+    176,
+    135,
+    365,
+    173
+   ],
+   "texte_lu": "215A91416",
+   "affichage": "215A91416",
+   "type": "Maroc normale",
+   "lu_normalise": "215A91416",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_204835b_contrast.jpg",
+   "largeur_px": 176,
+   "iou": 0.891,
+   "detectee": true,
+   "vraie_boite": [
+    93,
+    230,
+    270,
+    273
+   ],
+   "texte_lu": "110D8",
+   "affichage": "110D8",
+   "type": "Maroc normale",
+   "lu_normalise": "110D8",
+   "nb_caracteres": 5,
+   "S1": true,
+   "S2": false
+  },
+  {
+   "image": "ma_20200614_204846b_contrast.jpg",
+   "largeur_px": 200,
+   "iou": 0.896,
+   "detectee": true,
+   "vraie_boite": [
+    211,
+    194,
+    411,
+    276
+   ],
+   "texte_lu": "70733PB",
+   "affichage": "70733PB",
+   "type": "Latine",
+   "lu_normalise": "70733PB",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  },
+  {
+   "image": "ma_20200618_095443b_contrast.jpg",
+   "largeur_px": 124,
+   "iou": 0.831,
+   "detectee": true,
+   "vraie_boite": [
+    207,
+    243,
+    331,
+    268
+   ],
+   "texte_lu": "4683129",
+   "affichage": "4683129",
+   "type": "Latine",
+   "lu_normalise": "4683129",
+   "nb_caracteres": 7,
+   "S1": false,
+   "S2": false
+  }
+ ]
+}

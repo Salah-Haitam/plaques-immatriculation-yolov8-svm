@@ -1,0 +1,83 @@
+{
+ "methode": "Wilson 95 % sur k = round(moyenne sur 3 graines × n), n = nombre de vrais caractères",
+ "n": 1658,
+ "graines": [
+  42,
+  1,
+  2
+ ],
+ "modeles": {
+  "K-NN hog": {
+   "test_toutes": {
+    "moyenne": 0.7782,
+    "ecart_type_graines": 0.0049,
+    "IC95_wilson": [
+     0.7574,
+     0.7974
+    ]
+   },
+   "test_latines": {
+    "moyenne": 0.8104,
+    "ecart_type_graines": 0.008,
+    "IC95_wilson": [
+     0.791,
+     0.8287
+    ]
+   }
+  },
+  "K-NN pixels": {
+   "test_toutes": {
+    "moyenne": 0.7553,
+    "ecart_type_graines": 0.0341,
+    "IC95_wilson": [
+     0.7339,
+     0.7752
+    ]
+   },
+   "test_latines": {
+    "moyenne": 0.7591,
+    "ecart_type_graines": 0.0387,
+    "IC95_wilson": [
+     0.7382,
+     0.7793
+    ]
+   }
+  },
+  "SVM hog": {
+   "test_toutes": {
+    "moyenne": 0.8599,
+    "ecart_type_graines": 0.0115,
+    "IC95_wilson": [
+     0.8425,
+     0.8759
+    ]
+   },
+   "test_latines": {
+    "moyenne": 0.9029,
+    "ecart_type_graines": 0.0033,
+    "IC95_wilson": [
+     0.8877,
+     0.9162
+    ]
+   }
+  },
+  "SVM pixels": {
+   "test_toutes": {
+    "moyenne": 0.8261,
+    "ecart_type_graines": 0.0085,
+    "IC95_wilson": [
+     0.8073,
+     0.8438
+    ]
+   },
+   "test_latines": {
+    "moyenne": 0.8396,
+    "ecart_type_graines": 0.0058,
+    "IC95_wilson": [
+     0.8211,
+     0.8564
+    ]
+   }
+  }
+ }
+}

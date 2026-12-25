@@ -1,0 +1,70 @@
+{
+ "toutes": {
+  "plaques": 1467,
+  "exactes": 0.1984,
+  "exactes_sans_correction": 0.184,
+  "CER": 0.506,
+  "CER_sans_correction": 0.5068,
+  "causes": {
+   "correcte": 291,
+   "mauvaise segmentation": 733,
+   "caractère mal lu": 315,
+   "trop petite (< 30 px)": 31,
+   "non détectée": 97
+  }
+ },
+ "format vietnamien, 1 ligne": {
+  "plaques": 570,
+  "exactes": 0.4544,
+  "exactes_sans_correction": 0.4246,
+  "CER": 0.1514,
+  "CER_sans_correction": 0.1535,
+  "causes": {
+   "correcte": 259,
+   "caractère mal lu": 145,
+   "mauvaise segmentation": 162,
+   "non détectée": 4
+  }
+ },
+ "1 ligne": {
+  "plaques": 941,
+  "exactes": 0.2965,
+  "exactes_sans_correction": 0.2752,
+  "CER": 0.3425,
+  "CER_sans_correction": 0.3436,
+  "causes": {
+   "correcte": 279,
+   "caractère mal lu": 228,
+   "mauvaise segmentation": 361,
+   "non détectée": 58,
+   "trop petite (< 30 px)": 15
+  }
+ },
+ "2 lignes": {
+  "plaques": 526,
+  "exactes": 0.0228,
+  "exactes_sans_correction": 0.0209,
+  "CER": 0.9014,
+  "CER_sans_correction": 0.9014,
+  "causes": {
+   "mauvaise segmentation": 372,
+   "correcte": 12,
+   "trop petite (< 30 px)": 16,
+   "caractère mal lu": 87,
+   "non détectée": 39
+  }
+ },
+ "types_lus": {
+  "Latine": 1326,
+  "Maroc normale": 15,
+  "non détectée": 124,
+  "Maroc provisoire (WW)": 2
+ },
+ "duree_par_image_ms": {
+  "moyenne": 63.5,
+  "mediane": 55.8,
+  "max": 387.0,
+  "images": 1442
+ },
+ "chaine": "figée (S1 + S2)"
+}

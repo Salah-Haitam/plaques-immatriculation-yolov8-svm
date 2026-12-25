@@ -1,0 +1,246 @@
+{
+ "nb_classes": 43,
+ "noms_uniques": 43,
+ "paires": {
+  "A": {
+   "latine": "A",
+   "arabe": "ar_A",
+   "glyphe": "أ",
+   "unicode": "U+0623",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  },
+  "B": {
+   "latine": "B",
+   "arabe": "ar_B",
+   "glyphe": "ب",
+   "unicode": "U+0628",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  },
+  "D": {
+   "latine": "D",
+   "arabe": "ar_D",
+   "glyphe": "د",
+   "unicode": "U+062F",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  },
+  "H": {
+   "latine": "H",
+   "arabe": "ar_H",
+   "glyphe": "ﻫ",
+   "unicode": "U+FEEB",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  },
+  "W": {
+   "latine": "W",
+   "arabe": "ar_W",
+   "glyphe": "و",
+   "unicode": "U+0648",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  },
+  "T": {
+   "latine": "T",
+   "arabe": "ar_T",
+   "glyphe": "ط",
+   "unicode": "U+0637",
+   "latine_dans_CLASSES": true,
+   "arabe_dans_CLASSES": true,
+   "arabe_dans_CLASSES_LATINES": false,
+   "latine_dans_CLASSES_MAROC": false
+  }
+ },
+ "images_par_classe": {
+  "A": [
+   150,
+   150
+  ],
+  "B": [
+   150,
+   150
+  ],
+  "D": [
+   150,
+   150
+  ],
+  "H": [
+   150,
+   150
+  ],
+  "W": [
+   150,
+   150
+  ],
+  "T": [
+   150,
+   150
+  ]
+ },
+ "ecart_moyen_images": {
+  "A": 55.7,
+  "B": 73.7,
+  "D": 40.4,
+  "H": 51.1,
+  "W": 56.4,
+  "T": 56.7
+ },
+ "modeles": {
+  "svm_hog": {
+   "nb_classes_apprises": 43,
+   "toutes_presentes": true,
+   "confusions_test_synthetique": {
+    "A": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "B": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "D": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "H": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "W": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "T": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    }
+   }
+  },
+  "svm_pixels": {
+   "nb_classes_apprises": 43,
+   "toutes_presentes": true,
+   "confusions_test_synthetique": {
+    "A": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "B": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "D": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "H": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "W": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "T": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    }
+   }
+  },
+  "knn_hog": {
+   "nb_classes_apprises": 43,
+   "toutes_presentes": true,
+   "confusions_test_synthetique": {
+    "A": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "B": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "D": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "H": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "W": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "T": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    }
+   }
+  },
+  "knn_pixels": {
+   "nb_classes_apprises": 43,
+   "toutes_presentes": true,
+   "confusions_test_synthetique": {
+    "A": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "B": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "D": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "H": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "W": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    },
+    "T": {
+     "arabe_lu_latin": 0,
+     "latin_lu_arabe": 0,
+     "n_test": 30
+    }
+   }
+  }
+ }
+}

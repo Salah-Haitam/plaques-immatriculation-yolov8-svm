@@ -1,0 +1,16 @@
+{
+ "2 lignes : séparées, autre erreur": 288,
+ "morceau en trop de taille normale": 99,
+ "caractère manquant (pas de contour)": 84,
+ "2 lignes : lignes non séparées": 68,
+ "caractère écarté par un filtre (trop grand)": 54,
+ "texte HF douteux (aucun chiffre)": 51,
+ "caractères collés (boîte trop large)": 25,
+ "beaucoup de morceaux en trop (mots, logo, texture)": 20,
+ "caractère coupé en 2": 18,
+ "morceau en trop au bord (cadre, vis, bande)": 15,
+ "petit morceau en trop au milieu (tiret, point, saleté)": 14,
+ "rien trouvé": 1,
+ "caractère écarté par un filtre (trop petit)": 1,
+ "caractère écarté par un filtre (trop large)": 1
+}

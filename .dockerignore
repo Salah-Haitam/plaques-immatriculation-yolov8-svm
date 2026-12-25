@@ -1,0 +1,19 @@
+# Données : montées par docker-compose, jamais copiées dans l'image (1,4 Go)
+data/
+# Fichiers d'entraînement inutiles au dashboard
+models/yolo_runs/
+# ... sauf les courbes d'entraînement, affichées dans la page « Résultats »
+!models/yolo_runs/plaques_yolov8n/results.csv
+models/caracteres_v1/
+models/yolov8n.pt
+notebooks/
+**/__pycache__/
+**/*.pyc
+**/.ipynb_checkpoints/
+*.zip
+*.tmp
+.git/
+# Plaques rognées à annoter / vérifier (dont le test marocain) et figures d'exploration
+results/a_annoter/
+results/a_verifier_hf_test/
+results/exploration/

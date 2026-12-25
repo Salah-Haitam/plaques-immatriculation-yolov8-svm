@@ -1,0 +1,734 @@
+cause,classes_apres,classes_avant,detectee,deux_lignes_probable,distance,distance_sans_correction,ecart_S1,exacte,exacte_sans_correction,format_vn,image_id,indice,iou,largeur_px,lignes_caracteres,nb_caracteres,split,texte_lu,texte_sans_correction,type,vrai_texte
+mauvaise segmentation,F2BF7,F2BF7,True,False,6,6,,False,False,False,757,0,0.786,49,00000,5,test,F2BF7,F2BF7,Latine,TIF22261
+mauvaise segmentation,785,785,True,True,4,4,,False,False,False,614,0,0.818,100,111,3,test,785,785,Latine,MUR6785
+mauvaise segmentation,3831,3831,True,True,1,1,,False,False,False,872,0,0.797,79,1111,4,test,3831,3831,Latine,38731
+caractère mal lu,81132H7B,81I32H7B,True,False,5,5,,False,False,False,274,0,0.802,58,00000000,8,test,81132H7B,81I32H7B,Latine,81821870
+mauvaise segmentation,61IDU9881,61IDU9881,True,False,4,4,,False,False,True,395,0,0.671,60,000000000,9,test,61IDU9881,61IDU9881,Latine,51F69881
+correcte,51G49160,51G49160,True,False,0,0,,True,True,True,123,0,0.706,85,00000000,8,test,51G49160,51G49160,Latine,51G49160
+non détectée,,,False,True,4,4,,False,False,False,240,0,0.0,51,,0,test,,,,1708
+mauvaise segmentation,E61672,E6I672,True,True,4,4,,False,False,False,40,0,0.811,91,011111,6,test,E61672,E6I672,Latine,69892
+non détectée,,,False,False,5,5,,False,False,False,242,0,0.426,82,,0,test,,,,47281
+non détectée,,,False,True,5,5,,False,False,False,52,0,0.46,88,,0,test,,,,58250
+caractère mal lu,51F4461Z,51F4461Z,True,False,1,1,,False,False,True,841,0,0.751,104,00000000,8,test,51F4461Z,51F4461Z,Latine,51F44614
+mauvaise segmentation,0EIFIIFOD734,0E1FIIF0D734,True,False,11,12,,False,False,False,450,0,0.67,56,000000000000,12,test,0EIFIIFOD734,0E1FIIF0D734,Latine,SUBTOTALS
+caractère mal lu,51ABQ714,51A8Q714,True,False,2,1,,False,False,True,65,0,0.874,114,00000000,8,test,51ABQ714,51A8Q714,Latine,51A89714
+mauvaise segmentation,51A2FO6G8,51A2FO6G8,True,False,3,3,,False,False,True,458,0,0.798,102,000000000,9,test,51A2FO6G8,51A2FO6G8,Latine,51A25668
+non détectée,,,False,False,8,8,,False,False,False,550,0,0.0,57,,0,test,,,,GTA30001
+correcte,51G51332,51G51332,True,False,0,0,,True,True,True,551,0,0.809,109,00000000,8,test,51G51332,51G51332,Latine,51G51332
+mauvaise segmentation,7S093U1,7S093U1,True,True,5,5,,False,False,False,249,0,0.783,46,0000000,7,test,7S093U1,7S093U1,Latine,75992
+mauvaise segmentation,4,4,True,True,5,5,,False,False,False,877,0,0.75,48,0,1,test,4,4,Latine,KA7436
+mauvaise segmentation,SN41NSI,SN41NS1,True,True,8,8,,False,False,False,411,0,0.815,95,0000000,7,test,SN41NSI,SN41NS1,Latine,GIF27029
+non détectée,,,False,False,7,7,,False,False,False,845,0,0.0,32,,0,test,,,,BARTELL
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,590,0,0.892,110,00000000,8,test,51F07973,51F07973,Latine,51F07973
+non détectée,,,False,True,4,4,,False,False,False,510,0,0.4,62,,0,test,,,,5395
+mauvaise segmentation,51A7264,51A7264,True,False,2,2,,False,False,True,626,0,0.712,98,0000000,7,test,51A7264,51A7264,Latine,51A72444
+mauvaise segmentation,5120754,5120754,True,False,1,1,,False,False,True,191,0,0.664,130,0000000,7,test,5120754,5120754,Latine,51F20754
+mauvaise segmentation,66P151993,66P151993,True,True,6,6,,False,False,False,615,0,0.668,94,000011111,9,test,66P151993,66P151993,Latine,519919
+mauvaise segmentation,O7FM66,O7FM66,True,True,6,6,,False,False,False,630,0,0.828,86,111111,6,test,O7FM66,O7FM66,Latine,SIF35613
+mauvaise segmentation,5JLE,5JLE,True,True,7,7,,False,False,False,705,0,0.681,105,0000,4,test,5JLE,5JLE,Latine,5TA05227
+mauvaise segmentation,51FFO9011,51FFO9011,True,False,2,2,,False,False,True,696,0,0.763,114,000000000,9,test,51FFO9011,51FFO9011,Latine,51F59011
+mauvaise segmentation,65E10404X,65E10404X,True,True,6,6,,False,False,False,167,0,0.903,136,000011111,9,test,65E10404X,65E10404X,Latine,645214
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,312,0,0.822,104,00000000,8,test,51F07973,51F07973,Latine,51F07973
+correcte,51F61712,51F61712,True,False,0,0,,True,True,True,422,0,0.906,93,00000000,8,test,51F61712,51F61712,Latine,51F61712
+mauvaise segmentation,HBA6,H8A6,True,False,6,6,,False,False,False,340,0,0.646,41,0000,4,test,HBA6,H8A6,Latine,ON4415
+mauvaise segmentation,E4GLE,E4GLE,True,False,1,1,,False,False,False,824,0,0.816,103,00000,5,test,E4GLE,E4GLE,Latine,LE4GLE
+non détectée,,,False,False,7,7,,False,False,False,337,0,0.425,120,,0,test,,,,OF16159
+caractère mal lu,663Q7,663Q7,True,True,2,2,,False,False,False,586,0,0.856,75,11111,5,test,663Q7,663Q7,Latine,66887
+mauvaise segmentation,F4QI,F4QI,True,False,7,7,,False,False,False,843,0,0.757,53,0000,4,test,F4QI,F4QI,Latine,GTE26403
+correcte,PN52XLL,PN52XLL,True,False,0,0,,True,True,False,423,0,0.715,142,0000000,7,test,PN52XLL,PN52XLL,Latine,PN52XLL
+correcte,51F88270,51F88270,True,False,0,0,,True,True,True,42,0,0.788,133,00000000,8,test,51F88270,51F88270,Latine,51F88270
+non détectée,,,False,True,4,4,,False,False,False,775,0,0.0,259,,0,test,,,,879B
+mauvaise segmentation,19JHBRI,19JH8RI,True,False,9,9,,False,False,False,749,0,0.903,42,0000000,7,test,19JHBRI,19JH8RI,Latine,SUBSPORTED
+mauvaise segmentation,59S23Z9Z8,59S23Z9Z8,True,True,6,6,,False,False,False,854,0,0.742,89,000011111,9,test,59S23Z9Z8,59S23Z9Z8,Latine,82958
+non détectée,,,False,False,9,9,,False,False,False,525,0,0.0,304,,0,test,,,,CSURITI34
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,819,0,0.823,103,00000000,8,test,51F07973,51F07973,Latine,51F07973
+caractère mal lu,51496747,51496747,True,True,8,8,,False,False,False,710,0,0.849,108,00000000,8,test,51496747,51496747,Latine,STA20100
+mauvaise segmentation,4HPEQ,4HPEQ,True,False,7,7,,False,False,False,131,0,0.899,170,00000,5,test,4HPEQ,4HPEQ,Latine,MH208020
+caractère mal lu,51F747P6,51F747P6,True,False,4,4,,False,False,False,601,0,0.778,46,00000000,8,test,51F747P6,51F747P6,Latine,GTF74976
+mauvaise segmentation,LIN9INC01,L1N9INC01,True,False,5,4,,False,False,False,823,0,0.865,209,000000000,9,test,LIN9INC01,L1N9INC01,Latine,1291NG01
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,135,0,0.837,76,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,EJF,EJF,True,True,8,8,,False,False,False,360,0,0.807,74,000,3,test,EJF,EJF,Latine,51405227
+mauvaise segmentation,59P166480,59P166480,True,True,5,5,,False,False,False,470,0,0.654,95,000011111,9,test,59P166480,59P166480,Latine,66490
+mauvaise segmentation,51A744,51A744,True,False,2,2,,False,False,True,5,0,0.707,135,000000,6,test,51A744,51A744,Latine,51A72444
+caractère mal lu,1C49524,1C49524,True,False,2,2,,False,False,False,317,0,0.562,99,0000000,7,test,1C49524,1C49524,Latine,TG49524
+mauvaise segmentation,61E106403,61E106403,True,True,7,7,,False,False,False,9,0,0.959,47,000011111,9,test,61E106403,61E106403,Latine,SR03
+mauvaise segmentation,61AE77529,61AE77529,True,False,2,2,,False,False,True,504,0,0.834,93,000000000,9,test,61AE77529,61AE77529,Latine,51A77529
+mauvaise segmentation,4ZPIOJ1,4ZPI0J1,True,True,7,7,,False,False,False,128,0,0.883,76,0001111,7,test,4ZPIOJ1,4ZPI0J1,Latine,BEEF
+mauvaise segmentation,41,41,True,False,5,5,,False,False,False,840,0,0.776,55,00,2,test,41,41,Latine,TH4995
+caractère mal lu,FJOAQVOJ,FJ0AQV0J,True,False,7,7,,False,False,False,181,0,0.697,53,00000000,8,test,FJOAQVOJ,FJ0AQV0J,Latine,GSTASZRM
+mauvaise segmentation,8G9988,8G9988,True,False,2,2,,False,False,False,26,0,0.723,43,000000,6,test,8G9988,8G9988,Latine,86988
+mauvaise segmentation,1A22959,1A22959,True,False,1,1,,False,False,True,786,0,0.865,118,0000000,7,test,1A22959,1A22959,Latine,61A22959
+correcte,51F61712,51F61712,True,False,0,0,,True,True,True,235,0,0.698,112,00000000,8,test,51F61712,51F61712,Latine,51F61712
+caractère mal lu,51A561Z1,51A561Z1,True,False,2,2,,False,False,True,485,0,0.539,120,00000000,8,test,51A561Z1,51A561Z1,Latine,51A96141
+mauvaise segmentation,C6IAMIQR38,C6IAM1QR38,True,False,8,8,,False,False,False,477,0,0.759,51,0000000000,10,test,C6IAMIQR38,C6IAM1QR38,Latine,GTA39534
+correcte,51A01204,51A01204,True,False,0,0,,True,True,True,90,0,0.744,108,11111111,8,test,51A01204,51A01204,Latine,51A01204
+non détectée,,,False,True,7,7,,False,False,False,247,0,0.387,957,,0,test,,,,FABOLUS
+correcte,30E00090,30E00O90,True,False,0,1,,True,False,True,418,0,0.631,93,00000000,8,test,30E00090,30E00O90,Latine,30E00090
+mauvaise segmentation,51FJ16159,51FJ16159,True,False,1,1,,False,False,True,454,0,0.655,99,000000000,9,test,51FJ16159,51FJ16159,Latine,51F16159
+correcte,51A96141,51A9614I,True,False,0,1,,True,False,True,619,0,0.743,133,00000000,8,test,51A96141,51A9614I,Latine,51A96141
+mauvaise segmentation,94E719377,94E719377,True,True,8,8,,False,False,False,771,0,0.768,88,000011111,9,test,94E719377,94E719377,Latine,3959
+caractère mal lu,4F4I,4F4I,True,True,4,4,,False,False,False,726,0,0.829,99,0000,4,test,4F4I,4F4I,Latine,8288
+mauvaise segmentation,IIIO,III0,True,True,5,5,,False,False,False,44,0,0.733,81,1111,4,test,IIIO,III0,Latine,09999
+correcte,51F88270,51F8827O,True,False,0,1,,True,False,True,416,0,0.831,79,00000000,8,test,51F88270,51F8827O,Latine,51F88270
+caractère mal lu,57F76776,57F76776,True,False,2,2,,False,False,True,136,0,0.67,114,00000000,8,test,57F76776,57F76776,Latine,51F74776
+mauvaise segmentation,59813458Z,59B13458Z,True,True,6,7,,False,False,False,17,0,0.766,85,000011111,9,test,59813458Z,59B13458Z,Latine,85981
+caractère mal lu,57A96141,57A96141,True,False,1,1,,False,False,True,617,0,0.822,117,00000000,8,test,57A96141,57A96141,Latine,51A96141
+caractère mal lu,80NJ37618,80NJ37618,True,False,1,1,,False,False,False,792,0,0.725,92,000000000,9,test,80NJ37618,80NJ37618,Latine,80NG37618
+mauvaise segmentation,M,M,True,True,7,7,,False,False,False,49,0,0.762,84,0,1,test,M,M,Latine,SEADATE
+mauvaise segmentation,33142785,33I427B5,True,True,6,6,,False,False,False,682,0,0.873,171,00001111,8,test,33142785,33I427B5,Latine,8349
+mauvaise segmentation,LIL11NCE01,L1L11NCE01,True,False,6,5,,False,False,False,321,0,0.817,176,0000000000,10,test,LIL11NCE01,L1L11NCE01,Latine,1291NG01
+mauvaise segmentation,4,4,True,True,9,9,,False,False,False,402,0,0.864,97,0,1,test,4,4,Latine,SINGLEMZA
+mauvaise segmentation,KA2N50,KA2N50,True,False,4,4,,False,False,True,833,0,0.67,112,000000,6,test,KA2N50,KA2N50,Latine,29A23950
+correcte,51F35613,51F35613,True,False,0,0,,True,True,True,698,0,0.789,113,00000000,8,test,51F35613,51F35613,Latine,51F35613
+mauvaise segmentation,7JIL1754,7JIL1754,True,True,7,7,,False,False,False,220,0,0.737,94,00001111,8,test,7JIL1754,7JIL1754,Latine,7999
+mauvaise segmentation,YLAF,YLAF,True,False,3,3,,False,False,False,799,0,0.74,79,0000,4,test,YLAF,YLAF,Latine,VI2LAF
+mauvaise segmentation,97F71916,97F71916,True,True,5,5,,False,False,False,436,0,0.74,105,00001111,8,test,97F71916,97F71916,Latine,9919
+correcte,51A16598,51A16598,True,False,0,0,,True,True,True,784,0,0.847,120,00000000,8,test,51A16598,51A16598,Latine,51A16598
+mauvaise segmentation,9LIFIF701,9LIF1F70I,True,True,7,7,,False,False,False,566,0,0.806,227,000000111,9,test,9LIFIF701,9LIF1F70I,Latine,8709
+caractère mal lu,SMO5DFO,SMO5DFO,True,False,2,2,,False,False,False,711,0,0.795,70,0000000,7,test,SMO5DFO,SMO5DFO,Latine,RM05DFO
+caractère mal lu,8137012,B137012,True,False,1,0,,False,True,False,711,1,0.855,72,0000000,7,test,8137012,B137012,Latine,B137012
+caractère mal lu,SM11HIC,SM11HIC,True,False,1,1,,False,False,False,711,2,0.725,59,0000000,7,test,SM11HIC,SM11HIC,Latine,SM11HTC
+mauvaise segmentation,9V3U8,9V3U8,True,True,3,3,,False,False,False,849,0,0.747,73,01111,5,test,9V3U8,9V3U8,Latine,8388
+correcte,51A45974,51A45974,True,False,0,0,,True,True,True,718,0,0.627,94,00000000,8,test,51A45974,51A45974,Latine,51A45974
+mauvaise segmentation,E1144NR9Z,E1144NR9Z,True,True,8,8,,False,False,False,629,0,0.779,97,000000000,9,test,E1144NR9Z,E1144NR9Z,Latine,51651332
+caractère mal lu,51G51008,51G51008,True,False,1,1,,False,False,False,830,0,0.698,105,00000000,8,test,51G51008,51G51008,Latine,51051008
+correcte,51A69172,51A69172,True,False,0,0,,True,True,True,165,0,0.798,96,00000000,8,test,51A69172,51A69172,Latine,51A69172
+mauvaise segmentation,EFZ,EFZ,True,True,6,6,,False,False,False,675,0,0.686,69,111,3,test,EFZ,EFZ,Latine,BH5262
+non détectée,,,False,True,4,4,,False,False,False,675,1,0.0,43,,0,test,,,,7188
+mauvaise segmentation,1F324BH,1F324BH,True,False,3,3,,False,False,True,471,0,0.661,56,0000000,7,test,1F324BH,1F324BH,Latine,51F32488
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,198,0,0.891,90,00000000,8,test,51A05227,51A05227,Latine,51A05227
+mauvaise segmentation,5FIIR7Q,5F1IR7Q,True,False,5,5,,False,False,False,374,0,0.788,63,0000000,7,test,5FIIR7Q,5F1IR7Q,Latine,5TF08270
+caractère mal lu,5178,5178,True,True,2,2,,False,False,False,283,0,0.74,87,0000,4,test,5178,5178,Latine,5898
+caractère mal lu,51A96161,51A96161,True,False,1,1,,False,False,True,320,0,0.768,146,11111111,8,test,51A96161,51A96161,Latine,51A96141
+caractère mal lu,51F2ZZO3,51F2ZZO3,True,False,3,3,,False,False,True,493,0,0.858,127,00000000,8,test,51F2ZZO3,51F2ZZO3,Latine,51F24403
+correcte,51G25181,51G25181,True,False,0,0,,True,True,True,564,0,0.783,116,00000000,8,test,51G25181,51G25181,Latine,51G25181
+mauvaise segmentation,5IG4E4FUE,5IG4E4FUE,True,False,8,8,,False,False,False,138,0,0.826,46,000000000,9,test,5IG4E4FUE,5IG4E4FUE,Latine,SIF00609
+mauvaise segmentation,1G21670,1G21670,True,False,2,2,,False,False,False,701,0,0.741,80,0000000,7,test,1G21670,1G21670,Latine,51021670
+mauvaise segmentation,681108117,68I108117,True,True,5,5,,False,False,False,531,0,0.709,94,000011111,9,test,681108117,68I108117,Latine,068117
+mauvaise segmentation,14E5PIZEJNN,14E5P1ZEJNN,True,True,11,11,,False,False,False,352,0,0.886,113,00000001111,11,test,14E5PIZEJNN,14E5P1ZEJNN,Latine,GIF06532
+correcte,51F22261,51F22261,True,False,0,0,,True,True,True,486,0,0.824,94,00000000,8,test,51F22261,51F22261,Latine,51F22261
+correcte,51G51008,51G51008,True,False,0,0,,True,True,True,439,0,0.791,108,00000000,8,test,51G51008,51G51008,Latine,51G51008
+mauvaise segmentation,A71110,A71I10,True,False,3,4,,False,False,False,881,0,0.9,86,000000,6,test,A71110,A71I10,Latine,51A72110
+correcte,61A30001,61A30001,True,False,0,0,,True,True,True,874,0,0.65,127,00000000,8,test,61A30001,61A30001,Latine,61A30001
+non détectée,,,False,False,7,7,,False,False,False,572,0,0.0,42,,0,test,,,,8182823
+correcte,51F59011,51F59011,True,False,0,0,,True,True,True,357,0,0.598,154,00000000,8,test,51F59011,51F59011,Latine,51F59011
+mauvaise segmentation,5R3H47,5R3H47,True,True,4,4,,False,False,False,561,0,0.798,56,000000,6,test,5R3H47,5R3H47,Latine,5997
+caractère mal lu,KAIEO458,KA1EO458,True,False,2,2,,False,False,False,864,0,0.616,62,00000000,8,test,KAIEO458,KA1EO458,Latine,KA9E0458
+trop petite (< 30 px),,,False,False,6,6,,False,False,False,864,1,0.0,20,,0,test,,,,AMOUNT
+non détectée,,,False,True,7,7,,False,False,False,864,2,0.0,47,,0,test,,,,INVOICE
+mauvaise segmentation,74,74,True,True,8,8,,False,False,False,382,0,0.814,98,01,2,test,74,74,Latine,STA22529
+mauvaise segmentation,35EP22098J,35EP22098J,True,True,8,8,,False,False,False,748,0,0.92,138,0000011111,10,test,35EP22098J,35EP22098J,Latine,95PB
+mauvaise segmentation,547FJI9881,547FJI988I,True,False,4,5,,False,False,True,719,0,0.782,98,0000000000,10,test,547FJI9881,547FJI988I,Latine,51F59881
+correcte,51A90905,51A90905,True,False,0,0,,True,True,True,621,0,0.696,89,00000000,8,test,51A90905,51A90905,Latine,51A90905
+correcte,47A06546,47A06546,True,False,0,0,,True,True,True,157,0,0.768,111,00000000,8,test,47A06546,47A06546,Latine,47A06546
+mauvaise segmentation,60A208150,60A208I50,True,False,2,2,,False,False,True,598,0,0.798,114,000000000,9,test,60A208150,60A208I50,Latine,60A20880
+mauvaise segmentation,4,4,True,True,8,8,,False,False,False,602,0,0.768,95,0,1,test,4,4,Latine,SUNKSSON
+caractère mal lu,5IF86988,5IF86988,True,False,1,1,,False,False,True,876,0,0.845,138,00000000,8,test,5IF86988,5IF86988,Latine,51F86988
+mauvaise segmentation,U4100404,U4I00404,True,False,6,6,,False,False,False,498,0,0.808,49,00000000,8,test,U4100404,U4I00404,Latine,606000584
+caractère mal lu,51F63134,51F63I34,True,True,1,1,,False,False,True,314,0,0.82,104,00000000,8,test,51F63134,51F63I34,Latine,51F63034
+mauvaise segmentation,5317976,5317976,True,True,4,4,,False,False,False,618,0,0.856,62,0001111,7,test,5317976,5317976,Latine,7979
+caractère mal lu,51G47346,51G47346,True,False,1,1,,False,False,True,562,0,0.915,114,00000000,8,test,51G47346,51G47346,Latine,51G47340
+correcte,43A18650,43A18650,True,False,0,0,,True,True,True,107,0,0.913,104,00000000,8,test,43A18650,43A18650,Latine,43A18650
+correcte,29A51796,29A51796,True,False,0,0,,True,True,True,476,0,0.786,108,00000000,8,test,29A51796,29A51796,Latine,29A51796
+mauvaise segmentation,691807673,691B07673,True,True,8,8,,False,False,False,456,0,0.853,40,000011111,9,test,691807673,691B07673,Latine,02949
+mauvaise segmentation,0L004411,0L004411,True,False,3,3,,False,False,False,152,0,0.835,88,00000000,8,test,0L004411,0L004411,Latine,TOLD04411
+mauvaise segmentation,SNT4F4113,SNT4F4I13,True,True,6,6,,False,False,False,11,0,0.83,103,000000000,9,test,SNT4F4113,SNT4F4I13,Latine,SIR35613
+mauvaise segmentation,E4280,E4280,True,False,6,6,,False,False,False,812,0,0.79,48,00000,5,test,E4280,E4280,Latine,GST62B
+mauvaise segmentation,588IBJIJB,588IBJIJ8,True,False,7,7,,False,False,False,145,0,0.845,40,000000000,9,test,588IBJIJB,588IBJIJ8,Latine,GIFTING
+mauvaise segmentation,59JTI83013,59JT183013,True,True,6,6,,False,False,False,269,0,0.711,83,0000011111,10,test,59JTI83013,59JT183013,Latine,83913
+caractère mal lu,51F31178,51F31178,True,False,1,1,,False,False,True,814,0,0.873,77,00000000,8,test,51F31178,51F31178,Latine,51F31118
+caractère mal lu,51G51332,51G51332,True,False,1,1,,False,False,False,776,0,0.799,111,00000000,8,test,51G51332,51G51332,Latine,51051332
+correcte,52Y6490,52Y6490,True,False,0,0,,True,True,False,641,0,0.795,150,0000000,7,test,52Y6490,52Y6490,Latine,52Y6490
+mauvaise segmentation,97E1IZ079,97E1IZ079,True,True,8,8,,False,False,False,55,0,0.751,79,000011111,9,test,97E1IZ079,97E1IZ079,Latine,82959
+mauvaise segmentation,5JIXB4IGALL4,5JIXB4IGALL4,True,False,9,9,,False,False,False,117,0,0.662,40,000000000000,12,test,5JIXB4IGALL4,5JIXB4IGALL4,Latine,BIGLOTS
+mauvaise segmentation,F4HII7FZA,F4HII7FZA,True,True,9,9,,False,False,False,624,0,0.822,91,111111111,9,test,F4HII7FZA,F4HII7FZA,Latine,STA69122
+correcte,51A69172,51A69172,True,False,0,0,,True,True,True,341,0,0.648,139,00000000,8,test,51A69172,51A69172,Latine,51A69172
+correcte,51A69172,51A69172,True,False,0,0,,True,True,True,213,0,0.78,102,00000000,8,test,51A69172,51A69172,Latine,51A69172
+caractère mal lu,81F59661,81F59661,True,False,3,3,,False,False,True,71,0,0.925,99,00000000,8,test,81F59661,81F59661,Latine,51F59881
+mauvaise segmentation,6N11Z5N,6N11Z5N,True,True,9,9,,False,False,False,229,0,0.875,114,0000000,7,test,6N11Z5N,6N11Z5N,Latine,SIR222616
+mauvaise segmentation,6FJR44,6FJR44,True,False,7,7,,False,False,False,160,0,0.766,53,000000,6,test,6FJR44,6FJR44,Latine,SUB246724
+caractère mal lu,51F16159,51F16159,True,False,1,1,,False,False,False,739,0,0.815,114,00000000,8,test,51F16159,51F16159,Latine,5TF16159
+caractère mal lu,51F06877,51F06877,True,False,1,1,,False,False,True,368,0,0.693,87,00000000,8,test,51F06877,51F06877,Latine,51F04877
+caractère mal lu,OFZZJ,0FZZJ,True,True,5,5,,False,False,False,857,0,0.659,103,00000,5,test,OFZZJ,0FZZJ,Latine,TOTAL
+non détectée,,,False,False,6,6,,False,False,False,453,0,0.0,38,,0,test,,,,STT295
+caractère mal lu,5FF29U34,5FF29U34,True,True,3,3,,False,False,False,302,0,0.842,104,00000000,8,test,5FF29U34,5FF29U34,Latine,51629034
+caractère mal lu,1F44614,1F44614,True,False,1,1,,False,False,False,660,0,0.909,91,0000000,7,test,1F44614,1F44614,Latine,TF44614
+mauvaise segmentation,59F113860,59F113860,True,True,7,7,,False,False,False,427,0,0.742,71,000011111,9,test,59F113860,59F113860,Latine,15950
+caractère mal lu,50LD04417,50LD04417,True,False,1,1,,False,False,True,130,0,0.641,104,000000000,9,test,50LD04417,50LD04417,Latine,50LD04411
+mauvaise segmentation,51F2ZZ403,51F2ZZ403,True,False,2,2,,False,False,True,831,0,0.822,99,000000000,9,test,51F2ZZ403,51F2ZZ403,Latine,51F24403
+caractère mal lu,51F5Q881,51F5Q881,True,False,1,1,,False,False,True,449,0,0.827,106,00000000,8,test,51F5Q881,51F5Q881,Latine,51F59881
+mauvaise segmentation,F1147Z1,F1147Z1,True,True,8,8,,False,False,False,634,0,0.962,92,0000000,7,test,F1147Z1,F1147Z1,Latine,5TA05227
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,194,0,0.827,112,00000000,8,test,51F07973,51F07973,Latine,51F07973
+correcte,51G10209,51G10209,True,False,0,0,,True,True,True,413,0,0.927,79,00000000,8,test,51G10209,51G10209,Latine,51G10209
+mauvaise segmentation,79Z1581L,79Z1581L,True,True,8,8,,False,False,False,488,0,0.741,99,00001111,8,test,79Z1581L,79Z1581L,Latine,SR22
+mauvaise segmentation,4178NI,4178NI,True,False,5,5,,False,False,False,558,0,0.789,38,000000,6,test,4178NI,4178NI,Latine,RM800
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,549,0,0.833,95,00000000,8,test,60A35981,60A35981,Latine,60A35981
+correcte,52Y6490,52Y6490,True,True,0,0,,True,True,False,463,0,0.519,102,0000000,7,test,52Y6490,52Y6490,Latine,52Y6490
+mauvaise segmentation,23131F,23131F,True,True,5,5,,False,False,False,91,0,0.832,54,011111,6,test,23131F,23131F,Latine,359TR
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,568,0,0.929,98,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,5L3391,5L3391,True,True,7,7,,False,False,False,383,0,0.81,50,011111,6,test,5L3391,5L3391,Latine,CASHIER
+correcte,50LD04411,50LD04411,True,False,0,0,,True,True,True,451,0,0.679,127,000000000,9,test,50LD04411,50LD04411,Latine,50LD04411
+mauvaise segmentation,61AZ29159,61AZ29I59,True,False,2,2,,False,False,True,612,0,0.75,83,000000000,9,test,61AZ29159,61AZ29I59,Latine,61A22959
+mauvaise segmentation,2P5688,2P5688,True,False,1,1,,False,False,False,290,0,0.874,105,000000,6,test,2P5688,2P5688,Latine,62P5688
+mauvaise segmentation,70SA6367,70SA6367,True,True,8,8,,False,False,False,310,0,0.808,89,00001111,8,test,70SA6367,70SA6367,Latine,BEEF
+mauvaise segmentation,F220H9,F220H9,True,False,3,3,,False,False,True,584,0,0.781,53,000000,6,test,F220H9,F220H9,Latine,51F22029
+mauvaise segmentation,I,I,True,True,7,7,,False,False,False,448,0,0.889,175,0,1,test,I,I,Latine,0122CBR
+correcte,51F61712,51F61712,True,False,0,0,,True,True,True,467,0,0.89,97,00000000,8,test,51F61712,51F61712,Latine,51F61712
+mauvaise segmentation,57A472678,57A472678,True,False,3,3,,False,False,False,729,0,0.694,116,000000000,9,test,57A472678,57A472678,Latine,51A72078
+mauvaise segmentation,59Z155556,59Z155556,True,True,6,6,,False,False,False,132,0,0.756,86,000011111,9,test,59Z155556,59Z155556,Latine,5595
+caractère mal lu,51C51008,51C51008,True,False,1,1,,False,False,True,466,0,0.88,70,00000000,8,test,51C51008,51C51008,Latine,51G51008
+caractère mal lu,N9NN6Q,N9NN6Q,True,True,5,5,,False,False,False,608,0,0.872,59,000000,6,test,N9NN6Q,N9NN6Q,Latine,RP4160
+mauvaise segmentation,ZZ37179,ZZ37179,True,True,6,6,,False,False,False,754,0,0.855,79,0000000,7,test,ZZ37179,ZZ37179,Latine,2989
+caractère mal lu,61A22949,61A22949,True,False,1,1,,False,False,True,851,0,0.705,104,00000000,8,test,61A22949,61A22949,Latine,61A22959
+mauvaise segmentation,1A572,1A572,True,False,5,5,,False,False,False,354,0,0.96,49,00000,5,test,1A572,1A572,Latine,STA89172
+non détectée,,,False,False,8,8,,False,False,True,868,0,0.0,40,,0,test,,,,51F27809
+caractère mal lu,IAXI17U,IAXI17U,True,False,7,7,,False,False,False,534,0,0.709,42,0000000,7,test,IAXI17U,IAXI17U,Latine,SR01208
+mauvaise segmentation,51C1697,51C1697,True,False,3,3,,False,False,True,387,0,0.78,101,0000000,7,test,51C1697,51C1697,Latine,51G31691
+mauvaise segmentation,CMIBBH3,CMIBBH3,True,False,9,9,,False,False,False,199,0,0.515,41,0000000,7,test,CMIBBH3,CMIBBH3,Latine,474065481
+correcte,51F22261,51F22261,True,False,0,0,,True,True,True,616,0,0.8,127,00000000,8,test,51F22261,51F22261,Latine,51F22261
+caractère mal lu,5IP07567,5IP07567,True,True,4,4,,False,False,True,86,0,0.752,104,11111111,8,test,5IP07567,5IP07567,Latine,51F02568
+mauvaise segmentation,1N16A,1N16A,True,True,8,8,,False,False,False,866,0,0.796,90,11111,5,test,1N16A,1N16A,Latine,STA89715
+mauvaise segmentation,54L39902,54L39902,True,True,6,6,,False,False,False,768,0,0.669,87,00001111,8,test,54L39902,54L39902,Latine,8982
+mauvaise segmentation,841EQ6ES4,B41EQ6ES4,True,False,8,8,,False,False,False,582,0,0.805,54,000000000,9,test,841EQ6ES4,B41EQ6ES4,Latine,GTF06532
+mauvaise segmentation,T5,T5,True,False,5,5,,False,False,False,524,0,0.636,45,00,2,test,T5,T5,Latine,TIP5097
+correcte,51F59881,51F59881,True,False,0,0,,True,True,True,262,0,0.889,128,00000000,8,test,51F59881,51F59881,Latine,51F59881
+mauvaise segmentation,59S1DZO,59S1DZ0,True,True,5,5,,False,False,False,788,0,0.708,85,0000111,7,test,59S1DZO,59S1DZ0,Latine,259518
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,517,0,0.912,126,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,59T151002,59T151O02,True,True,6,6,,False,False,False,399,0,0.826,52,000011111,9,test,59T151002,59T151O02,Latine,1902
+mauvaise segmentation,51A7210,51A7210,True,False,1,1,,False,False,True,730,0,0.895,85,0000000,7,test,51A7210,51A7210,Latine,51A72110
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,318,0,0.925,114,00000000,8,test,51F07973,51F07973,Latine,51F07973
+caractère mal lu,IBII,1BI1,True,True,4,4,,False,False,False,850,0,0.75,52,0000,4,test,IBII,1BI1,Latine,EGGS
+mauvaise segmentation,70R292,70R292,True,False,3,3,,False,False,False,332,0,0.813,346,000000,6,test,70R292,70R292,Latine,7029207
+mauvaise segmentation,1G51936,1G51936,True,False,1,1,,False,False,True,697,0,0.842,105,0000000,7,test,1G51936,1G51936,Latine,51G51936
+mauvaise segmentation,046,046,True,False,6,6,,False,False,True,809,0,0.94,100,000,3,test,046,046,Latine,62A05516
+caractère mal lu,5IF34HI3,5IF34HI3,True,False,6,6,,False,False,False,177,0,0.867,42,00000000,8,test,5IF34HI3,5IF34HI3,Latine,SIRSS813
+correcte,51F07568,51F07568,True,False,0,0,,True,True,True,223,0,0.824,92,00000000,8,test,51F07568,51F07568,Latine,51F07568
+mauvaise segmentation,T2,T2,True,False,4,4,,False,False,False,690,0,0.628,211,00,2,test,T2,T2,Latine,TH5273
+mauvaise segmentation,5DZJ1630,5DZJ1630,True,False,2,2,,False,False,False,879,0,0.764,139,00000000,8,test,5DZJ1630,5DZJ1630,Latine,50Z1630
+mauvaise segmentation,1F7IF3FO4,1F7IF3FO4,True,False,5,5,,False,False,False,99,0,0.881,70,000000000,9,test,1F7IF3FO4,1F7IF3FO4,Latine,51F76354
+caractère mal lu,51WZ0539,51WZ0539,True,False,3,3,,False,False,True,695,0,0.819,93,00000000,8,test,51WZ0539,51WZ0539,Latine,51G49539
+correcte,51F16159,51F16159,True,False,0,0,,True,True,True,285,0,0.953,111,00000000,8,test,51F16159,51F16159,Latine,51F16159
+mauvaise segmentation,59E129565,59E129565,True,True,4,4,,False,False,False,717,0,0.641,89,000011111,9,test,59E129565,59E129565,Latine,29565
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,803,0,0.879,105,00000000,8,test,51A05227,51A05227,Latine,51A05227
+mauvaise segmentation,9E128098,9E128098,True,True,4,4,,False,False,False,393,0,0.828,91,00011111,8,test,9E128098,9E128098,Latine,2898
+mauvaise segmentation,41IJEIN14M,41IJE1N14M,True,True,10,10,,False,False,False,547,0,0.819,69,0000111111,10,test,41IJEIN14M,41IJE1N14M,Latine,SUBTOTAL
+caractère mal lu,691H17,691H17,True,True,5,5,,False,False,False,96,0,0.9,151,000000,6,test,691H17,691H17,Latine,076N10
+correcte,51F64665,51F64665,True,False,0,0,,True,True,True,215,0,0.897,110,00000000,8,test,51F64665,51F64665,Latine,51F64665
+caractère mal lu,51651832,51651B32,True,False,2,2,,False,False,True,186,0,0.871,91,00000000,8,test,51651832,51651B32,Latine,51G51332
+non détectée,,,False,False,6,6,,False,False,False,141,0,0.0,42,,0,test,,,,002191
+mauvaise segmentation,,,True,False,7,7,,False,False,False,356,0,0.787,129,,0,test,,,Latine,51A2070
+correcte,51A55433,51A55433,True,False,0,0,,True,True,True,597,0,0.872,126,00000000,8,test,51A55433,51A55433,Latine,51A55433
+correcte,51F59011,51F59011,True,False,0,0,,True,True,True,376,0,0.874,104,00000000,8,test,51F59011,51F59011,Latine,51F59011
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,774,0,0.853,97,00000000,8,test,60A35981,60A35981,Latine,60A35981
+caractère mal lu,Z10Z46,Z10Z46,True,False,5,5,,False,False,False,335,0,0.889,33,000000,6,test,Z10Z46,Z10Z46,Latine,AN1050
+correcte,51F04275,51F04275,True,False,0,0,,True,True,True,41,0,0.759,91,00000000,8,test,51F04275,51F04275,Latine,51F04275
+mauvaise segmentation,658117209,65B117209,True,True,6,6,,False,False,False,591,0,0.959,137,000011111,9,test,658117209,65B117209,Latine,17589
+mauvaise segmentation,29A23,29A23,True,False,3,3,,False,False,True,492,0,0.89,100,00000,5,test,29A23,29A23,Latine,29A23950
+caractère mal lu,60AO3868,60AO3868,True,False,1,1,,False,False,True,155,0,0.751,104,00000000,8,test,60AO3868,60AO3868,Latine,60A03868
+mauvaise segmentation,5066,5066,True,True,4,4,,False,False,False,214,0,0.955,80,1111,4,test,5066,5066,Latine,P5688
+mauvaise segmentation,51FI59011,51FI59011,True,False,1,1,,False,False,True,254,0,0.673,110,000000000,9,test,51FI59011,51FI59011,Latine,51F59011
+correcte,86A06844,86A06844,True,False,0,0,,True,True,True,292,0,0.84,97,00000000,8,test,86A06844,86A06844,Latine,86A06844
+non détectée,,,False,False,9,9,,False,False,False,72,0,0.0,65,,0,test,,,,41501NG08
+correcte,51A96141,51A96141,True,False,0,0,,True,True,True,752,0,0.753,124,00000000,8,test,51A96141,51A96141,Latine,51A96141
+correcte,51F73420,51F73420,True,False,0,0,,True,True,True,38,0,0.712,104,00000000,8,test,51F73420,51F73420,Latine,51F73420
+mauvaise segmentation,FUIF63034,FU1F63O34,True,False,3,3,,False,False,True,403,0,0.917,99,000000000,9,test,FUIF63034,FU1F63O34,Latine,51F63034
+mauvaise segmentation,51F22261,51F22261,True,False,1,1,,False,False,False,478,0,0.804,127,00000000,8,test,51F22261,51F22261,Latine,51F222611
+correcte,51F24403,51F24403,True,False,0,0,,True,True,True,338,0,0.77,96,00000000,8,test,51F24403,51F24403,Latine,51F24403
+correcte,60A21418,60A21418,True,False,0,0,,True,True,True,124,0,0.822,95,00000000,8,test,60A21418,60A21418,Latine,60A21418
+mauvaise segmentation,4E99EIA,4E99EIA,True,False,5,5,,False,False,False,683,0,0.856,124,0000000,7,test,4E99EIA,4E99EIA,Latine,BE33TA
+mauvaise segmentation,11IB4,11IB4,True,True,7,7,,False,False,False,452,0,0.791,103,00000,5,test,11IB4,11IB4,Latine,GOV3993
+mauvaise segmentation,Z24,Z24,True,True,5,5,,False,False,False,197,0,0.813,95,000,3,test,Z24,Z24,Latine,39981
+caractère mal lu,51G433Z7,51G433Z7,True,False,2,2,,False,False,True,435,0,0.843,112,00000000,8,test,51G433Z7,51G433Z7,Latine,51G43947
+mauvaise segmentation,51F2ZZZ03,51F2ZZZ03,True,False,3,3,,False,False,True,219,0,0.782,108,000000000,9,test,51F2ZZZ03,51F2ZZZ03,Latine,51F24403
+mauvaise segmentation,60M965,60M965,True,True,4,4,,False,False,False,97,0,0.646,71,000111,6,test,60M965,60M965,Latine,8905
+caractère mal lu,JIIE9192,J1IE9192,True,False,5,4,,False,False,True,348,0,0.817,41,00000000,8,test,JIIE9192,J1IE9192,Latine,51A69172
+mauvaise segmentation,29A2395,29A2395,True,False,1,1,,False,False,True,650,0,0.794,73,0000000,7,test,29A2395,29A2395,Latine,29A23950
+mauvaise segmentation,50ZJ1630,50ZJ1630,True,False,1,1,,False,False,False,526,0,0.702,106,00000000,8,test,50ZJ1630,50ZJ1630,Latine,50Z1630
+caractère mal lu,51F63036,51F63036,True,False,1,1,,False,False,True,108,0,0.557,102,00000000,8,test,51F63036,51F63036,Latine,51F63034
+non détectée,,,False,False,8,8,,False,False,False,715,0,0.0,50,,0,test,,,,SIF04877
+mauvaise segmentation,5870,5B70,True,True,1,2,,False,False,False,647,0,0.849,64,1111,4,test,5870,5B70,Latine,58070
+mauvaise segmentation,TE6Z7,TE6Z7,True,True,5,5,,False,False,False,125,0,0.826,591,00000,5,test,TE6Z7,TE6Z7,Latine,AAT5827
+mauvaise segmentation,51FE07973,51FE07973,True,False,1,1,,False,False,True,415,0,0.879,81,000000000,9,test,51FE07973,51FE07973,Latine,51F07973
+mauvaise segmentation,65Y20206,65Y20206,True,True,6,6,,False,False,False,688,0,0.906,138,00001111,8,test,65Y20206,65Y20206,Latine,8208
+correcte,51F31118,51F31118,True,False,0,0,,True,True,True,685,0,0.827,82,00000000,8,test,51F31118,51F31118,Latine,51F31118
+correcte,60A39951,60A39951,True,False,0,0,,True,True,True,835,0,0.632,108,00000000,8,test,60A39951,60A39951,Latine,60A39951
+mauvaise segmentation,5TGP222E37,5TGP222E37,True,False,4,4,,False,False,False,75,0,0.706,99,0000000000,10,test,5TGP222E37,5TGP222E37,Latine,51022237
+mauvaise segmentation,59C153993,59C153993,True,True,4,4,,False,False,False,298,0,0.931,50,000011111,9,test,59C153993,59C153993,Latine,59993
+correcte,51F59011,51F59011,True,False,0,0,,True,True,True,563,0,0.845,110,00000000,8,test,51F59011,51F59011,Latine,51F59011
+mauvaise segmentation,43AI18650,43AI18650,True,False,1,1,,False,False,True,862,0,0.713,82,000000000,9,test,43AI18650,43AI18650,Latine,43A18650
+caractère mal lu,51A69172,51A69172,True,True,2,2,,False,False,False,806,0,0.78,107,11111111,8,test,51A69172,51A69172,Latine,STA69172
+correcte,51A77529,51A77529,True,False,0,0,,True,True,True,339,0,0.854,99,00000000,8,test,51A77529,51A77529,Latine,51A77529
+mauvaise segmentation,65K245502,65K245502,True,True,6,6,,False,False,False,827,0,0.84,170,000001111,9,test,65K245502,65K245502,Latine,6532
+mauvaise segmentation,7C1Z697,7C1Z697,True,True,5,5,,False,False,False,365,0,0.69,91,0001111,7,test,7C1Z697,7C1Z697,Latine,2297
+caractère mal lu,51AO5227,51AO5227,True,False,1,1,,False,False,True,154,0,0.849,83,00000000,8,test,51AO5227,51AO5227,Latine,51A05227
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,659,0,0.933,117,00000000,8,test,51A05227,51A05227,Latine,51A05227
+mauvaise segmentation,6OA4359E81,6OA4359E81,True,False,3,3,,False,False,True,324,0,0.943,85,0000000000,10,test,6OA4359E81,6OA4359E81,Latine,60A35981
+mauvaise segmentation,51T071071,51T071071,True,False,4,4,,False,False,True,98,0,0.638,50,000000000,9,test,51T071071,51T071071,Latine,51F07973
+correcte,51A96141,51A96141,True,False,0,0,,True,True,True,406,0,0.782,112,00000000,8,test,51A96141,51A96141,Latine,51A96141
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,187,0,0.802,106,00000000,8,test,60A35981,60A35981,Latine,60A35981
+mauvaise segmentation,51C3QZI66,51C3QZI66,True,False,4,4,,False,False,False,250,0,0.557,100,000000000,9,test,51C3QZI66,51C3QZI66,Latine,51039466
+correcte,51F61712,51F61712,True,False,0,0,,True,True,True,842,0,0.906,102,00000000,8,test,51F61712,51F61712,Latine,51F61712
+correcte,MI32HOD,MI32H0D,True,False,0,1,,True,False,False,779,0,0.905,98,0000000,7,test,MI32HOD,MI32H0D,Latine,MI32HOD
+mauvaise segmentation,51TZ42R29,51TZ42R29,True,True,4,4,,False,False,True,689,0,0.924,97,000000000,9,test,51TZ42R29,51TZ42R29,Latine,51F22029
+mauvaise segmentation,6W2A75067M9WK,6W2A75067M9WK,True,False,8,8,,False,False,True,632,0,0.788,95,0000000000000,13,test,6W2A75067M9WK,6W2A75067M9WK,Latine,62A05195
+mauvaise segmentation,9126479,9126479,True,True,5,5,,False,False,False,515,0,0.656,92,0011111,7,test,9126479,9126479,Latine,28259
+mauvaise segmentation,15LRZ40898,15LRZ40898,True,False,3,3,,False,False,False,540,0,0.898,151,0000000000,10,test,15LRZ40898,15LRZ40898,Latine,15LK10898
+correcte,51F59881,51F59881,True,False,0,0,,True,True,True,581,0,0.858,92,00000000,8,test,51F59881,51F59881,Latine,51F59881
+mauvaise segmentation,59C156II6,59C156II6,True,True,7,7,,False,False,False,300,0,0.692,97,000011111,9,test,59C156II6,59C156II6,Latine,5999
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,559,0,0.929,103,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,111006Z6,1I1006Z6,True,True,4,4,,False,False,False,10,0,0.81,102,00011111,8,test,111006Z6,1I1006Z6,Latine,00626
+correcte,51F06532,51F06532,True,False,0,0,,True,True,True,284,0,0.669,104,00000000,8,test,51F06532,51F06532,Latine,51F06532
+caractère mal lu,774I7FEI,774I7FEI,True,True,8,8,,False,False,False,475,0,0.881,93,00011111,8,test,774I7FEI,774I7FEI,Latine,GTF06609
+mauvaise segmentation,IIFI1211,IIFI12I1,True,False,8,8,,False,False,False,189,0,0.71,44,00000000,8,test,IIFI1211,IIFI12I1,Latine,SR800
+caractère mal lu,51G21768,51G21768,True,False,1,1,,False,False,True,330,0,0.8,95,00000000,8,test,51G21768,51G21768,Latine,51G21748
+correcte,51F16159,51F16159,True,False,0,0,,True,True,True,206,0,0.794,115,00000000,8,test,51F16159,51F16159,Latine,51F16159
+mauvaise segmentation,51325,51325,True,False,3,3,,False,False,True,111,0,0.799,138,00000,5,test,51325,51325,Latine,51A85325
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,813,0,0.693,129,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,69E111Z00,69E111Z00,True,True,6,6,,False,False,False,140,0,0.945,129,000011111,9,test,69E111Z00,69E111Z00,Latine,16900
+correcte,51F63034,51F63034,True,False,0,0,,True,True,True,367,0,0.708,141,00000000,8,test,51F63034,51F63034,Latine,51F63034
+correcte,51F88270,51F88270,True,False,0,0,,True,True,True,825,0,0.719,99,00000000,8,test,51F88270,51F88270,Latine,51F88270
+mauvaise segmentation,IF22029,IF22029,True,False,2,2,,False,False,True,252,0,0.943,100,0000000,7,test,IF22029,IF22029,Latine,51F22029
+mauvaise segmentation,51K78501,51K78501,True,True,6,6,,False,False,False,171,0,0.843,46,00001111,8,test,51K78501,51K78501,Latine,8592
+mauvaise segmentation,2T7,2T7,True,False,5,5,,False,False,False,482,0,0.779,50,000,3,test,2T7,2T7,Latine,51F2075
+mauvaise segmentation,5755320,5755320,True,True,3,3,,False,False,False,569,0,0.688,93,0011111,7,test,5755320,5755320,Latine,5320
+caractère mal lu,57657332,57657332,True,True,3,3,,False,False,False,855,0,0.572,106,00000000,8,test,57657332,57657332,Latine,51051332
+caractère mal lu,51F64679,51F64679,True,False,1,1,,False,False,True,642,0,0.885,94,00000000,8,test,51F64679,51F64679,Latine,51F64619
+mauvaise segmentation,BN15142,BN15I42,True,False,3,3,,False,False,False,766,0,0.774,89,0000000,7,test,BN15142,BN15I42,Latine,BH5442
+mauvaise segmentation,59113545Z,59I13545Z,True,True,6,6,,False,False,False,394,0,0.749,68,000011111,9,test,59113545Z,59I13545Z,Latine,38452
+caractère mal lu,51G66154,51G66I54,True,False,2,3,,False,False,True,665,0,0.825,87,00000000,8,test,51G66154,51G66I54,Latine,51G48154
+caractère mal lu,57189774,57I89774,True,True,3,3,,False,False,True,773,0,0.502,104,00000000,8,test,57189774,57I89774,Latine,51A89714
+caractère mal lu,50Z0678,50Z0678,True,True,2,2,,False,False,False,606,0,0.807,93,0000000,7,test,50Z0678,50Z0678,Latine,5020618
+mauvaise segmentation,59|ar_A46704,59|ar_A46704,True,True,8,6,,False,False,False,277,0,0.75,88,000011111,9,test,59|A/46704,59A46704,Maroc normale,45984
+caractère mal lu,51N45974,51N45974,True,False,1,1,,False,False,True,495,0,0.877,99,00000000,8,test,51N45974,51N45974,Latine,51A45974
+caractère mal lu,5T6Z7281,5T6Z7281,True,False,3,3,,False,False,True,142,0,0.725,113,00000000,8,test,5T6Z7281,5T6Z7281,Latine,51G47281
+mauvaise segmentation,59T754049,59T754049,True,True,7,7,,False,False,False,358,0,0.73,72,000011111,9,test,59T754049,59T754049,Latine,52919
+caractère mal lu,57G64575,57G64575,True,True,5,5,,False,False,True,853,0,0.574,123,00000000,8,test,57G64575,57G64575,Latine,51G44313
+non détectée,,,False,True,7,7,,False,False,False,587,0,0.0,33,,0,test,,,,QTY3884
+mauvaise segmentation,5A7210,5A72I0,True,False,3,4,,False,False,False,170,0,0.838,117,000000,6,test,5A7210,5A72I0,Latine,STA72110
+mauvaise segmentation,RY59,RY59,True,False,2,2,,False,False,False,605,0,0.829,83,0000,4,test,RY59,RY59,Latine,RV591
+caractère mal lu,4707Z40A2,4707Z40A2,True,True,8,8,,False,False,False,668,0,0.844,90,000000000,9,test,4707Z40A2,4707Z40A2,Latine,GSTG00622
+correcte,51F59881,51F59881,True,False,0,0,,True,True,True,795,0,0.813,93,00000000,8,test,51F59881,51F59881,Latine,51F59881
+mauvaise segmentation,67N94984,67N94984,True,True,4,4,,False,False,False,63,0,0.796,160,00001111,8,test,67N94984,67N94984,Latine,6984
+caractère mal lu,67F6S077,67F6S077,True,True,7,7,,False,False,False,480,0,0.801,111,00000000,8,test,67F6S077,67F6S077,Latine,SIE59011
+trop petite (< 30 px),,,False,True,4,4,,False,False,False,783,0,0.0,16,,0,test,,,,ITEM
+mauvaise segmentation,1UOE,1U0E,True,False,8,9,,False,False,False,611,0,0.917,33,0000,4,test,1UOE,1U0E,Latine,PERFORATED
+caractère mal lu,29A51736,29A51736,True,False,1,1,,False,False,True,421,0,0.885,125,00000000,8,test,29A51736,29A51736,Latine,29A51796
+mauvaise segmentation,1549114,I549I14,True,True,4,4,,False,False,False,578,0,0.783,82,0000000,7,test,1549114,I549I14,Latine,05951
+mauvaise segmentation,1C20536,1C20536,True,False,2,2,,False,False,True,225,0,0.768,89,0000000,7,test,1C20536,1C20536,Latine,51G20536
+caractère mal lu,51F41414,51F41414,True,False,2,2,,False,False,True,554,0,0.754,85,00000000,8,test,51F41414,51F41414,Latine,51F44614
+correcte,61A22959,61A22959,True,False,0,0,,True,True,True,596,0,0.679,94,00000000,8,test,61A22959,61A22959,Latine,61A22959
+correcte,51F06532,51F06532,True,False,0,0,,True,True,True,785,0,0.787,127,00000000,8,test,51F06532,51F06532,Latine,51F06532
+mauvaise segmentation,CI7WI,CI7WI,True,True,5,5,,False,False,False,640,0,0.752,119,00000,5,test,CI7WI,CI7WI,Latine,CB7RG05
+mauvaise segmentation,EO1OL,E0I0L,True,False,7,6,,False,False,True,570,0,0.833,51,00000,5,test,EO1OL,E0I0L,Latine,51A01204
+correcte,51F22029,51F22029,True,False,0,0,,True,True,True,25,0,0.907,147,00000000,8,test,51F22029,51F22029,Latine,51F22029
+caractère mal lu,78513,78513,True,True,2,2,,False,False,False,379,0,0.601,105,01111,5,test,78513,78513,Latine,08913
+mauvaise segmentation,ZX47,ZX47,True,True,7,7,,False,False,False,760,0,0.75,42,0000,4,test,ZX47,ZX47,Latine,ICTAB8X
+mauvaise segmentation,59E75H167,59E75H167,True,True,9,9,,False,False,False,373,0,0.786,81,000011111,9,test,59E75H167,59E75H167,Latine,SR88
+correcte,51G20536,51G20536,True,False,0,0,,True,True,True,822,0,0.686,130,00000000,8,test,51G20536,51G20536,Latine,51G20536
+mauvaise segmentation,51A7593,51A7593,True,False,1,1,,False,False,True,714,0,0.891,88,0000000,7,test,51A7593,51A7593,Latine,51A75932
+mauvaise segmentation,111,111,True,True,6,6,,False,False,False,102,0,0.638,105,000,3,test,111,111,Latine,229KRL
+mauvaise segmentation,IF72M1,IF72M1,True,False,4,4,,False,False,False,349,0,0.9,50,000000,6,test,IF72M1,IF72M1,Latine,BIF22281
+mauvaise segmentation,EOVF3994,E0VF3994,True,False,4,3,,False,False,False,230,0,0.924,107,00000000,8,test,EOVF3994,E0VF3994,Latine,30V3993
+trop petite (< 30 px),,,False,False,4,4,,False,False,False,184,0,0.0,22,,0,test,,,,MSHU
+mauvaise segmentation,591787554,59I787554,True,True,6,6,,False,False,False,18,0,0.856,98,000011111,9,test,591787554,59I787554,Latine,87984
+caractère mal lu,5ULU84417,5ULU84417,True,False,5,5,,False,False,False,257,0,0.809,62,000000000,9,test,5ULU84417,5ULU84417,Latine,SOLD04411
+correcte,51F02687,51F02687,True,False,0,0,,True,True,True,13,0,0.814,114,00000000,8,test,51F02687,51F02687,Latine,51F02687
+caractère mal lu,NN14DX9937,NN14DX9937,True,False,2,2,,False,False,False,643,0,0.703,115,0000000000,10,test,NN14DX9937,NN14DX9937,Latine,MH14DX9937
+correcte,51F78904,51F789O4,True,False,0,1,,True,False,True,620,0,0.797,100,00000000,8,test,51F78904,51F789O4,Latine,51F78904
+non détectée,,,False,False,5,5,,False,False,False,678,0,0.0,32,,0,test,,,,B8542
+correcte,51A69172,51A69172,True,False,0,0,,True,True,True,287,0,0.826,92,00000000,8,test,51A69172,51A69172,Latine,51A69172
+caractère mal lu,57401204,5740I204,True,True,3,4,,False,False,False,390,0,0.816,96,00000000,8,test,57401204,5740I204,Latine,STA01204
+caractère mal lu,HIFP4F,H1FP4F,True,True,6,6,,False,False,False,677,0,0.708,61,000000,6,test,HIFP4F,H1FP4F,Latine,CP2319
+caractère mal lu,51F446T4,51F446T4,True,False,1,1,,False,False,True,34,0,0.844,131,00000000,8,test,51F446T4,51F446T4,Latine,51F44614
+mauvaise segmentation,119IZ5,119IZ5,True,True,3,3,,False,False,False,207,0,0.6,83,011111,6,test,119IZ5,119IZ5,Latine,19025
+mauvaise segmentation,UOA1NIZJBU,U0A1N1ZJBU,True,True,7,7,,False,False,False,468,0,0.905,50,0001111111,10,test,UOA1NIZJBU,U0A1N1ZJBU,Latine,YNTZDBG
+mauvaise segmentation,4N11,4N11,True,True,8,8,,False,False,False,396,0,0.887,98,1111,4,test,4N11,4N11,Latine,GIF20756
+correcte,51A69172,51A69I72,True,False,0,1,,True,False,True,35,0,0.654,106,00000000,8,test,51A69172,51A69I72,Latine,51A69172
+mauvaise segmentation,J10269,J10269,True,True,4,4,,False,False,False,84,0,0.821,151,001111,6,test,J10269,J10269,Latine,92691
+correcte,51G51332,51G51332,True,False,0,0,,True,True,True,263,0,0.752,110,00000000,8,test,51G51332,51G51332,Latine,51G51332
+correcte,51F88270,51F8827O,True,False,0,1,,True,False,True,336,0,0.71,123,00000000,8,test,51F88270,51F8827O,Latine,51F88270
+mauvaise segmentation,II744,II744,True,False,7,7,,False,False,False,461,0,0.666,41,00000,5,test,II744,II744,Latine,GTF24603
+caractère mal lu,51G61332,51G61332,True,False,2,2,,False,False,False,875,0,0.834,106,00000000,8,test,51G61332,51G61332,Latine,51051332
+mauvaise segmentation,1185,1185,True,True,5,5,,False,False,False,325,0,0.867,50,1111,4,test,1185,1185,Latine,STORE
+caractère mal lu,51C51008,51C510O8,True,False,1,2,,False,False,True,260,0,0.658,97,00000000,8,test,51C51008,51C510O8,Latine,51G51008
+caractère mal lu,48AO5177,48AO5177,True,False,1,1,,False,False,True,51,0,0.707,107,00000000,8,test,48AO5177,48AO5177,Latine,48A05177
+correcte,51F20754,51F20754,True,False,0,0,,True,True,True,218,0,0.852,111,00000000,8,test,51F20754,51F20754,Latine,51F20754
+mauvaise segmentation,59N153561,59N153561,True,True,6,6,,False,False,False,112,0,0.9,72,000011111,9,test,59N153561,59N153561,Latine,53951
+mauvaise segmentation,E6,E6,True,False,5,5,,False,False,False,459,0,0.797,110,00,2,test,E6,E6,Latine,ECNK06N
+trop petite (< 30 px),,,False,False,5,5,,False,False,False,459,1,0.0,22,,0,test,,,,TOTAL
+mauvaise segmentation,J519426,J519426,True,True,5,5,,False,False,False,68,0,0.754,92,0000000,7,test,J519426,J519426,Latine,1998
+caractère mal lu,51F4461Z,51F4461Z,True,False,1,1,,False,False,True,769,0,0.832,111,00000000,8,test,51F4461Z,51F4461Z,Latine,51F44614
+caractère mal lu,51T88270,51T88270,True,False,1,1,,False,False,True,443,0,0.861,108,00000000,8,test,51T88270,51T88270,Latine,51F88270
+mauvaise segmentation,|ar_A|47ar_T1ar_Dar_A,|ar_A|47ar_T1ar_Dar_A,True,False,5,4,,False,False,False,397,0,0.735,86,000000000,9,test,A|47T1DA,A47T1DA,Maroc normale,63721BA
+caractère mal lu,60A35987,60A35987,True,False,1,1,,False,False,True,386,0,0.825,107,00000000,8,test,60A35987,60A35987,Latine,60A35981
+mauvaise segmentation,SP7413,SP7413,True,False,5,5,,False,False,False,778,0,0.541,38,000000,6,test,SP7413,SP7413,Latine,SIF2400
+trop petite (< 30 px),,,False,True,5,5,,False,False,False,593,0,0.276,25,,0,test,,,,KAZZI
+mauvaise segmentation,67ASEOIZZ7ZK,67ASEO1ZZ7ZK,True,True,10,11,,False,False,False,369,0,0.791,106,000001111111,12,test,67ASEOIZZ7ZK,67ASEO1ZZ7ZK,Latine,STRIBUCE
+mauvaise segmentation,1F68784,1F68784,True,False,1,1,,False,False,True,166,0,0.716,104,0000000,7,test,1F68784,1F68784,Latine,51F68784
+mauvaise segmentation,51F424Z76,51F424Z76,True,False,2,2,,False,False,True,353,0,0.75,98,000000000,9,test,51F424Z76,51F424Z76,Latine,51F24476
+mauvaise segmentation,66L135ZZ4,66L135ZZ4,True,True,6,6,,False,False,False,281,0,0.798,68,000011111,9,test,66L135ZZ4,66L135ZZ4,Latine,35224
+correcte,51F59881,51F59881,True,False,0,0,,True,True,True,202,0,0.83,116,00000000,8,test,51F59881,51F59881,Latine,51F59881
+correcte,51F06532,51F06532,True,False,0,0,,True,True,True,264,0,0.749,63,00000000,8,test,51F06532,51F06532,Latine,51F06532
+mauvaise segmentation,KBK,K8K,True,False,6,6,,False,False,False,541,0,0.804,35,000,3,test,KBK,K8K,Latine,MCD025
+mauvaise segmentation,444,444,True,True,5,5,,False,False,False,212,0,0.895,94,000,3,test,444,444,Latine,36820
+mauvaise segmentation,SMAR7R4IH,SMAR7R4IH,True,True,7,7,,False,False,False,234,0,0.743,119,011111111,9,test,SMAR7R4IH,SMAR7R4IH,Latine,BARRYTOO
+mauvaise segmentation,54P1178Z,54P1178Z,True,True,7,7,,False,False,False,571,0,0.841,85,00001111,8,test,54P1178Z,54P1178Z,Latine,82828
+caractère mal lu,YAMRAJ,YAMRAJ,True,False,1,1,,False,False,False,168,0,0.757,53,000000,6,test,YAMRAJ,YAMRAJ,Latine,YAMBAJ
+caractère mal lu,5HF27809,5HF278O9,True,False,1,2,,False,False,True,239,0,0.685,78,00000000,8,test,5HF27809,5HF278O9,Latine,51F27809
+mauvaise segmentation,49E41J,49E41J,True,True,5,5,,False,False,False,594,0,0.825,88,000000,6,test,49E41J,49E41J,Latine,1998
+mauvaise segmentation,59X121173,59X12I173,True,True,7,7,,False,False,False,807,0,0.672,93,000011111,9,test,59X121173,59X12I173,Latine,2953
+mauvaise segmentation,51F598J81,51F598J81,True,False,1,1,,False,False,True,758,0,0.725,118,000000000,9,test,51F598J81,51F598J81,Latine,51F59881
+mauvaise segmentation,634X1Z1002,634X1Z1002,True,True,8,8,,False,False,False,319,0,0.761,46,0000011111,10,test,634X1Z1002,634X1Z1002,Latine,ZIOX1
+caractère mal lu,61A30OOI,61A30OO1,True,False,3,2,,False,False,True,511,0,0.674,100,00000000,8,test,61A30OOI,61A30OO1,Latine,61A30001
+trop petite (< 30 px),B,B,True,False,6,6,,False,False,False,529,1,0.686,26,0,1,test,B,B,Latine,AMOUNT
+trop petite (< 30 px),,,False,False,5,5,,False,False,False,529,2,0.0,24,,0,test,,,,VANOR
+trop petite (< 30 px),,,False,True,5,5,,False,False,False,529,3,0.0,18,,0,test,,,,TOTAL
+mauvaise segmentation,01229,01229,True,False,4,4,,False,False,False,243,0,0.685,43,00000,5,test,01229,01229,Latine,61A22959
+mauvaise segmentation,14,14,True,True,4,4,,False,False,False,737,0,0.638,40,11,2,test,14,14,Latine,3999
+mauvaise segmentation,618161178,61B161I78,True,True,4,5,,False,False,False,865,0,0.768,94,000011111,9,test,618161178,61B161I78,Latine,61878
+correcte,51A01204,51A01204,True,False,0,0,,True,True,True,667,0,0.818,105,00000000,8,test,51A01204,51A01204,Latine,51A01204
+mauvaise segmentation,51FAP9U11,51FAP9U11,True,False,3,3,,False,False,True,48,0,0.811,63,000000000,9,test,51FAP9U11,51FAP9U11,Latine,51F59011
+correcte,51F44614,51F44614,True,False,0,0,,True,True,True,161,0,0.739,81,00000000,8,test,51F44614,51F44614,Latine,51F44614
+caractère mal lu,51F0660Q,51F0660Q,True,False,1,1,,False,False,True,233,0,0.834,96,00000000,8,test,51F0660Q,51F0660Q,Latine,51F06609
+mauvaise segmentation,9Q5NC,9Q5NC,True,False,4,4,,False,False,False,576,0,0.725,185,00000,5,test,9Q5NC,9Q5NC,Latine,R290BNC
+correcte,51A11122,51A11122,True,False,0,0,,True,True,True,291,0,0.754,99,00000000,8,test,51A11122,51A11122,Latine,51A11122
+mauvaise segmentation,PVQIJ,PVQIJ,True,False,7,7,,False,False,False,579,0,0.714,36,00000,5,test,PVQIJ,PVQIJ,Latine,SUPERROY
+caractère mal lu,51C34471,51C34471,True,False,1,1,,False,False,True,804,0,0.873,110,00000000,8,test,51C34471,51C34471,Latine,51G34471
+mauvaise segmentation,51A1204,51A12O4,True,False,1,2,,False,False,True,610,0,0.844,108,0000000,7,test,51A1204,51A12O4,Latine,51A01204
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,105,0,0.791,72,00000000,8,test,51A05227,51A05227,Latine,51A05227
+caractère mal lu,3302,3302,True,True,1,1,,False,False,False,573,0,0.64,79,1111,4,test,3302,3302,Latine,3202
+mauvaise segmentation,591171392,59I17I392,True,True,6,6,,False,False,False,867,0,0.7,74,000011111,9,test,591171392,59I17I392,Latine,75992
+non détectée,,,False,True,4,4,,False,False,False,474,0,0.0,32,,0,test,,,,050U
+mauvaise segmentation,LD04Z11,LD04Z11,True,False,3,3,,False,False,True,787,0,0.911,95,0000000,7,test,LD04Z11,LD04Z11,Latine,50LD04411
+caractère mal lu,SNO5DZX,SNO5DZX,True,False,1,1,,False,False,False,92,0,0.724,87,0000000,7,test,SNO5DZX,SNO5DZX,Latine,SN05DZX
+caractère mal lu,51C51008,51C510O8,True,False,1,2,,False,False,True,672,0,0.846,91,00000000,8,test,51C51008,51C510O8,Latine,51G51008
+mauvaise segmentation,6OA208E80,6OA208E80,True,False,2,2,,False,False,True,441,0,0.69,85,000000000,9,test,6OA208E80,6OA208E80,Latine,60A20880
+mauvaise segmentation,51325,51325,True,False,3,3,,False,False,True,322,0,0.945,112,00000,5,test,51325,51325,Latine,51A85325
+mauvaise segmentation,1,1,True,True,8,8,,False,False,False,375,0,0.879,105,0,1,test,1,1,Latine,SIR59000
+mauvaise segmentation,Z,Z,True,True,9,9,,False,False,False,762,0,0.884,100,0,1,test,Z,Z,Latine,GSTF20750
+mauvaise segmentation,515X7DUXI,515X7DUXI,True,False,7,7,,False,False,False,424,0,0.581,51,000000000,9,test,515X7DUXI,515X7DUXI,Latine,51029036
+non détectée,,,False,False,4,4,,False,False,False,487,0,0.0,51,,0,test,,,,DATE
+caractère mal lu,51C29031,51C2903I,True,False,2,2,,False,False,True,201,0,0.845,104,00000000,8,test,51C29031,51C2903I,Latine,51G29034
+mauvaise segmentation,OII,O1I,True,True,4,4,,False,False,False,686,0,0.763,75,000,3,test,OII,O1I,Latine,CO001
+mauvaise segmentation,GL37307,GL37307,True,False,1,1,,False,False,False,670,0,0.675,103,0000000,7,test,GL37307,GL37307,Latine,G37307
+mauvaise segmentation,D3Z17,D3Z17,True,True,5,5,,False,False,False,483,0,0.839,66,01111,5,test,D3Z17,D3Z17,Latine,859287
+correcte,BCG986,BCG986,True,True,0,0,,True,True,False,707,0,0.912,78,111111,6,test,BCG986,BCG986,Latine,BCG986
+caractère mal lu,50LD04411,50LD04411,True,False,2,2,,False,False,False,669,0,0.719,102,000000000,9,test,50LD04411,50LD04411,Latine,SOLD04411
+mauvaise segmentation,59197457,59197457,True,True,5,5,,False,False,False,457,0,0.724,85,00011111,8,test,59197457,59197457,Latine,9917
+mauvaise segmentation,51FZ24403,51FZ24403,True,False,1,1,,False,False,True,679,0,0.92,111,000000000,9,test,51FZ24403,51FZ24403,Latine,51F24403
+caractère mal lu,5|ar_A|5585,5|ar_A|5585,True,False,4,4,,False,False,False,527,0,0.776,101,11111111,8,test,5|A|5585,5A5585,Maroc normale,GTF15585
+mauvaise segmentation,N7ZW7R,N7ZW7R,True,False,6,6,,False,False,False,20,0,0.839,56,000000,6,test,N7ZW7R,N7ZW7R,Latine,51A72078
+mauvaise segmentation,16Q3995,16Q3995,True,True,4,4,,False,False,True,639,0,0.674,129,0111111,7,test,16Q3995,16Q3995,Latine,60A39951
+mauvaise segmentation,59T159973,59T159973,True,True,4,4,,False,False,False,821,0,0.831,91,000011111,9,test,59T159973,59T159973,Latine,59973
+non détectée,,,False,False,8,8,,False,False,True,595,0,0.475,103,,0,test,,,,51G47281
+non détectée,,,False,True,4,4,,False,False,False,388,0,0.0,58,,0,test,,,,1708
+mauvaise segmentation,,,True,True,8,8,,False,False,False,12,0,0.924,95,,0,test,,,Latine,SIGETHER
+mauvaise segmentation,41NZI4L14,41NZI4L14,True,True,8,8,,False,False,False,425,0,0.807,91,000000000,9,test,41NZI4L14,41NZI4L14,Latine,GIF260
+mauvaise segmentation,7J6574,7J6574,True,True,2,2,,False,False,False,654,0,0.774,54,111111,6,test,7J6574,7J6574,Latine,76654
+mauvaise segmentation,2P558,2P55B,True,False,3,4,,False,False,False,408,0,0.821,52,00000,5,test,2P558,2P55B,Latine,52P5688
+mauvaise segmentation,IN01,IN01,True,True,4,4,,False,False,False,327,0,0.9,73,0000,4,test,IN01,IN01,Latine,4G291
+caractère mal lu,51C39466,51C39466,True,False,1,1,,False,False,True,409,0,0.772,90,00000000,8,test,51C39466,51C39466,Latine,51G39466
+caractère mal lu,3QNI06W,3QNI06W,True,False,5,5,,False,False,False,676,0,0.909,49,0000000,7,test,3QNI06W,3QNI06W,Latine,3CN4616
+mauvaise segmentation,II52ER,II52ER,True,False,6,6,,False,False,False,653,0,0.627,36,000000,6,test,II52ER,II52ER,Latine,51405227
+correcte,51F04275,51F04275,True,False,0,0,,True,True,True,545,0,0.598,103,00000000,8,test,51F04275,51F04275,Latine,51F04275
+caractère mal lu,51A01206,51A012O6,True,False,1,2,,False,False,True,501,0,0.539,107,00000000,8,test,51A01206,51A012O6,Latine,51A01204
+mauvaise segmentation,511214U1,5112I4U1,True,True,8,8,,False,False,False,309,0,0.868,103,00000000,8,test,511214U1,5112I4U1,Latine,GIRZCO
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,722,0,0.842,57,00000000,8,test,51A05227,51A05227,Latine,51A05227
+mauvaise segmentation,51A177529,51A177529,True,False,1,1,,False,False,True,404,0,0.933,104,000000000,9,test,51A177529,51A177529,Latine,51A77529
+correcte,51A72078,51A72O78,True,False,0,1,,True,False,True,800,0,0.735,102,00000000,8,test,51A72078,51A72O78,Latine,51A72078
+non détectée,,,False,False,7,7,,False,False,False,313,0,0.0,47,,0,test,,,,DISPLAY
+mauvaise segmentation,51F61J7112,51F61J7I12,True,False,2,2,,False,False,True,445,0,0.766,111,0000000000,10,test,51F61J7112,51F61J7I12,Latine,51F61712
+caractère mal lu,41Z31NE01,41Z31NE01,True,True,3,3,,False,False,False,530,0,0.884,120,000000000,9,test,41Z31NE01,41Z31NE01,Latine,41291NG01
+correcte,51F59881,51F59881,True,False,0,0,,True,True,True,556,0,0.924,93,00000000,8,test,51F59881,51F59881,Latine,51F59881
+mauvaise segmentation,1F5742,1F5742,True,False,3,3,,False,False,True,735,0,0.551,44,000000,6,test,1F5742,1F5742,Latine,11F57493
+mauvaise segmentation,6043981,604398I,True,True,4,4,,False,False,True,299,0,0.728,101,0000000,7,test,6043981,604398I,Latine,60A35937
+caractère mal lu,IF78FJU4,IF78FJU4,True,False,5,5,,False,False,False,508,0,0.783,43,00000000,8,test,IF78FJU4,IF78FJU4,Latine,SIF78900
+correcte,51A89714,51A89714,True,False,0,0,,True,True,True,209,0,0.946,103,00000000,8,test,51A89714,51A89714,Latine,51A89714
+mauvaise segmentation,ZA513FU,ZA513FU,True,True,8,8,,False,False,False,663,0,0.855,118,0011111,7,test,ZA513FU,ZA513FU,Latine,SIG39460
+correcte,51F78904,51F78904,True,False,0,0,,True,True,True,687,0,0.885,98,00000000,8,test,51F78904,51F78904,Latine,51F78904
+caractère mal lu,51C24034,51C24034,True,False,2,2,,False,False,True,333,0,0.745,131,00000000,8,test,51C24034,51C24034,Latine,51G29034
+correcte,52Y6490,52Y6490,True,False,0,0,,True,True,False,174,0,0.844,111,0000000,7,test,52Y6490,52Y6490,Latine,52Y6490
+caractère mal lu,51G72237,51G72237,True,False,2,2,,False,False,False,548,0,0.843,60,00000000,8,test,51G72237,51G72237,Latine,51022237
+mauvaise segmentation,083,083,True,False,6,6,,False,False,False,30,0,0.754,60,000,3,test,083,083,Latine,VUG3GTY
+mauvaise segmentation,000,00O,True,False,7,6,,False,False,False,30,1,0.623,45,000,3,test,000,00O,Latine,GAMOUNT
+correcte,51A01204,51A01204,True,True,0,0,,True,True,True,100,0,0.792,115,00000000,8,test,51A01204,51A01204,Latine,51A01204
+mauvaise segmentation,59P229729,59P229729,True,True,5,5,,False,False,False,366,0,0.812,80,000011111,9,test,59P229729,59P229729,Latine,2929
+caractère mal lu,51C01440,51C01440,True,False,1,1,,False,False,True,392,0,0.926,107,00000000,8,test,51C01440,51C01440,Latine,51G01440
+mauvaise segmentation,171,I71,True,False,6,5,,False,False,False,440,0,0.77,49,000,3,test,171,I71,Latine,SIGN7186
+mauvaise segmentation,66K9S118,66K9S118,True,True,4,4,,False,False,False,238,0,0.917,135,00001111,8,test,66K9S118,66K9S118,Latine,66K9
+non détectée,,,False,True,5,5,,False,False,False,419,0,0.0,117,,0,test,,,,P5688
+caractère mal lu,6IF13251,6IF13251,True,False,2,2,,False,False,True,694,0,0.817,101,00000000,8,test,6IF13251,6IF13251,Latine,51F13251
+correcte,51A65474,51A65474,True,False,0,0,,True,True,True,537,0,0.88,92,00000000,8,test,51A65474,51A65474,Latine,51A65474
+mauvaise segmentation,7246Z1,7246Z1,True,True,5,5,,False,False,False,268,0,0.77,93,001111,6,test,7246Z1,7246Z1,Latine,ZSZZ
+correcte,51G43630,51G43630,True,False,0,0,,True,True,True,755,0,0.846,79,00000000,8,test,51G43630,51G43630,Latine,51G43630
+caractère mal lu,51AO5227,51AO5227,True,False,1,1,,False,False,True,544,0,0.766,106,00000000,8,test,51AO5227,51AO5227,Latine,51A05227
+mauvaise segmentation,1555,1555,True,True,4,4,,False,False,False,592,0,0.848,70,1111,4,test,1555,1555,Latine,16088
+correcte,51F22261,51F22261,True,False,0,0,,True,True,False,77,0,0.682,97,00000000,8,test,51F22261,51F22261,Latine,51F22261
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,870,0,0.918,122,00000000,8,test,51F15585,51F15585,Latine,51F15585
+caractère mal lu,57F07973,57F07973,True,False,1,1,,False,False,True,372,0,0.709,105,00000000,8,test,57F07973,57F07973,Latine,51F07973
+mauvaise segmentation,PO,PO,True,False,8,8,,False,False,False,294,0,0.81,137,00,2,test,PO,PO,Latine,5IF32460
+correcte,51F79512,51F79512,True,True,0,0,,True,True,True,520,0,0.897,110,00000000,8,test,51F79512,51F79512,Latine,51F79512
+caractère mal lu,50LDOL411,50LD0L411,True,True,5,4,,False,False,False,796,0,0.806,84,000000000,9,test,50LDOL411,50LD0L411,Latine,SOLD06410
+non détectée,,,False,False,4,4,,False,False,False,536,0,0.0,53,,0,test,,,,80NG
+caractère mal lu,5276490,5276490,True,True,1,1,,False,False,False,635,0,0.918,101,0000000,7,test,5276490,5276490,Latine,52Y6490
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,512,0,0.97,132,00000000,8,test,60A35981,60A35981,Latine,60A35981
+mauvaise segmentation,51C5138322,51C513B322,True,False,3,3,,False,False,False,188,0,0.726,97,0000000000,10,test,51C5138322,51C513B322,Latine,51051332
+caractère mal lu,869T,869T,True,True,3,3,,False,False,False,567,0,0.837,64,0000,4,test,869T,869T,Latine,8905
+caractère mal lu,51FO7973,51FO7973,True,False,1,1,,False,False,True,691,0,0.876,86,00000000,8,test,51FO7973,51FO7973,Latine,51F07973
+non détectée,,,False,False,5,5,,False,False,False,637,0,0.0,43,,0,test,,,,GSTAR
+mauvaise segmentation,59131797,59131797,True,True,5,5,,False,False,False,516,0,0.774,71,00011111,8,test,59131797,59131797,Latine,1997
+mauvaise segmentation,O5IF4JZ4F0,O5IF4JZ4F0,True,False,9,9,,False,False,False,740,0,0.613,37,0000000000,10,test,O5IF4JZ4F0,O5IF4JZ4F0,Latine,STRI32488
+correcte,51F15585,51F15585,True,False,0,0,,True,True,True,83,0,0.882,102,00000000,8,test,51F15585,51F15585,Latine,51F15585
+mauvaise segmentation,54P11782,54P11782,True,True,5,5,,False,False,False,499,0,0.931,54,00001111,8,test,54P11782,54P11782,Latine,1582
+mauvaise segmentation,51A7264,51A7264,True,False,2,2,,False,False,True,767,0,0.622,120,0000000,7,test,51A7264,51A7264,Latine,51A72444
+caractère mal lu,51800QI,51800QI,True,False,5,5,,False,False,False,638,0,0.665,41,0000000,7,test,51800QI,51800QI,Latine,ST10099
+mauvaise segmentation,51F4IC614,51F4IC614,True,False,2,2,,False,False,True,143,0,0.845,103,000000000,9,test,51F4IC614,51F4IC614,Latine,51F44614
+mauvaise segmentation,77C139373,77C139373,True,True,5,5,,False,False,False,401,0,0.856,84,000011111,9,test,77C139373,77C139373,Latine,39393
+trop petite (< 30 px),,,False,False,5,5,,False,False,False,673,0,0.485,28,,0,test,,,,TOTAL
+trop petite (< 30 px),,,False,False,6,6,,False,False,False,673,1,0.0,20,,0,test,,,,AMOUNT
+non détectée,,,False,False,8,8,,False,False,False,546,0,0.0,50,,0,test,,,,GIF22029
+caractère mal lu,51AO5227,51AO5227,True,False,1,1,,False,False,True,222,0,0.742,85,00000000,8,test,51AO5227,51AO5227,Latine,51A05227
+caractère mal lu,C47781,C4778I,True,False,1,2,,False,False,False,364,0,0.556,50,000000,6,test,C47781,C4778I,Latine,C47281
+mauvaise segmentation,5LP93069,5LP93069,True,True,7,7,,False,False,False,802,0,0.761,82,00001111,8,test,5LP93069,5LP93069,Latine,89898
+mauvaise segmentation,498731Z75,49B731Z75,True,True,7,7,,False,False,False,266,0,0.808,66,000011111,9,test,498731Z75,49B731Z75,Latine,32915
+mauvaise segmentation,00QODF,00Q0DF,True,False,7,7,,False,False,False,869,0,0.726,45,000000,6,test,00QODF,00Q0DF,Latine,GST7188
+mauvaise segmentation,F65022UUBAI4HIM5,F65022UUBAI4HIM5,True,True,10,10,,False,False,False,113,0,0.733,359,0000001111111111,16,test,F65022UUBAI4HIM5,F65022UUBAI4HIM5,Latine,F65022
+caractère mal lu,54F44809,54F44809,True,False,3,3,,False,False,True,494,0,0.837,112,00000000,8,test,54F44809,54F44809,Latine,51F27809
+mauvaise segmentation,5HXI69592,5HX169592,True,True,5,5,,False,False,False,371,0,0.802,93,000011111,9,test,5HXI69592,5HX169592,Latine,6952
+mauvaise segmentation,59E139IJU,59E139IJU,True,True,7,7,,False,False,False,241,0,0.853,89,000011111,9,test,59E139IJU,59E139IJU,Latine,3950
+mauvaise segmentation,1F77836,1F77836,True,False,1,1,,False,False,True,162,0,0.781,87,0000000,7,test,1F77836,1F77836,Latine,51F77836
+correcte,51A65474,51A65474,True,False,0,0,,True,True,True,305,0,0.862,98,00000000,8,test,51A65474,51A65474,Latine,51A65474
+caractère mal lu,57A05L27,57A05L27,True,False,3,3,,False,False,False,557,0,0.808,46,00000000,8,test,57A05L27,57A05L27,Latine,STA05227
+caractère mal lu,1C51332,1C51332,True,False,2,2,,False,False,False,811,0,0.702,94,0000000,7,test,1C51332,1C51332,Latine,TG51332
+mauvaise segmentation,51741,5I74I,True,True,8,8,,False,False,False,210,0,0.848,114,00000,5,test,51741,5I74I,Latine,STR02923
+mauvaise segmentation,51AL16538,51AL16538,True,False,2,2,,False,False,True,434,0,0.82,148,000000000,9,test,51AL16538,51AL16538,Latine,51A16598
+correcte,51F63034,51F63O34,True,False,0,1,,True,False,True,681,0,0.869,134,00000000,8,test,51F63034,51F63O34,Latine,51F63034
+caractère mal lu,51G39466,51G39466,True,True,1,1,,False,False,False,304,0,0.678,74,00000000,8,test,51G39466,51G39466,Latine,51039466
+mauvaise segmentation,59P183738,59P183738,True,True,5,5,,False,False,False,27,0,0.718,78,000011111,9,test,59P183738,59P183738,Latine,83938
+mauvaise segmentation,68F26764,68F26764,True,True,6,6,,False,False,False,244,0,0.863,150,00001111,8,test,68F26764,68F26764,Latine,878F2
+mauvaise segmentation,JBT407U,JBT407U,True,False,8,8,,False,False,False,133,0,0.714,40,0000000,7,test,JBT407U,JBT407U,Latine,ETE28329
+correcte,51F31118,51F311I8,True,True,0,1,,True,False,True,89,0,0.925,103,00000000,8,test,51F31118,51F311I8,Latine,51F31118
+mauvaise segmentation,51C513J32,51C513J32,True,False,2,2,,False,False,False,834,0,0.828,106,000000000,9,test,51C513J32,51C513J32,Latine,51051332
+correcte,51G42971,51G42971,True,False,0,0,,True,True,True,150,0,0.86,134,00000000,8,test,51G42971,51G42971,Latine,51G42971
+mauvaise segmentation,514U527,5I4U527,True,True,2,3,,False,False,False,16,0,0.849,91,0000000,7,test,514U527,5I4U527,Latine,51405227
+caractère mal lu,51A89711,51A8971I,True,False,1,1,,False,False,True,600,0,0.919,101,00000000,8,test,51A89711,51A8971I,Latine,51A89714
+mauvaise segmentation,65AND,65AND,True,True,2,2,,False,False,False,560,0,0.856,194,00000,5,test,65AND,65AND,Latine,0X65AND
+correcte,51F22261,51F22261,True,False,0,0,,True,True,True,502,0,0.675,110,00000000,8,test,51F22261,51F22261,Latine,51F22261
+mauvaise segmentation,53LDI83474,53LD183474,True,True,8,8,,False,False,False,139,0,0.592,96,0000011111,10,test,53LDI83474,53LD183474,Latine,83901
+correcte,51F04877,51F04877,True,False,0,0,,True,True,True,279,0,0.84,116,00000000,8,test,51F04877,51F04877,Latine,51F04877
+mauvaise segmentation,JOC1Z3774,J0C1Z3774,True,True,7,7,,False,False,False,644,0,0.889,77,000011111,9,test,JOC1Z3774,J0C1Z3774,Latine,23791
+mauvaise segmentation,51C5056T3,51C5056T3,True,True,3,3,,False,False,True,400,0,0.776,102,000000000,9,test,51C5056T3,51C5056T3,Latine,51G50553
+caractère mal lu,51070UV9,5I070UV9,True,True,3,4,,False,False,False,736,0,0.929,94,00000000,8,test,51070UV9,5I070UV9,Latine,51010039
+mauvaise segmentation,25,25,True,False,6,6,,False,False,True,680,0,0.89,95,00,2,test,25,25,Latine,51A85325
+mauvaise segmentation,59C1309Z9,59C1309Z9,True,True,6,6,,False,False,False,301,0,0.813,39,000011111,9,test,59C1309Z9,59C1309Z9,Latine,3999
+correcte,51A89714,51A89714,True,False,0,0,,True,True,True,282,0,0.717,106,00000000,8,test,51A89714,51A89714,Latine,51A89714
+mauvaise segmentation,L791859,L79I859,True,True,4,4,,False,False,False,149,0,0.79,91,0001111,7,test,L791859,L79I859,Latine,6859
+mauvaise segmentation,8H5113789,8H5113789,True,True,5,5,,False,False,False,19,0,0.836,93,000011111,9,test,8H5113789,8H5113789,Latine,89789
+mauvaise segmentation,5155040,5155040,True,True,4,4,,False,False,False,8,0,0.889,42,0011111,7,test,5155040,5155040,Latine,59050
+mauvaise segmentation,51R4OF264,51R4OF264,True,False,5,5,,False,False,True,221,0,0.863,73,000000000,9,test,51R4OF264,51R4OF264,Latine,51A01204
+mauvaise segmentation,5IEIPI,5IEIPI,True,True,7,7,,False,False,True,7,0,0.79,159,111111,6,test,5IEIPI,5IEIPI,Latine,51A69172
+mauvaise segmentation,59VZ4UB84,59VZ4UB84,True,True,5,5,,False,False,False,648,0,0.862,54,000011111,9,test,59VZ4UB84,59VZ4UB84,Latine,5984
+mauvaise segmentation,1F22029,1F22O29,True,False,1,2,,False,False,True,505,0,0.59,106,0000000,7,test,1F22029,1F22O29,Latine,51F22029
+mauvaise segmentation,RJI8649HE,RJ1B649HE,True,False,8,8,,False,False,False,538,0,0.507,49,000000000,9,test,RJI8649HE,RJ1B649HE,Latine,GSTS950
+mauvaise segmentation,51F788270,51F78827O,True,False,1,2,,False,False,True,437,0,0.764,107,000000000,9,test,51F788270,51F78827O,Latine,51F88270
+caractère mal lu,NJIYR1118,NJ1YR1118,True,True,7,7,,False,False,False,430,0,0.891,95,000000000,9,test,NJIYR1118,NJ1YR1118,Latine,SUBJECT18
+correcte,51F22029,51F22029,True,False,0,0,,True,True,True,732,0,0.93,105,00000000,8,test,51F22029,51F22029,Latine,51F22029
+mauvaise segmentation,598125157,59B125157,True,True,7,8,,False,False,False,76,0,0.7,93,000011111,9,test,598125157,59B125157,Latine,2989
+mauvaise segmentation,29A517196,29A517196,True,False,1,1,,False,False,True,114,0,0.785,83,000000000,9,test,29A517196,29A517196,Latine,29A51796
+caractère mal lu,41501NC08,41501NC08,True,False,1,1,,False,False,False,67,0,0.826,158,000000000,9,test,41501NC08,41501NC08,Latine,41501NG08
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,509,0,0.735,96,00000000,8,test,60A35981,60A35981,Latine,60A35981
+correcte,86A06642,86A06642,True,False,0,0,,True,True,True,159,0,0.813,88,00000000,8,test,86A06642,86A06642,Latine,86A06642
+mauvaise segmentation,51F5582,51F5582,True,False,1,1,,False,False,True,503,0,0.714,133,0000000,7,test,51F5582,51F5582,Latine,51F55827
+mauvaise segmentation,59N187515,59N187515,True,True,5,5,,False,False,False,623,0,0.797,81,000011111,9,test,59N187515,59N187515,Latine,87915
+caractère mal lu,5IFE1717,5IFE17I7,True,False,7,8,,False,False,False,31,0,0.747,45,00000000,8,test,5IFE1717,5IFE17I7,Latine,RM032018
+mauvaise segmentation,11N,11N,True,True,4,4,,False,False,False,148,0,0.749,91,000,3,test,11N,11N,Latine,8999
+mauvaise segmentation,51A961141,51A961I41,True,False,1,1,,False,False,True,734,0,0.866,83,000000000,9,test,51A961141,51A961I41,Latine,51A96141
+caractère mal lu,51F32688,51F32688,True,False,1,1,,False,False,True,489,0,0.95,76,00000000,8,test,51F32688,51F32688,Latine,51F32488
+mauvaise segmentation,59L7567Z0,59L7567Z0,True,True,9,9,,False,False,False,228,0,0.851,41,000011111,9,test,59L7567Z0,59L7567Z0,Latine,SR28
+mauvaise segmentation,I8,I8,True,False,7,7,,False,False,True,381,0,0.871,94,00,2,test,I8,I8,Latine,51A85325
+caractère mal lu,51F15586,51F15586,True,False,1,1,,False,False,True,163,0,0.881,76,00000000,8,test,51F15586,51F15586,Latine,51F15585
+mauvaise segmentation,16ar_H8,16ar_H8,True,False,7,7,3.0019963616315124,False,False,True,343,0,0.866,52,0000,4,test,16H8,16H8,Maroc normale,51F22029
+mauvaise segmentation,S6IJ,S6IJ,True,False,6,6,,False,False,False,355,0,0.682,50,0000,4,test,S6IJ,S6IJ,Latine,5ZY6490
+caractère mal lu,5TB6JD54,5TB6JD54,True,False,5,5,,False,False,False,224,0,0.825,47,00000000,8,test,5TB6JD54,5TB6JD54,Latine,GTF63034
+mauvaise segmentation,5916IZIJ,5916IZ1J,True,True,7,7,,False,False,False,115,0,0.726,94,00011111,8,test,5916IZIJ,5916IZ1J,Latine,6929
+correcte,51F61712,51F61712,True,False,0,0,,True,True,True,700,0,0.899,71,00000000,8,test,51F61712,51F61712,Latine,51F61712
+mauvaise segmentation,J49285,J49285,True,True,1,1,,False,False,False,66,0,0.78,91,011111,6,test,J49285,J49285,Latine,49285
+mauvaise segmentation,LN1856,LN1856,True,True,3,3,,False,False,False,743,0,0.944,61,001111,6,test,LN1856,LN1856,Latine,1855
+mauvaise segmentation,F811,F81I,True,True,3,4,,False,False,False,208,0,0.793,49,0111,4,test,F811,F81I,Latine,20801
+caractère mal lu,51T15585,51T15585,True,True,3,3,,False,False,False,278,0,0.863,110,00000000,8,test,51T15585,51T15585,Latine,GIF15585
+mauvaise segmentation,11Z765,11Z765,True,True,6,6,,False,False,False,604,0,0.715,81,001111,6,test,11Z765,11Z765,Latine,2959
+correcte,56N0666,56N0666,True,True,0,0,,True,True,False,329,0,0.879,111,0000000,7,test,56N0666,56N0666,Latine,56N0666
+correcte,51A69172,51A69172,True,False,0,0,,True,True,True,753,0,0.79,108,00000000,8,test,51A69172,51A69172,Latine,51A69172
+correcte,51F82606,51F82606,True,False,0,0,,True,True,True,326,0,0.948,103,00000000,8,test,51F82606,51F82606,Latine,51F82606
+correcte,51A55433,51A55433,True,False,0,0,,True,True,True,57,0,0.911,118,00000000,8,test,51A55433,51A55433,Latine,51A55433
+caractère mal lu,61F59DII,61F59DI1,True,False,5,4,,False,False,False,759,0,0.894,48,00000000,8,test,61F59DII,61F59DI1,Latine,STF59011
+caractère mal lu,51F20756,51F20756,True,False,1,1,,False,False,True,628,0,0.8,107,00000000,8,test,51F20756,51F20756,Latine,51F20754
+correcte,51F22029,51F22029,True,False,0,0,,True,True,True,405,0,0.714,100,00000000,8,test,51F22029,51F22029,Latine,51F22029
+non détectée,,,False,True,5,5,,False,False,False,205,0,0.0,43,,0,test,,,,K7190
+mauvaise segmentation,5129346,5129346,True,True,5,5,,False,False,False,297,0,0.787,78,0011111,7,test,5129346,5129346,Latine,299216
+non détectée,,,False,False,6,6,,False,False,False,173,0,0.0,61,,0,test,,,,QH3346
+mauvaise segmentation,4ar_D|ar_A77ar_A52,4ar_D|ar_A77ar_A52,True,True,6,5,,False,False,False,702,0,0.752,105,000000000,9,test,4D|A77A52,4DA77A52,Maroc normale,5TK77529
+mauvaise segmentation,7F32488,7F32488,True,False,2,2,,False,False,True,873,0,0.847,122,0000000,7,test,7F32488,7F32488,Latine,51F32488
+caractère mal lu,BN5390,BN5390,True,False,1,1,,False,False,False,62,0,0.665,57,000000,6,test,BN5390,BN5390,Latine,BM5390
+caractère mal lu,1113,11I3,True,True,3,3,,False,False,False,94,0,0.92,139,0000,4,test,1113,11I3,Latine,65X3
+caractère mal lu,51C49539,51C49539,True,False,1,1,,False,False,True,522,0,0.861,85,00000000,8,test,51C49539,51C49539,Latine,51G49539
+correcte,51G51008,51G51008,True,False,0,0,,True,True,True,574,0,0.894,115,00000000,8,test,51G51008,51G51008,Latine,51G51008
+mauvaise segmentation,EJILJI650,EJ1LJI650,True,True,7,7,,False,False,False,24,0,0.835,70,000111111,9,test,EJILJI650,EJ1LJI650,Latine,25950
+mauvaise segmentation,59XI56479,59XI56479,True,True,6,6,,False,False,False,460,0,0.77,97,000011111,9,test,59XI56479,59XI56479,Latine,564919
+caractère mal lu,51C67360,51C67360,True,False,3,3,,False,False,False,127,0,0.804,102,00000000,8,test,51C67360,51C67360,Latine,51647340
+correcte,51G51008,51G51008,True,False,0,0,,True,True,True,745,0,0.727,87,00000000,8,test,51G51008,51G51008,Latine,51G51008
+mauvaise segmentation,2P686,2P686,True,True,3,3,,False,False,False,704,0,0.824,98,00000,5,test,2P686,2P686,Latine,62P5688
+mauvaise segmentation,51AL77529,51AL77529,True,False,1,1,,False,False,True,793,0,0.95,113,000000000,9,test,51AL77529,51AL77529,Latine,51A77529
+caractère mal lu,80N637614,80N637614,True,False,1,1,,False,False,False,237,0,0.865,114,000000000,9,test,80N637614,80N637614,Latine,80NG37614
+caractère mal lu,2QA43914,2QA43914,True,False,1,1,,False,False,True,237,1,0.812,49,00000000,8,test,2QA43914,2QA43914,Latine,29A43914
+mauvaise segmentation,ODUIDQZ417,0DUIDQZ417,True,False,7,7,,False,False,False,60,0,0.905,64,0000000000,10,test,ODUIDQZ417,0DUIDQZ417,Latine,SOLD06411
+mauvaise segmentation,HICIJ04753,H1CIJ04753,True,False,7,6,,False,False,False,661,0,0.819,52,0000000000,10,test,HICIJ04753,H1CIJ04753,Latine,51050553
+mauvaise segmentation,9S4911,9S4911,True,True,5,5,,False,False,False,589,0,0.696,80,000000,6,test,9S4911,9S4911,Latine,9292018
+non détectée,,,False,False,7,7,,False,False,False,61,0,0.0,34,,0,test,,,,GSTS889
+caractère mal lu,51C31L83,51C31L83,True,False,3,3,,False,False,False,289,0,0.678,123,00000000,8,test,51C31L83,51C31L83,Latine,51003183
+mauvaise segmentation,29A517196,29A517I96,True,False,1,1,,False,False,True,627,0,0.796,108,000000000,9,test,29A517196,29A517I96,Latine,29A51796
+non détectée,,,False,True,5,5,,False,False,False,29,0,0.0,122,,0,test,,,,MH591
+caractère mal lu,51GJ42971,51GJ42971,True,False,3,3,,False,False,False,652,0,0.777,154,000000000,9,test,51GJ42971,51GJ42971,Latine,151042971
+correcte,51F89357,51F89357,True,False,0,0,,True,True,True,316,0,0.831,120,00000000,8,test,51F89357,51F89357,Latine,51F89357
+caractère mal lu,51A16508,51A165O8,True,False,1,1,,False,False,True,79,0,0.865,99,00000000,8,test,51A16508,51A165O8,Latine,51A16598
+mauvaise segmentation,65124474,65I24474,True,True,6,6,,False,False,False,153,0,0.834,243,00001111,8,test,65124474,65I24474,Latine,65NZ
+non détectée,,,False,True,4,4,,False,False,False,781,0,0.305,110,,0,test,,,,0656
+mauvaise segmentation,59T165550,59T165550,True,True,6,6,,False,False,False,496,0,0.773,89,000011111,9,test,59T165550,59T165550,Latine,85950
+mauvaise segmentation,E1,E1,True,True,5,5,,False,False,False,484,0,0.721,49,01,2,test,E1,E1,Latine,12875
+caractère mal lu,51A7Z464,51A7Z464,True,False,2,2,,False,False,True,432,0,0.605,116,00000000,8,test,51A7Z464,51A7Z464,Latine,51A72444
+caractère mal lu,5OLD04Z77,5OLD04Z77,True,False,4,4,,False,False,False,826,0,0.647,127,000000000,9,test,5OLD04Z77,5OLD04Z77,Latine,SOLD04411
+mauvaise segmentation,7OLI37095,7OL137095,True,True,5,5,,False,False,False,4,0,0.881,48,000011111,9,test,7OLI37095,7OL137095,Latine,37098
+mauvaise segmentation,91183IJEI74,911B3IJEI74,True,False,9,9,,False,False,False,59,0,0.667,60,00000000000,11,test,91183IJEI74,911B3IJEI74,Latine,STTG3084
+mauvaise segmentation,H,H,True,True,5,5,,False,False,False,836,0,0.694,71,0,1,test,H,H,Latine,IT860
+mauvaise segmentation,IEIA4IJE94,1EIA4IJE94,True,False,8,8,,False,False,False,384,0,0.714,37,0000000000,10,test,IEIA4IJE94,1EIA4IJE94,Latine,STARTERS
+mauvaise segmentation,51EAJ72W10,51EAJ72W10,True,False,3,3,,False,False,True,36,0,0.922,106,0000000000,10,test,51EAJ72W10,51EAJ72W10,Latine,51A72110
+caractère mal lu,57C5992C,57C5992C,True,True,5,5,,False,False,False,93,0,0.833,113,00000000,8,test,57C5992C,57C5992C,Latine,GST59323
+mauvaise segmentation,|2124ar_A|,|2124ar_A|,True,True,5,5,,False,False,False,169,0,0.781,96,1111111,7,test,2124A,2124A,Maroc normale,F68250
+mauvaise segmentation,4JIT73029,4J1T73029,True,False,4,3,,False,False,True,347,0,0.708,89,000000000,9,test,4JIT73029,4J1T73029,Latine,51F73029
+caractère mal lu,51G20536,51G20536,True,False,1,1,,False,False,False,256,0,0.823,89,00000000,8,test,51G20536,51G20536,Latine,51020536
+non détectée,,,False,False,7,7,,False,False,False,599,0,0.0,35,,0,test,,,,0029493
+correcte,60A35981,60A3598I,True,False,0,1,,True,False,True,583,0,0.753,78,00000000,8,test,60A35981,60A3598I,Latine,60A35981
+caractère mal lu,5NF15585,5NF15585,True,True,2,2,,False,False,False,164,0,0.784,107,11111111,8,test,5NF15585,5NF15585,Latine,SIF15585
+correcte,51G37307,51G37307,True,False,0,0,,True,True,True,657,0,0.587,126,00000000,8,test,51G37307,51G37307,Latine,51G37307
+correcte,MH20EE7598,MH20EE7598,True,False,0,0,,True,True,False,1,0,0.907,159,0000000000,10,test,MH20EE7598,MH20EE7598,Latine,MH20EE7598
+non détectée,,,False,False,6,6,,False,False,False,410,0,0.0,38,,0,test,,,,8H5390
+non détectée,,,False,False,6,6,,False,False,False,176,0,0.0,51,,0,test,,,,BH5262
+trop petite (< 30 px),,,False,True,5,5,,False,False,False,176,1,0.0,21,,0,test,,,,TOTAL
+non détectée,,,False,False,8,8,,False,False,True,725,0,0.473,135,,0,test,,,,51G43947
+mauvaise segmentation,,,True,True,8,8,,False,False,False,858,0,0.8,109,,0,test,,,Latine,SILK2018
+mauvaise segmentation,6BJ5,6BJ5,True,False,7,7,,False,False,False,603,0,0.723,61,0000,4,test,6BJ5,6BJ5,Latine,GZA05195
+caractère mal lu,51C20536,51C20536,True,False,1,1,,False,False,True,756,0,0.875,110,00000000,8,test,51C20536,51C20536,Latine,51G20536
+caractère mal lu,51A96767,51A96767,True,False,3,3,,False,False,True,296,0,0.642,107,00000000,8,test,51A96767,51A96767,Latine,51A96141
+correcte,51F31118,51F31118,True,False,0,0,,True,True,True,345,0,0.947,113,00000000,8,test,51F31118,51F31118,Latine,51F31118
+mauvaise segmentation,BM9T0,BM9T0,True,False,4,4,,False,False,False,45,0,0.697,59,00000,5,test,BM9T0,BM9T0,Latine,RM5390
+non détectée,,,False,False,8,8,,False,False,True,3,0,0.0,42,,0,test,,,,51F78512
+correcte,51F73029,51F73O29,True,False,0,1,,True,False,True,491,0,0.782,79,00000000,8,test,51F73029,51F73O29,Latine,51F73029
+mauvaise segmentation,5619074,5619074,True,True,6,6,,False,False,False,200,0,0.759,90,0001111,7,test,5619074,5619074,Latine,9959
+mauvaise segmentation,60114632,60I14632,True,True,5,5,,False,False,False,514,0,0.856,288,00001111,8,test,60114632,60I14632,Latine,60U1
+mauvaise segmentation,4IZINI11NE,4IZIN111NE,True,True,9,9,,False,False,False,33,0,0.746,88,0000001111,10,test,4IZINI11NE,4IZIN111NE,Latine,SIFZZZEL
+correcte,51F88270,51F88270,True,False,0,0,,True,True,True,37,0,0.846,108,00000000,8,test,51F88270,51F88270,Latine,51F88270
+mauvaise segmentation,5EH,5EH,True,False,3,3,,False,False,False,791,0,0.808,108,000,3,test,5EH,5EH,Latine,S32H
+mauvaise segmentation,533V208217,533V208217,True,True,6,6,,False,False,False,713,0,0.775,85,0000011111,10,test,533V208217,533V208217,Latine,58212
+mauvaise segmentation,1I,1I,True,False,4,4,,False,False,False,216,0,0.78,107,00,2,test,1I,1I,Latine,80NG
+mauvaise segmentation,591N69574,591N69574,True,True,7,7,,False,False,False,261,0,0.769,57,000011111,9,test,591N69574,591N69574,Latine,695915
+caractère mal lu,51C31691,51C31691,True,False,1,1,,False,False,True,217,0,0.989,91,00000000,8,test,51C31691,51C31691,Latine,51G31691
+mauvaise segmentation,EXIG517DB,EX1G517DB,True,False,8,7,,False,False,False,500,0,0.813,55,000000000,9,test,EXIG517DB,EX1G517DB,Latine,61661008
+correcte,51A77529,51A77529,True,False,0,0,,True,True,True,789,0,0.823,112,00000000,8,test,51A77529,51A77529,Latine,51A77529
+caractère mal lu,5IAB9172,5IAB9172,True,False,3,3,,False,False,True,878,0,0.705,47,00000000,8,test,5IAB9172,5IAB9172,Latine,51A69122
+correcte,51A01204,51A01204,True,False,0,0,,True,True,True,193,0,0.777,100,00000000,8,test,51A01204,51A01204,Latine,51A01204
+mauvaise segmentation,EHHZ,EHHZ,True,False,6,6,,False,False,False,863,0,0.545,96,0000,4,test,EHHZ,EHHZ,Latine,DSOBPCZ
+non détectée,,,False,False,4,4,,False,False,False,863,1,0.0,49,,0,test,,,,RICE
+mauvaise segmentation,1A72078,1A72078,True,False,1,1,,False,False,True,295,0,0.835,95,0000000,7,test,1A72078,1A72078,Latine,51A72078
+correcte,51A89714,51A89714,True,False,0,0,,True,True,True,479,0,0.886,84,00000000,8,test,51A89714,51A89714,Latine,51A89714
+caractère mal lu,51F44616,51F44616,True,False,1,1,,False,False,True,195,0,0.875,90,00000000,8,test,51F44616,51F44616,Latine,51F44614
+mauvaise segmentation,51A012J04,51A012J04,True,False,1,1,,False,False,True,871,0,0.858,96,000000000,9,test,51A012J04,51A012J04,Latine,51A01204
+mauvaise segmentation,5IIBR1,5II8R1,True,False,6,6,,False,False,False,265,0,0.609,39,000000,6,test,5IIBR1,5II8R1,Latine,5TF24614
+correcte,51F59011,51F59011,True,False,0,0,,True,True,True,780,0,0.925,146,00000000,8,test,51F59011,51F59011,Latine,51F59011
+correcte,51F06948,51F06948,True,False,0,0,,True,True,True,764,0,0.726,95,00000000,8,test,51F06948,51F06948,Latine,51F06948
+mauvaise segmentation,9DN9J14,9DN9J14,True,False,5,5,,False,False,False,315,0,0.892,58,0000000,7,test,9DN9J14,9DN9J14,Latine,GTA09214
+mauvaise segmentation,IN4H34,IN4H34,True,False,6,6,,False,False,False,464,0,0.749,44,000000,6,test,IN4H34,IN4H34,Latine,SIT69038
+mauvaise segmentation,EJ2COIHZ,EJ2C0IHZ,True,False,9,8,,False,False,False,350,0,0.843,50,00000000,8,test,EJ2COIHZ,EJ2C0IHZ,Latine,QTY690088
+correcte,51F69259,51F69259,True,False,0,0,,True,True,True,671,0,0.731,97,00000000,8,test,51F69259,51F69259,Latine,51F69259
+mauvaise segmentation,4F270,4F270,True,True,5,5,,False,False,False,761,0,0.93,104,00000,5,test,4F270,4F270,Latine,51422110
+mauvaise segmentation,59T188808,59T188808,True,True,7,7,,False,False,False,721,0,0.689,91,000011111,9,test,59T188808,59T188808,Latine,85900
+mauvaise segmentation,JJIFA4015,JJIFA40I5,True,False,8,8,,False,False,False,236,0,0.864,44,000000000,9,test,JJIFA4015,JJIFA40I5,Latine,GSTS525
+mauvaise segmentation,DJOFAIOHV,DJ0FAIOHV,True,False,9,9,,False,False,False,794,0,0.806,60,000000000,9,test,DJOFAIOHV,DJ0FAIOHV,Latine,SIT64814
+non détectée,,,False,True,4,4,,False,False,False,585,0,0.0,63,,0,test,,,,MAKE
+mauvaise segmentation,97299571,9729957I,True,True,6,6,,False,False,False,280,0,0.869,79,11111111,8,test,97299571,9729957I,Latine,129123950
+correcte,51A05227,51A05227,True,False,0,0,,True,True,True,447,0,0.828,96,00000000,8,test,51A05227,51A05227,Latine,51A05227
+correcte,51A77529,51A77529,True,False,0,0,,True,True,True,246,0,0.729,109,00000000,8,test,51A77529,51A77529,Latine,51A77529
+caractère mal lu,57C5700R,57C5700R,True,True,4,4,,False,False,False,625,0,0.792,98,00000000,8,test,57C5700R,57C5700R,Latine,51051008
+caractère mal lu,9AJ51796,9AJ51796,True,False,2,2,,False,False,True,144,0,0.918,127,00000000,8,test,9AJ51796,9AJ51796,Latine,29A51796
+caractère mal lu,51AO1204,51AO1204,True,False,1,1,,False,False,True,328,0,0.741,87,00000000,8,test,51AO1204,51AO1204,Latine,51A01204
+caractère mal lu,E3EZ,E3EZ,True,True,4,4,,False,False,False,798,0,0.786,95,1111,4,test,E3EZ,E3EZ,Latine,8592
+trop petite (< 30 px),I,I,True,False,4,4,,False,False,False,469,0,0.752,26,1,1,test,I,I,Latine,DATE
+mauvaise segmentation,WW4THJ441481ZFZ,WW4THJ44I481ZFZ,True,True,9,9,,False,False,False,271,0,0.786,128,000000000111111,15,test,WW4THJ441481ZFZ,WW4THJ44I481ZFZ,Latine,481ZFZ
+non détectée,,,False,False,6,6,,False,False,False,438,0,0.0,103,,0,test,,,,OA5591
+mauvaise segmentation,30VE359R,30VE359R,True,False,3,3,,False,False,False,74,0,0.78,105,00000000,8,test,30VE359R,30VE359R,Latine,30V3993
+mauvaise segmentation,9481195BD,94B1195BD,True,True,6,6,,False,False,False,103,0,0.714,92,000011111,9,test,9481195BD,94B1195BD,Latine,1958
+mauvaise segmentation,51FZ88270,51FZ88270,True,False,1,1,,False,False,True,442,0,0.829,99,000000000,9,test,51FZ88270,51FZ88270,Latine,51F88270
+correcte,51F49142,51F49142,True,False,0,0,,True,True,True,78,0,0.865,136,00000000,8,test,51F49142,51F49142,Latine,51F49142
+non détectée,,,False,False,5,5,,False,False,False,622,0,0.0,30,,0,test,,,,12031
+mauvaise segmentation,PL5GK,PL5GK,True,False,2,2,,False,False,False,622,1,0.597,83,00000,5,test,PL5GK,PL5GK,Latine,PL5ILGK
+mauvaise segmentation,JA6UAR,JA6UAR,True,False,1,1,,False,False,False,649,0,0.899,201,000000,6,test,JA6UAR,JA6UAR,Latine,JA62UAR
+caractère mal lu,53Z1630,53Z1630,True,False,2,2,,False,False,False,518,0,0.84,42,0000000,7,test,53Z1630,53Z1630,Latine,5021630
+caractère mal lu,781ZJ,781ZJ,True,True,4,4,,False,False,False,861,0,0.734,107,00000,5,test,781ZJ,781ZJ,Latine,79284
+caractère mal lu,TNAIBZ0768,TNA1BZ0768,True,False,2,1,,False,False,False,104,0,0.79,80,0000000000,10,test,TNAIBZ0768,TNA1BZ0768,Latine,TN21BZ0768
+correcte,51A89714,51A89714,True,False,0,0,,True,True,True,308,0,0.844,98,00000000,8,test,51A89714,51A89714,Latine,51A89714
+mauvaise segmentation,75FHZ9831,75FHZ983I,True,True,7,7,,False,False,False,412,0,0.708,89,000011111,9,test,75FHZ9831,75FHZ983I,Latine,29850
+mauvaise segmentation,4JIIIJ47741,4J1IIJ47741,True,False,9,9,,False,False,False,543,0,0.791,111,00000000000,11,test,4JIIIJ47741,4J1IIJ47741,Latine,5TF04275
+trop petite (< 30 px),,,False,True,4,4,,False,False,False,666,0,0.0,21,,0,test,,,,ITEM
+mauvaise segmentation,5II0096,5II0096,True,True,3,3,,False,False,True,465,0,0.751,93,0000000,7,test,5II0096,5II0096,Latine,51G10096
+caractère mal lu,5IF35613,5IF35613,True,False,1,1,,False,False,True,334,0,0.663,89,00000000,8,test,5IF35613,5IF35613,Latine,51F35613
+non détectée,,,False,False,8,8,,False,False,True,708,0,0.458,110,,0,test,,,,51G25181
+caractère mal lu,V827PFB,V827PF8,True,False,1,2,,False,False,False,121,0,0.711,79,0000000,7,test,V827PFB,V827PF8,Latine,W827PFB
+caractère mal lu,477PPHPZ,477PPHPZ,True,True,8,8,,False,False,False,772,0,0.888,110,00001111,8,test,477PPHPZ,477PPHPZ,Latine,SIR68285
+mauvaise segmentation,591151906,59I15I906,True,True,6,6,,False,False,False,646,0,0.921,100,000011111,9,test,591151906,59I15I906,Latine,50901
+correcte,51F27809,51F27809,True,False,0,0,,True,True,True,95,0,0.877,105,00000000,8,test,51F27809,51F27809,Latine,51F27809
+correcte,51F22261,51F22261,True,False,0,0,,True,True,True,777,0,0.806,103,00000000,8,test,51F22261,51F22261,Latine,51F22261
+mauvaise segmentation,BUVG88LM,8UVG88LM,True,False,8,8,,False,False,False,185,0,0.752,45,00000000,8,test,BUVG88LM,8UVG88LM,Latine,SIT6SR
+non détectée,,,False,False,6,6,,False,False,False,183,0,0.456,31,,0,test,,,,RECORD
+mauvaise segmentation,I6AIR6,I6AIR6,True,True,5,5,,False,False,False,712,0,0.816,319,000000,6,test,I6AIR6,I6AIR6,Latine,4DAHORD
+non détectée,,,False,False,7,7,,False,False,False,481,0,0.0,45,,0,test,,,,GSTS829
+correcte,JA799,JA799,True,False,0,0,,True,True,False,473,0,0.756,62,00000,5,test,JA799,JA799,Latine,JA799
+mauvaise segmentation,513134,513I34,True,True,6,6,,False,False,False,577,0,0.746,95,001111,6,test,513134,513I34,Latine,BARZ
+mauvaise segmentation,11474JI787,11474JI7B7,True,False,8,9,,False,False,False,429,0,0.826,60,0000000000,10,test,11474JI787,11474JI7B7,Latine,51625181
+mauvaise segmentation,59182787,59182787,True,True,4,4,,False,False,False,808,0,0.803,94,00011111,8,test,59182787,59182787,Latine,82987
+mauvaise segmentation,53R5OZII,53R50ZI1,True,True,7,7,,False,False,False,398,0,0.708,81,00001111,8,test,53R5OZII,53R50ZI1,Latine,8285
+caractère mal lu,51C37675,51C37675,True,False,1,1,,False,False,True,727,0,0.92,134,00000000,8,test,51C37675,51C37675,Latine,51G37675
+correcte,51F78904,51F789O4,True,False,0,1,,True,False,True,662,0,0.914,94,00000000,8,test,51F78904,51F789O4,Latine,51F78904
+caractère mal lu,5IA89714,5IA89714,True,False,1,1,,False,False,True,192,0,0.536,105,00000000,8,test,5IA89714,5IA89714,Latine,51A89714
+mauvaise segmentation,5IFE06532,5IFE06532,True,False,2,2,,False,False,True,116,0,0.735,129,000000000,9,test,5IFE06532,5IFE06532,Latine,51F06532
+correcte,51F22029,51F22O29,True,False,0,1,,True,False,True,658,0,0.728,104,00000000,8,test,51F22029,51F22O29,Latine,51F22029
+mauvaise segmentation,1C25181,1C25181,True,False,2,2,,False,False,True,129,0,0.792,103,0000000,7,test,1C25181,1C25181,Latine,51G25181
+correcte,51F16159,51F16159,True,False,0,0,,True,True,True,21,0,0.824,128,00000000,8,test,51F16159,51F16159,Latine,51F16159
+mauvaise segmentation,ITIZ56Z6I,ITIZ56Z6I,True,False,4,4,,False,False,False,88,0,0.885,139,000000000,9,test,ITIZ56Z6I,ITIZ56Z6I,Latine,TII5661
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,147,0,0.887,110,00000000,8,test,51F07973,51F07973,Latine,51F07973
+mauvaise segmentation,S08736638,S08736638,True,True,5,5,,False,False,False,815,0,0.815,49,000011111,9,test,S08736638,S08736638,Latine,36678
+trop petite (< 30 px),,,False,False,6,6,,False,False,False,380,0,0.0,28,,0,test,,,,8H5262
+non détectée,,,False,True,4,4,,False,False,False,378,0,0.0,42,,0,test,,,,5206
+correcte,60A35981,60A35981,True,False,0,0,,True,True,True,227,0,0.81,90,00000000,8,test,60A35981,60A35981,Latine,60A35981
+correcte,51A89714,51A89714,True,False,0,0,,True,True,True,196,0,0.83,78,00000000,8,test,51A89714,51A89714,Latine,51A89714
+trop petite (< 30 px),,,False,False,8,8,,False,False,False,272,0,0.0,24,,0,test,,,,THANKYOU
+mauvaise segmentation,51GII0204,51GI1O204,True,False,3,3,,False,False,True,832,0,0.603,94,000000000,9,test,51GII0204,51GI1O204,Latine,51G10209
+mauvaise segmentation,517A9616I,5I7A96I6I,True,False,3,5,,False,False,True,110,0,0.758,116,000000000,9,test,517A9616I,5I7A96I6I,Latine,51A96141
+caractère mal lu,50LD04471,50LD04471,True,False,3,3,,False,False,False,829,0,0.738,108,000000000,9,test,50LD04471,50LD04471,Latine,SOLD04411
+mauvaise segmentation,YMB3,YMB3,True,False,4,4,,False,False,False,763,0,0.704,40,0000,4,test,YMB3,YMB3,Latine,YSX213
+correcte,51F07973,51F07973,True,False,0,0,,True,True,True,190,0,0.908,103,00000000,8,test,51F07973,51F07973,Latine,51F07973
+mauvaise segmentation,61A0001,61A0001,True,False,1,1,,False,False,True,344,0,0.814,113,0000000,7,test,61A0001,61A0001,Latine,61A30001
+mauvaise segmentation,48MD1712,48MD17I2,True,False,5,6,,False,False,False,211,0,0.831,47,00000000,8,test,48MD1712,48MD17I2,Latine,BIRM01212
+mauvaise segmentation,BILBA,B1LBA,True,False,8,7,,False,False,False,6,0,0.808,56,00000,5,test,BILBA,B1LBA,Latine,51047340
+mauvaise segmentation,51FEZ8396,51FEZ8396,True,False,2,2,,False,False,True,293,0,0.734,99,000000000,9,test,51FEZ8396,51FEZ8396,Latine,51F78396
+caractère mal lu,KP4160,KP4I60,True,False,1,2,,False,False,False,750,0,0.908,59,000000,6,test,KP4160,KP4I60,Latine,XP4160
+correcte,51F44614,51F446I4,True,False,0,1,,True,False,True,275,0,0.782,102,00000000,8,test,51F44614,51F446I4,Latine,51F44614
+correcte,51G20536,51G20536,True,False,0,0,,True,True,True,106,0,0.581,100,00000000,8,test,51G20536,51G20536,Latine,51G20536
+mauvaise segmentation,5115227,51I5227,True,True,3,3,,False,False,False,420,0,0.884,99,0000000,7,test,5115227,51I5227,Latine,5TA05227
+caractère mal lu,51IG1712,51IG17I2,True,False,3,4,,False,False,True,389,0,0.867,58,00000000,8,test,51IG1712,51IG17I2,Latine,51F61212
+mauvaise segmentation,85S15371,85S1537I,True,True,6,7,,False,False,False,805,0,0.76,72,00001111,8,test,85S15371,85S1537I,Latine,83981
+caractère mal lu,41291N601,41291N601,True,False,1,1,,False,False,False,39,0,0.916,117,000000000,9,test,41291N601,41291N601,Latine,41291NG01
+correcte,51F21255,51F21255,True,False,0,0,,True,True,True,542,0,0.876,94,00000000,8,test,51F21255,51F21255,Latine,51F21255
+caractère mal lu,51G25Z81,51G25Z81,True,False,1,1,,False,False,False,497,0,0.922,98,00000000,8,test,51G25Z81,51G25Z81,Latine,51G25481
+caractère mal lu,62A05795,62A05795,True,False,1,1,,False,False,True,607,0,0.809,103,00000000,8,test,62A05795,62A05795,Latine,62A05195
+caractère mal lu,11N8,11N8,True,True,4,4,,False,False,False,817,0,0.837,139,0000,4,test,11N8,11N8,Latine,84H2
+mauvaise segmentation,59X186559,59X186559,True,True,4,4,,False,False,False,270,0,0.634,92,000011111,9,test,59X186559,59X186559,Latine,86559
+non détectée,,,False,True,6,6,,False,False,False,307,0,0.0,202,,0,test,,,,TH5273

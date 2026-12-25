@@ -1,0 +1,59 @@
+{
+ "depart": {
+  "photos_exactes": 9,
+  "photos": 60,
+  "CER_photos": 0.5263,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1657,
+   "CER": 0.5013
+  },
+  "hf_exactes": 291,
+  "hf_latin_en_maroc": 13,
+  "hf_lues": 1343,
+  "causes": {
+   "correcte": 9,
+   "caractère mal lu": 16,
+   "mauvaise segmentation": 35
+  }
+ },
+ "S1": {
+  "photos_exactes": 9,
+  "photos": 60,
+  "CER_photos": 0.524,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1657,
+   "CER": 0.4972
+  },
+  "hf_exactes": 291,
+  "hf_latin_en_maroc": 17,
+  "hf_lues": 1343,
+  "causes": {
+   "correcte": 9,
+   "caractère mal lu": 16,
+   "mauvaise segmentation": 35
+  }
+ },
+ "S1_plus_S1bis": {
+  "photos_exactes": 9,
+  "photos": 60,
+  "CER_photos": 0.5286,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1657,
+   "CER": 0.5054
+  },
+  "hf_exactes": 291,
+  "hf_latin_en_maroc": 17,
+  "hf_lues": 1343,
+  "causes": {
+   "correcte": 9,
+   "caractère mal lu": 15,
+   "mauvaise segmentation": 36
+  }
+ }
+}

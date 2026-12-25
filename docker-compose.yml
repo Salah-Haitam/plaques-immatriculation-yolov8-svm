@@ -1,0 +1,16 @@
+# Lancement : docker compose up     puis ouvrir http://localhost:8501
+services:
+  dashboard:
+    build: .
+    image: plaques-emsi:latest
+    container_name: plaques-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      # Données (facultatives) : la page « Erreurs » affiche alors les images.
+      - ./data:/app/data:ro
+      # Résultats : les scores de test finaux apparaissent sans reconstruire l'image (lecture seule :
+      # le dashboard ne fait que les lire).
+      - ./results:/app/results:ro
+    environment:
+      - UTILISER_GPU=0          # CPU uniquement

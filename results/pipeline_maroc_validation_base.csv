@@ -1,0 +1,31 @@
+angle,cause,detectee,distance,exacte,genre,image,iou,largeur_px,lu_normalise,nb_barres,nb_caracteres,texte_annote,texte_lu,type,vrai_texte
+0.0,correcte,True,0,True,provisoire WW,ma_20200614_131905_contrast.jpg,0.683,135,609008WW,0,8,609008 WW,609008WW,Maroc provisoire (WW),609008WW
+,illisible (exclue),,,,,ma_20200614_131913_contrast.jpg,,,,,,?,,,?
+0.0,caractère mal lu,True,7,False,normale,ma_20200614_131921_contrast.jpg,0.85,142,A61EEJD,0,7,68254 H 6,A61EEJD,Latine,68254H6
+0.0,mauvaise segmentation,True,7,False,normale,ma_20200614_131924_contrast.jpg,0.822,474,,0,0,68254 H 6,,Latine,68254H6
+,illisible (exclue),,,,,ma_20200614_131926_contrast.jpg,,,,,,?,,,?
+0.0,mauvaise segmentation,True,5,False,normale,ma_20200614_131928_contrast.jpg,0.876,336,EN7446,0,6,68254 H 6,EN7446,Latine,68254H6
+7.6,caractère mal lu,True,1,False,normale,ma_20200614_131947_contrast.jpg,0.836,194,82141J6,0,7,82141 D 6,82141J6,Latine,82141D6
+0.0,mauvaise segmentation,True,7,False,normale,ma_20200614_132000_contrast.jpg,0.767,138,EFIL,0,4,46756 B 1,EFIL,Latine,46756B1
+0.0,mauvaise segmentation,True,7,False,normale,ma_20200614_132001_contrast.jpg,0.858,132,PEE,0,3,46756 B 1,PEE,Latine,46756B1
+0.0,mauvaise segmentation,True,4,False,normale,ma_20200614_161347-0-_contrast.jpg,0.82,159,675SS4,0,6,67566 H 6,675SS4,Latine,67566H6
+0.0,caractère mal lu,True,2,False,normale,ma_20200614_161354_contrast.jpg,0.81,128,2600811,0,7,26008 A 2,2600811,Latine,26008A2
+8.4,mauvaise segmentation,True,6,False,normale,ma_20200614_161518_contrast.jpg,0.906,137,7D6149,0,6,70426 B 8,7D6149,Latine,70426B8
+8.5,caractère mal lu,True,2,False,normale,ma_20200614_161522_contrast.jpg,0.857,194,107117Z,0,7,1071 A 72,107117Z,Latine,1071A72
+,illisible (exclue),,,,,ma_20200614_161523_contrast.jpg,,,,,,?,,,?
+5.9,mauvaise segmentation,True,5,False,normale,ma_20200614_161550_contrast.jpg,0.849,122,10JIJ,0,5,1071 A 72,10JIJ,Latine,1071A72
+4.0,caractère mal lu,True,5,False,normale,ma_20200614_161557_contrast.jpg,0.785,142,2N491961,0,8,28209 A 61,2N491961,Latine,28209A61
+-4.2,mauvaise segmentation,True,2,False,provisoire WW,ma_20200614_161601_contrast.jpg,0.848,102,573470WVV,0,9,573470 WW,573470WVV,Latine,573470WW
+0.0,mauvaise segmentation,True,9,False,normale,ma_20200614_161606_contrast.jpg,0.897,191,1NINN17JFI,0,10,31067|W|6,1NINN17JFI,Latine,31067W6
+0.0,mauvaise segmentation,True,7,False,normale,ma_20200614_161953_contrast.jpg,0.806,140,ZFI6,0,4,28800|B|8,ZFI6,Latine,28800B8
+0.0,mauvaise segmentation,True,5,False,normale,ma_20200614_162641b_contrast.jpg,0.513,44,027089,0,6,27069|A|18,027089,Latine,27069A18
+0.0,correcte,True,0,True,normale,ma_20200614_190254b_contrast.jpg,0.907,114,58445H1,1,7,58445|H|1,58445|H|1,Maroc normale,58445H1
+,illisible (exclue),,,,,ma_20200614_190915b_contrast.jpg,,,,,,?,,,?
+0.0,mauvaise segmentation,True,2,False,normale,ma_20200614_190921b_contrast.jpg,0.795,98,028W6,0,5,30028|W|6,028|W|6,Maroc normale,30028W6
+0.0,caractère mal lu,True,2,False,normale,ma_20200614_190927-0-b_contrast.jpg,0.848,150,3A815B6,0,7,91815|B|6,3A815|B|6,Maroc normale,91815B6
+,illisible (exclue),,,,,ma_20200614_204344b_contrast.jpg,,,,,,?,,,?
+0.0,mauvaise segmentation,True,5,False,normale,ma_20200614_204507-0-b_contrast.jpg,0.848,132,I916,0,4,35987|W|6,I916,Latine,35987W6
+0.0,mauvaise segmentation,True,4,False,normale,ma_20200617_193945b_contrast.jpg,0.888,175,SU81611,1,7,50616|A|11,SU81611,Latine,50616A11
+6.3,correcte,True,0,True,normale,ma_20200618_094711b_contrast.jpg,0.852,121,76138A72,0,8,76138|A|72,76138|A|72,Maroc normale,76138A72
+0.0,correcte,True,0,True,normale,ma_20200618_095520b_contrast.jpg,0.885,118,45278A10,2,8,45278|A|10,45278|A|10,Maroc normale,45278A10
+,illisible (exclue),,,,,ma_20200618_100738b_contrast.jpg,,,,,,?,,,?

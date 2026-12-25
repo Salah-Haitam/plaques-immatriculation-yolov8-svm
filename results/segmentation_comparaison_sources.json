@@ -1,0 +1,14 @@
+{
+ "kaggle": {
+  "plaques": 50,
+  "detectees": 43,
+  "meme_nb_caracteres": 24,
+  "pct": 0.558
+ },
+ "maroc": {
+  "plaques": 65,
+  "detectees": 64,
+  "meme_nb_caracteres": 31,
+  "pct": 0.484
+ }
+}

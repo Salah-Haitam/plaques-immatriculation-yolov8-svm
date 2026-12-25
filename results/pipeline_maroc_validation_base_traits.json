@@ -1,0 +1,23 @@
+{
+ "|": {
+  "annotes": 44,
+  "lu autre caractère": 15,
+  "perdu": 16,
+  "lu « 1 »": 3,
+  "bonne place": 10
+ },
+ "1": {
+  "lu en trop": 5,
+  "annotes": 19,
+  "bonne place": 13,
+  "lu autre caractère": 3,
+  "perdu": 2,
+  "lu « ar_A »": 1
+ },
+ "ar_A": {
+  "annotes": 8,
+  "perdu": 5,
+  "lu « 1 »": 1,
+  "bonne place": 2
+ }
+}

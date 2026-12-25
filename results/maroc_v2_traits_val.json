@@ -1,0 +1,102 @@
+{
+ "depart": {
+  "|": {
+   "annotes": 99,
+   "lu autre caractère": 28,
+   "perdu": 38,
+   "lu « 1 »": 13,
+   "bonne place": 18,
+   "lu « ar_A »": 2
+  },
+  "1": {
+   "lu en trop": 8,
+   "annotes": 39,
+   "bonne place": 28,
+   "lu autre caractère": 4,
+   "perdu": 5,
+   "lu « ar_A »": 2
+  },
+  "ar_A": {
+   "annotes": 20,
+   "perdu": 9,
+   "lu autre caractère": 5,
+   "lu « 1 »": 1,
+   "bonne place": 5
+  }
+ },
+ "S1_seuil_2.00876": {
+  "|": {
+   "annotes": 99,
+   "lu autre caractère": 27,
+   "perdu": 39,
+   "lu « 1 »": 13,
+   "bonne place": 18,
+   "lu « ar_A »": 2
+  },
+  "1": {
+   "lu en trop": 8,
+   "annotes": 39,
+   "bonne place": 28,
+   "lu autre caractère": 4,
+   "perdu": 5,
+   "lu « ar_A »": 2
+  },
+  "ar_A": {
+   "annotes": 20,
+   "perdu": 9,
+   "lu autre caractère": 5,
+   "lu « 1 »": 1,
+   "bonne place": 5
+  }
+ },
+ "S1_seuil_2.5": {
+  "|": {
+   "annotes": 99,
+   "lu autre caractère": 28,
+   "perdu": 38,
+   "lu « 1 »": 13,
+   "bonne place": 18,
+   "lu « ar_A »": 2
+  },
+  "1": {
+   "lu en trop": 8,
+   "annotes": 39,
+   "bonne place": 28,
+   "lu autre caractère": 4,
+   "perdu": 5,
+   "lu « ar_A »": 2
+  },
+  "ar_A": {
+   "annotes": 20,
+   "perdu": 9,
+   "lu autre caractère": 5,
+   "lu « 1 »": 1,
+   "bonne place": 5
+  }
+ },
+ "S1_2.009_plus_S1bis": {
+  "|": {
+   "annotes": 99,
+   "lu autre caractère": 27,
+   "perdu": 37,
+   "lu « 1 »": 13,
+   "bonne place": 18,
+   "lu « ar_A »": 4
+  },
+  "1": {
+   "lu en trop": 8,
+   "annotes": 39,
+   "bonne place": 28,
+   "lu autre caractère": 4,
+   "perdu": 5,
+   "lu « ar_A »": 2
+  },
+  "ar_A": {
+   "annotes": 20,
+   "perdu": 9,
+   "lu autre caractère": 5,
+   "lu « 1 »": 1,
+   "bonne place": 5
+  }
+ }
+}

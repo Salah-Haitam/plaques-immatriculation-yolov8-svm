@@ -1,0 +1,906 @@
+{
+ "date": "2026-12-25 15:29:19",
+ "gel": "2026-12-25 15:24:17",
+ "tableau": [
+  {
+   "etape": "Détection (YOLOv8n)",
+   "jeu": "Test complet",
+   "n": "111 images",
+   "score": "mAP@0.5 = 0,934 ; rappel = 0,904",
+   "ic": "mAP@0.5 [0,874 ; 0,980] ; rappel [0,861 ; 0,974]",
+   "note": "mAP@0.5:0.95 = 0,559 [0,507 ; 0,606]"
+  },
+  {
+   "etape": "Détection (YOLOv8n)",
+   "jeu": "Test, latines (Kaggle)",
+   "n": "46 images",
+   "score": "mAP@0.5 = 0,880 ; rappel = 0,820",
+   "ic": "mAP@0.5 [0,766 ; 0,970] ; rappel [0,700 ; 0,940]",
+   "note": "mAP@0.5:0.95 = 0,501 [0,415 ; 0,587]"
+  },
+  {
+   "etape": "Détection (YOLOv8n)",
+   "jeu": "Test, marocaines",
+   "n": "65 images",
+   "score": "mAP@0.5 = 0,972 ; rappel = 0,966",
+   "ic": "mAP@0.5 [0,931 ; 1,000] ; rappel [0,954 ; 1,000]",
+   "note": "mAP@0.5:0.95 = 0,608 [0,553 ; 0,658]"
+  },
+  {
+   "etape": "Caractères (SVM + HOG)",
+   "jeu": "Vrais caractères du test HF, toutes classes (43)",
+   "n": "1658 caractères",
+   "score": "0,860 ± 0,011",
+   "ic": "[0,843 ; 0,876]",
+   "note": "moyenne ± écart-type sur 3 graines"
+  },
+  {
+   "etape": "Caractères (SVM + HOG)",
+   "jeu": "Vrais caractères du test HF, classes latines (36)",
+   "n": "1658 caractères",
+   "score": "0,903 ± 0,003",
+   "ic": "[0,888 ; 0,916]",
+   "note": "moyenne ± écart-type sur 3 graines"
+  },
+  {
+   "etape": "Plaque complète, latines",
+   "jeu": "Test HF complet (texte 4-10 caractères)",
+   "n": "733 plaques",
+   "score": "20,9 % exactes ; CER 0,496",
+   "ic": "[18,1 % ; 24,0 %] ; CER [0,464 ; 0,526]",
+   "note": "borne basse : textes HF souvent faux"
+  },
+  {
+   "etape": "Plaque complète, latines",
+   "jeu": "Test HF, vietnamiennes 1 ligne",
+   "n": "291 plaques",
+   "score": "48,1 % exactes ; CER 0,139",
+   "ic": "[42,4 % ; 53,8 %] ; CER [0,117 ; 0,164]",
+   "note": "textes fiables"
+  },
+  {
+   "etape": "Plaque complète, latines",
+   "jeu": "Test HF, plaques vérifiées à la main",
+   "n": "82 plaques",
+   "score": "29,3 % exactes ; CER 0,328",
+   "ic": "[20,5 % ; 39,9 %] ; CER [0,254 ; 0,418]",
+   "note": "texte corrigé ; illisibles et non vérifiées exclues"
+  },
+  {
+   "etape": "Plaque complète, marocaines",
+   "jeu": "Test marocain (53 plaques)",
+   "n": "53 plaques",
+   "score": "pas de score",
+   "ic": "—",
+   "note": "textes non annotés ; 52/53 plaques détectées"
+  },
+  {
+   "etape": "Plaque complète, marocaines",
+   "jeu": "Validation marocaine, photos",
+   "n": "60",
+   "score": "16,7 % exactes ; CER 0,513",
+   "ic": "[9,3 % ; 28,0 %] ; CER [0,420 ; 0,602]",
+   "note": "OPTIMISTE (réglages faits sur cette validation)"
+  },
+  {
+   "etape": "Plaque complète, marocaines",
+   "jeu": "Validation marocaine, plaques uniques",
+   "n": "35",
+   "score": "17,5 % exactes ; CER 0,494",
+   "ic": "[6,1 % ; 30,9 %] ; CER [0,392 ; 0,603]",
+   "note": "OPTIMISTE (réglages faits sur cette validation)"
+  },
+  {
+   "etape": "Temps CPU",
+   "jeu": "Test HF, chaîne complète",
+   "n": "719 images",
+   "score": "45 ms par image (médiane 44 ms)",
+   "ic": "—",
+   "note": "95 % des images sous 64 ms"
+  }
+ ],
+ "detection": {
+  "officiel": [
+   {
+    "jeu": "toutes",
+    "images": 111,
+    "precision": 0.9347944296944503,
+    "rappel": 0.9043478260869565,
+    "mAP50": 0.9339428766019794,
+    "mAP50_95": 0.5588425074966563
+   },
+   {
+    "jeu": "latines",
+    "images": 46,
+    "precision": 0.8627673779169117,
+    "rappel": 0.82,
+    "mAP50": 0.8803199682415583,
+    "mAP50_95": 0.5008692865047399
+   },
+   {
+    "jeu": "marocaines",
+    "images": 65,
+    "precision": 0.9843302813318944,
+    "rappel": 0.9664568358491998,
+    "mAP50": 0.9724816231623162,
+    "mAP50_95": 0.6079046747613109
+   }
+  ],
+  "IC95": {
+   "toutes": {
+    "images": 111,
+    "recalcul": {
+     "precision": 0.9381,
+     "rappel": 0.9217,
+     "mAP50": 0.9306,
+     "mAP50_95": 0.5528
+    },
+    "precision": [
+     0.8793,
+     0.9909
+    ],
+    "rappel": [
+     0.8609,
+     0.9737
+    ],
+    "mAP50": [
+     0.8737,
+     0.9795
+    ],
+    "mAP50_95": [
+     0.5072,
+     0.6062
+    ]
+   },
+   "latines": {
+    "images": 46,
+    "recalcul": {
+     "precision": 0.875,
+     "rappel": 0.84,
+     "mAP50": 0.88,
+     "mAP50_95": 0.4963
+    },
+    "precision": [
+     0.7708,
+     1.0
+    ],
+    "rappel": [
+     0.7,
+     0.94
+    ],
+    "mAP50": [
+     0.7657,
+     0.9695
+    ],
+    "mAP50_95": [
+     0.415,
+     0.5872
+    ]
+   },
+   "marocaines": {
+    "images": 65,
+    "recalcul": {
+     "precision": 0.9846,
+     "rappel": 0.9846,
+     "mAP50": 0.9706,
+     "mAP50_95": 0.6015
+    },
+    "precision": [
+     0.9538,
+     1.0
+    ],
+    "rappel": [
+     0.9538,
+     1.0
+    ],
+    "mAP50": [
+     0.931,
+     1.0
+    ],
+    "mAP50_95": [
+     0.5531,
+     0.6577
+    ]
+   }
+  }
+ },
+ "caracteres": {
+  "caracteres": 1658,
+  "graines": [
+   42,
+   1,
+   2
+  ],
+  "par_graine": [
+   {
+    "seed": 42,
+    "modele": "K-NN pixels",
+    "reglage": {
+     "n_neighbors": 1,
+     "weights": "uniform"
+    },
+    "synth_test": 0.9248,
+    "test_toutes": 0.769,
+    "test_latines": 0.769
+   },
+   {
+    "seed": 42,
+    "modele": "SVM pixels",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9682,
+    "test_toutes": 0.8341,
+    "test_latines": 0.8432
+   },
+   {
+    "seed": 42,
+    "modele": "K-NN hog",
+    "reglage": {
+     "n_neighbors": 7,
+     "weights": "distance"
+    },
+    "synth_test": 0.9403,
+    "test_toutes": 0.7774,
+    "test_latines": 0.8191
+   },
+   {
+    "seed": 42,
+    "modele": "SVM hog",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9628,
+    "test_toutes": 0.8715,
+    "test_latines": 0.9035
+   },
+   {
+    "seed": 1,
+    "modele": "K-NN pixels",
+    "reglage": {
+     "n_neighbors": 1,
+     "weights": "uniform"
+    },
+    "synth_test": 0.9279,
+    "test_toutes": 0.7165,
+    "test_latines": 0.7165
+   },
+   {
+    "seed": 1,
+    "modele": "SVM pixels",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9636,
+    "test_toutes": 0.8172,
+    "test_latines": 0.8329
+   },
+   {
+    "seed": 1,
+    "modele": "K-NN hog",
+    "reglage": {
+     "n_neighbors": 7,
+     "weights": "distance"
+    },
+    "synth_test": 0.9403,
+    "test_toutes": 0.7738,
+    "test_latines": 0.8034
+   },
+   {
+    "seed": 1,
+    "modele": "SVM hog",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9628,
+    "test_toutes": 0.8595,
+    "test_latines": 0.8993
+   },
+   {
+    "seed": 2,
+    "modele": "K-NN pixels",
+    "reglage": {
+     "n_neighbors": 3,
+     "weights": "distance"
+    },
+    "synth_test": 0.9295,
+    "test_toutes": 0.7805,
+    "test_latines": 0.7919
+   },
+   {
+    "seed": 2,
+    "modele": "SVM pixels",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9667,
+    "test_toutes": 0.8269,
+    "test_latines": 0.8426
+   },
+   {
+    "seed": 2,
+    "modele": "K-NN hog",
+    "reglage": {
+     "n_neighbors": 3,
+     "weights": "distance"
+    },
+    "synth_test": 0.9333,
+    "test_toutes": 0.7835,
+    "test_latines": 0.8088
+   },
+   {
+    "seed": 2,
+    "modele": "SVM hog",
+    "reglage": {
+     "C": 10
+    },
+    "synth_test": 0.9636,
+    "test_toutes": 0.8486,
+    "test_latines": 0.9059
+   }
+  ],
+  "resume": {
+   "K-NN hog": {
+    "synth_test": {
+     "moyenne": 0.938,
+     "ecart_type": 0.004
+    },
+    "test_toutes": {
+     "moyenne": 0.7782,
+     "ecart_type": 0.0049
+    },
+    "test_latines": {
+     "moyenne": 0.8104,
+     "ecart_type": 0.008
+    }
+   },
+   "K-NN pixels": {
+    "synth_test": {
+     "moyenne": 0.9274,
+     "ecart_type": 0.0024
+    },
+    "test_toutes": {
+     "moyenne": 0.7553,
+     "ecart_type": 0.0341
+    },
+    "test_latines": {
+     "moyenne": 0.7591,
+     "ecart_type": 0.0387
+    }
+   },
+   "SVM hog": {
+    "synth_test": {
+     "moyenne": 0.9631,
+     "ecart_type": 0.0005
+    },
+    "test_toutes": {
+     "moyenne": 0.8599,
+     "ecart_type": 0.0115
+    },
+    "test_latines": {
+     "moyenne": 0.9029,
+     "ecart_type": 0.0033
+    }
+   },
+   "SVM pixels": {
+    "synth_test": {
+     "moyenne": 0.9662,
+     "ecart_type": 0.0023
+    },
+    "test_toutes": {
+     "moyenne": 0.8261,
+     "ecart_type": 0.0085
+    },
+    "test_latines": {
+     "moyenne": 0.8396,
+     "ecart_type": 0.0058
+    }
+   }
+  },
+  "note": "Jeu de vrais caractères du test HF découpé en phase 3 (1658 caractères, 207 plaques)."
+ },
+ "hf_test": {
+  "date": "2026-12-25 15:26:57",
+  "gel": "2026-12-25 15:24:17",
+  "toutes": {
+   "plaques": 733,
+   "exactes_nb": 153,
+   "exactes": 0.2087,
+   "exactes_IC95": [
+    0.1809,
+    0.2396
+   ],
+   "CER": 0.4956,
+   "CER_IC95": [
+    0.4639,
+    0.5264
+   ],
+   "causes": {
+    "mauvaise segmentation": 358,
+    "caractère mal lu": 159,
+    "correcte": 153,
+    "non détectée": 48,
+    "trop petite (< 30 px)": 15
+   }
+  },
+  "format vietnamien, 1 ligne": {
+   "plaques": 291,
+   "exactes_nb": 140,
+   "exactes": 0.4811,
+   "exactes_IC95": [
+    0.4243,
+    0.5384
+   ],
+   "CER": 0.1394,
+   "CER_IC95": [
+    0.1175,
+    0.1644
+   ],
+   "causes": {
+    "mauvaise segmentation": 74,
+    "correcte": 140,
+    "caractère mal lu": 72,
+    "non détectée": 5
+   }
+  },
+  "1 ligne": {
+   "plaques": 481,
+   "exactes_nb": 147,
+   "exactes": 0.3056,
+   "exactes_IC95": [
+    0.2661,
+    0.3482
+   ],
+   "CER": 0.3273,
+   "CER_IC95": [
+    0.2953,
+    0.3603
+   ],
+   "causes": {
+    "mauvaise segmentation": 173,
+    "caractère mal lu": 120,
+    "correcte": 147,
+    "non détectée": 31,
+    "trop petite (< 30 px)": 10
+   }
+  },
+  "2 lignes": {
+   "plaques": 252,
+   "exactes_nb": 6,
+   "exactes": 0.0238,
+   "exactes_IC95": [
+    0.011,
+    0.051
+   ],
+   "CER": 0.9298,
+   "CER_IC95": [
+    0.8777,
+    0.983
+   ],
+   "causes": {
+    "mauvaise segmentation": 185,
+    "non détectée": 17,
+    "caractère mal lu": 39,
+    "correcte": 6,
+    "trop petite (< 30 px)": 5
+   }
+  },
+  "verifiees_texte_corrige": {
+   "plaques": 82,
+   "exactes_nb": 24,
+   "exactes": 0.2927,
+   "exactes_IC95": [
+    0.2053,
+    0.3987
+   ],
+   "CER": 0.3281,
+   "CER_IC95": [
+    0.2539,
+    0.418
+   ],
+   "causes": {
+    "mauvaise segmentation": 34,
+    "correcte": 24,
+    "caractère mal lu": 21,
+    "non détectée": 3
+   }
+  },
+  "verifiees_texte_hf_d_origine": {
+   "plaques": 82,
+   "exactes_nb": 21,
+   "exactes": 0.2561,
+   "exactes_IC95": [
+    0.174,
+    0.36
+   ],
+   "CER": 0.4131,
+   "CER_IC95": [
+    0.319,
+    0.5209
+   ],
+   "causes": {
+    "mauvaise segmentation": 38,
+    "correcte": 21,
+    "caractère mal lu": 20,
+    "non détectée": 3
+   }
+  },
+  "verification_bilan": {
+   "non vérifiée": 2,
+   "juste": 49,
+   "faux": 33,
+   "illisible": 16
+  },
+  "types_lus": {
+   "Latine": 666,
+   "non détectée": 61,
+   "Maroc normale": 6
+  },
+  "latines_prises_pour_marocaines": {
+   "normales": 6,
+   "WW": 0,
+   "lues": 672
+  },
+  "detectees": {
+   "nb": 672,
+   "sur": 733,
+   "IC95": [
+    0.8945,
+    0.9347
+   ]
+  },
+  "duree_par_image_ms": {
+   "moyenne": 44.9,
+   "mediane": 44.5,
+   "p95": 64.5,
+   "max": 275.0,
+   "images": 719
+  },
+  "duree_totale_s": 34
+ },
+ "maroc_validation_optimiste": {
+  "photos_lisibles": 60,
+  "illisibles_exclues": 3,
+  "non_annotees": 0,
+  "photos": {
+   "plaques": 60,
+   "exactes_nb": 10,
+   "exactes": 0.1667,
+   "exactes_IC95": [
+    0.0931,
+    0.2803
+   ],
+   "CER": 0.5126,
+   "CER_IC95": [
+    0.4202,
+    0.6019
+   ],
+   "causes": {
+    "correcte": 10,
+    "caractère mal lu": 17,
+    "mauvaise segmentation": 33
+   }
+  },
+  "uniques": {
+   "plaques_uniques": 35,
+   "exactes": 0.1752,
+   "exactes_IC95": [
+    0.061,
+    0.3086
+   ],
+   "CER": 0.4941,
+   "CER_IC95": [
+    0.3916,
+    0.6028
+   ]
+  },
+  "par_type": {
+   "normales": {
+    "photos": {
+     "plaques": 50,
+     "exactes_nb": 4,
+     "exactes": 0.08,
+     "exactes_IC95": [
+      0.0315,
+      0.1884
+     ],
+     "CER": 0.5894,
+     "CER_IC95": [
+      0.5041,
+      0.676
+     ],
+     "causes": {
+      "caractère mal lu": 13,
+      "mauvaise segmentation": 33,
+      "correcte": 4
+     }
+    },
+    "uniques": {
+     "plaques_uniques": 31,
+     "exactes": 0.129,
+     "exactes_IC95": [
+      0.0323,
+      0.2581
+     ],
+     "CER": 0.5317,
+     "CER_IC95": [
+      0.4234,
+      0.6407
+     ]
+    }
+   },
+   "WW": {
+    "photos": {
+     "plaques": 9,
+     "exactes_nb": 6,
+     "exactes": 0.6667,
+     "exactes_IC95": [
+      0.3542,
+      0.8794
+     ],
+     "CER": 0.1389,
+     "CER_IC95": [
+      0.0139,
+      0.3472
+     ],
+     "causes": {
+      "correcte": 6,
+      "caractère mal lu": 3
+     }
+    },
+    "uniques": {
+     "plaques_uniques": 3,
+     "exactes": 0.7111,
+     "exactes_IC95": [
+      0.3333,
+      1.0
+     ],
+     "CER": 0.1278,
+     "CER_IC95": [
+      0.0,
+      0.3333
+     ]
+    }
+   },
+   "étrangères": {
+    "photos": {
+     "plaques": 1,
+     "exactes_nb": 0,
+     "exactes": 0.0,
+     "exactes_IC95": [
+      0.0,
+      0.7935
+     ],
+     "CER": 0.4286,
+     "CER_IC95": [
+      0.4286,
+      0.4286
+     ],
+     "causes": {
+      "caractère mal lu": 1
+     }
+    },
+    "uniques": {
+     "plaques_uniques": 1,
+     "exactes": 0.0,
+     "exactes_IC95": [
+      0.0,
+      0.0
+     ],
+     "CER": 0.4286,
+     "CER_IC95": [
+      0.4286,
+      0.4286
+     ]
+    }
+   }
+  },
+  "type_juste": 20,
+  "traits": {
+   "|": {
+    "annotes": 99,
+    "lu autre caractère": 28,
+    "perdu": 38,
+    "lu « 1 »": 13,
+    "bonne place": 18,
+    "lu « ar_A »": 2
+   },
+   "1": {
+    "lu en trop": 9,
+    "annotes": 41,
+    "bonne place": 28,
+    "lu autre caractère": 6,
+    "perdu": 5,
+    "lu « ar_A »": 2
+   },
+   "ar_A": {
+    "annotes": 20,
+    "perdu": 9,
+    "lu autre caractère": 5,
+    "lu « 1 »": 1,
+    "bonne place": 5
+   }
+  },
+  "controle_evaluer_maroc": {
+   "exactes": 0.1667,
+   "CER": 0.5126,
+   "uniques": {
+    "plaques_uniques": 35,
+    "photos_par_plaque_max": 5,
+    "exactes": 0.1752,
+    "CER": 0.4941
+   }
+  },
+  "note": "OPTIMISTE : S1, S2 et les règles marocaines ont été réglées sur cette validation."
+ },
+ "maroc_test": {
+  "detectees": {
+   "nb": 52,
+   "sur": 53,
+   "IC95": [
+    0.9006,
+    0.9967
+   ]
+  },
+  "types_lus": {
+   "Maroc normale": 16,
+   "Latine": 36,
+   "non détectée": 1
+  },
+  "duree_par_image_ms": {
+   "moyenne": 78.4,
+   "mediane": 74.6
+  },
+  "score": null,
+  "galerie": "maroc_test_galerie_sans_score.png"
+ },
+ "temps": {
+  "moyenne": 44.9,
+  "mediane": 44.5,
+  "p95": 64.5,
+  "max": 275.0,
+  "images": 719,
+  "processeur": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+ },
+ "galerie_test": "pipeline_galerie_erreurs_test.png",
+ "detection_latines_sans_doublons": {
+  "date": "2026-12-25 19:18:48",
+  "gel": "2026-12-25 15:24:17",
+  "doublons_retires": {
+   "kg_Cars118.png": "identique au pixel près à Cars225.png (train)",
+   "kg_Cars286.png": "identique au pixel près à Cars36.png (val)",
+   "kg_Cars413.png": "même photo que Cars295.png (train), réenregistrée (dHash : distance 2 sur 64)"
+  },
+  "methode_doublons": "MD5 des pixels décodés (doublons exacts) + dHash 64 bits, distance <= 4 entre splits, puis contrôle à l'œil",
+  "officiel_46_images": {
+   "jeu": "latines",
+   "images": 46,
+   "precision": 0.8627673779169117,
+   "rappel": 0.82,
+   "mAP50": 0.8803199682415583,
+   "mAP50_95": 0.5008692865047399
+  },
+  "controle_46_images": {
+   "images": 46,
+   "precision": 0.8628,
+   "rappel": 0.82,
+   "mAP50": 0.8803,
+   "mAP50_95": 0.5009
+  },
+  "corrige_43_images": {
+   "images": 43,
+   "precision": 0.8502,
+   "rappel": 0.8043,
+   "mAP50": 0.8626,
+   "mAP50_95": 0.4803
+  },
+  "corrige_43_images_recalcul": {
+   "precision": 0.8636,
+   "rappel": 0.8261,
+   "mAP50": 0.8632,
+   "mAP50_95": 0.4795
+  },
+  "corrige_43_images_IC95": {
+   "precision": [
+    0.7451,
+    1.0
+   ],
+   "rappel": [
+    0.6809,
+    0.9535
+   ],
+   "mAP50": [
+    0.7378,
+    0.9671
+   ],
+   "mAP50_95": [
+    0.3953,
+    0.5797
+   ]
+  },
+  "note": "Modèle YOLO figé, aucun nouveau réglage. Le score officiel (46 images) est conservé."
+ },
+ "caracteres_IC95": {
+  "methode": "Wilson 95 % sur k = round(moyenne sur 3 graines × n), n = nombre de vrais caractères",
+  "n": 1658,
+  "graines": [
+   42,
+   1,
+   2
+  ],
+  "modeles": {
+   "K-NN hog": {
+    "test_toutes": {
+     "moyenne": 0.7782,
+     "ecart_type_graines": 0.0049,
+     "IC95_wilson": [
+      0.7574,
+      0.7974
+     ]
+    },
+    "test_latines": {
+     "moyenne": 0.8104,
+     "ecart_type_graines": 0.008,
+     "IC95_wilson": [
+      0.791,
+      0.8287
+     ]
+    }
+   },
+   "K-NN pixels": {
+    "test_toutes": {
+     "moyenne": 0.7553,
+     "ecart_type_graines": 0.0341,
+     "IC95_wilson": [
+      0.7339,
+      0.7752
+     ]
+    },
+    "test_latines": {
+     "moyenne": 0.7591,
+     "ecart_type_graines": 0.0387,
+     "IC95_wilson": [
+      0.7382,
+      0.7793
+     ]
+    }
+   },
+   "SVM hog": {
+    "test_toutes": {
+     "moyenne": 0.8599,
+     "ecart_type_graines": 0.0115,
+     "IC95_wilson": [
+      0.8425,
+      0.8759
+     ]
+    },
+    "test_latines": {
+     "moyenne": 0.9029,
+     "ecart_type_graines": 0.0033,
+     "IC95_wilson": [
+      0.8877,
+      0.9162
+     ]
+    }
+   },
+   "SVM pixels": {
+    "test_toutes": {
+     "moyenne": 0.8261,
+     "ecart_type_graines": 0.0085,
+     "IC95_wilson": [
+      0.8073,
+      0.8438
+     ]
+    },
+    "test_latines": {
+     "moyenne": 0.8396,
+     "ecart_type_graines": 0.0058,
+     "IC95_wilson": [
+      0.8211,
+      0.8564
+     ]
+    }
+   }
+  }
+ }
+}

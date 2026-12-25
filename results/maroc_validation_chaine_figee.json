@@ -1,0 +1,175 @@
+{
+ "photos_lisibles": 60,
+ "illisibles_exclues": 3,
+ "non_annotees": 0,
+ "photos": {
+  "plaques": 60,
+  "exactes_nb": 10,
+  "exactes": 0.1667,
+  "exactes_IC95": [
+   0.0931,
+   0.2803
+  ],
+  "CER": 0.5126,
+  "CER_IC95": [
+   0.4202,
+   0.6019
+  ],
+  "causes": {
+   "correcte": 10,
+   "caractère mal lu": 17,
+   "mauvaise segmentation": 33
+  }
+ },
+ "uniques": {
+  "plaques_uniques": 35,
+  "exactes": 0.1752,
+  "exactes_IC95": [
+   0.061,
+   0.3086
+  ],
+  "CER": 0.4941,
+  "CER_IC95": [
+   0.3916,
+   0.6028
+  ]
+ },
+ "par_type": {
+  "normales": {
+   "photos": {
+    "plaques": 50,
+    "exactes_nb": 4,
+    "exactes": 0.08,
+    "exactes_IC95": [
+     0.0315,
+     0.1884
+    ],
+    "CER": 0.5894,
+    "CER_IC95": [
+     0.5041,
+     0.676
+    ],
+    "causes": {
+     "caractère mal lu": 13,
+     "mauvaise segmentation": 33,
+     "correcte": 4
+    }
+   },
+   "uniques": {
+    "plaques_uniques": 31,
+    "exactes": 0.129,
+    "exactes_IC95": [
+     0.0323,
+     0.2581
+    ],
+    "CER": 0.5317,
+    "CER_IC95": [
+     0.4234,
+     0.6407
+    ]
+   }
+  },
+  "WW": {
+   "photos": {
+    "plaques": 9,
+    "exactes_nb": 6,
+    "exactes": 0.6667,
+    "exactes_IC95": [
+     0.3542,
+     0.8794
+    ],
+    "CER": 0.1389,
+    "CER_IC95": [
+     0.0139,
+     0.3472
+    ],
+    "causes": {
+     "correcte": 6,
+     "caractère mal lu": 3
+    }
+   },
+   "uniques": {
+    "plaques_uniques": 3,
+    "exactes": 0.7111,
+    "exactes_IC95": [
+     0.3333,
+     1.0
+    ],
+    "CER": 0.1278,
+    "CER_IC95": [
+     0.0,
+     0.3333
+    ]
+   }
+  },
+  "étrangères": {
+   "photos": {
+    "plaques": 1,
+    "exactes_nb": 0,
+    "exactes": 0.0,
+    "exactes_IC95": [
+     0.0,
+     0.7935
+    ],
+    "CER": 0.4286,
+    "CER_IC95": [
+     0.4286,
+     0.4286
+    ],
+    "causes": {
+     "caractère mal lu": 1
+    }
+   },
+   "uniques": {
+    "plaques_uniques": 1,
+    "exactes": 0.0,
+    "exactes_IC95": [
+     0.0,
+     0.0
+    ],
+    "CER": 0.4286,
+    "CER_IC95": [
+     0.4286,
+     0.4286
+    ]
+   }
+  }
+ },
+ "type_juste": 20,
+ "traits": {
+  "|": {
+   "annotes": 99,
+   "lu autre caractère": 28,
+   "perdu": 38,
+   "lu « 1 »": 13,
+   "bonne place": 18,
+   "lu « ar_A »": 2
+  },
+  "1": {
+   "lu en trop": 9,
+   "annotes": 41,
+   "bonne place": 28,
+   "lu autre caractère": 6,
+   "perdu": 5,
+   "lu « ar_A »": 2
+  },
+  "ar_A": {
+   "annotes": 20,
+   "perdu": 9,
+   "lu autre caractère": 5,
+   "lu « 1 »": 1,
+   "bonne place": 5
+  }
+ },
+ "controle_evaluer_maroc": {
+  "exactes": 0.1667,
+  "CER": 0.5126,
+  "uniques": {
+   "plaques_uniques": 35,
+   "photos_par_plaque_max": 5,
+   "exactes": 0.1752,
+   "CER": 0.4941
+  }
+ },
+ "note": "OPTIMISTE : S1, S2 et les règles marocaines ont été réglées sur cette validation."
+}

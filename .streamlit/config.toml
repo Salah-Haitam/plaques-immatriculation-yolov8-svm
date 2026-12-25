@@ -1,0 +1,11 @@
+# Thème du dashboard : sobre, fond blanc, une seule couleur d'accent (bleu).
+[theme]
+base = "light"
+primaryColor = "#185FA5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#1F2A37"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

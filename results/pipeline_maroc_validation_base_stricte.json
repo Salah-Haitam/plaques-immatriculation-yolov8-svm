@@ -1,0 +1,24 @@
+{
+ "plaques_lisibles": 24,
+ "illisibles_exclues": 6,
+ "non_annotees": 33,
+ "uniques": {
+  "plaques_uniques": 20,
+  "photos_par_plaque_max": 3,
+  "exactes": 0.2,
+  "CER": 0.4917
+ },
+ "exactes": 0.1667,
+ "CER": 0.5371,
+ "causes": {
+  "correcte": 4,
+  "caractère mal lu": 6,
+  "mauvaise segmentation": 14
+ },
+ "types_lus": {
+  "Maroc provisoire (WW)": 1,
+  "Latine": 18,
+  "Maroc normale": 5
+ },
+ "type_juste": 6
+}

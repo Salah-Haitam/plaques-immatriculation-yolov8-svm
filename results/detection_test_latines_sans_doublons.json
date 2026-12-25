@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-25 19:18:48",
+ "gel": "2026-12-25 15:24:17",
+ "doublons_retires": {
+  "kg_Cars118.png": "identique au pixel près à Cars225.png (train)",
+  "kg_Cars286.png": "identique au pixel près à Cars36.png (val)",
+  "kg_Cars413.png": "même photo que Cars295.png (train), réenregistrée (dHash : distance 2 sur 64)"
+ },
+ "methode_doublons": "MD5 des pixels décodés (doublons exacts) + dHash 64 bits, distance <= 4 entre splits, puis contrôle à l'œil",
+ "officiel_46_images": {
+  "jeu": "latines",
+  "images": 46,
+  "precision": 0.8627673779169117,
+  "rappel": 0.82,
+  "mAP50": 0.8803199682415583,
+  "mAP50_95": 0.5008692865047399
+ },
+ "controle_46_images": {
+  "images": 46,
+  "precision": 0.8628,
+  "rappel": 0.82,
+  "mAP50": 0.8803,
+  "mAP50_95": 0.5009
+ },
+ "corrige_43_images": {
+  "images": 43,
+  "precision": 0.8502,
+  "rappel": 0.8043,
+  "mAP50": 0.8626,
+  "mAP50_95": 0.4803
+ },
+ "corrige_43_images_recalcul": {
+  "precision": 0.8636,
+  "rappel": 0.8261,
+  "mAP50": 0.8632,
+  "mAP50_95": 0.4795
+ },
+ "corrige_43_images_IC95": {
+  "precision": [
+   0.7451,
+   1.0
+  ],
+  "rappel": [
+   0.6809,
+   0.9535
+  ],
+  "mAP50": [
+   0.7378,
+   0.9671
+  ],
+  "mAP50_95": [
+   0.3953,
+   0.5797
+  ]
+ },
+ "note": "Modèle YOLO figé, aucun nouveau réglage. Le score officiel (46 images) est conservé."
+}
