@@ -19,3 +19,6 @@ venv/
 *.zip
 *.tmp
 .vscode/
+# Application mobile : APK construit (48 Mo, à publier en « Release » GitHub plutôt que dans le dépôt)
+mobile/PlaqueScan.apk
+*.apk

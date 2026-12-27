@@ -17,7 +17,8 @@
 | | Résumé du projet | `RESUME.md` |
 | | Outil de vérification des textes Hugging Face | `app/verifier_hf.py` |
 | **En commun** | Configuration commune (chemins, réglages, graines) | `src/config.py` |
-| | Documentation complète et chiffres | `README.md` |
+| | Documentation complète et chiffres | `README.md`, `mobile/README.md` |
+| | Application mobile PlaqueScan (Android) : portage de la chaîne figée en Kotlin, export des modèles, parité PC / téléphone, écrans | `mobile/PlaquesMobile/`, `mobile/outils/`, `mobile/parite/`, `mobile/installer_apk.bat` |
 | | Annotation à la main des plaques marocaines de validation (63 photos) | `data/morocco_val_labels.csv` (local, non publié) |
 | | Vérification à la main de 100 textes du test Hugging Face | `data/hf_test_verification.csv` (local, non publié) |
 
@@ -26,6 +27,7 @@
 - Code : `src/` ; résultats : `results/` ; modèles : `models/`.
 - Notebook exécuté : `notebooks/projet_plaques.ipynb`.
 - Dashboard Streamlit : `app/app.py` (local avec `lancer_dashboard.bat`, ou `docker compose up`).
+- Application Android PlaqueScan : `mobile/` ; le fichier `PlaqueScan.apk` est dans la Release GitHub.
 - Documents : `README.md`, `RESUME.md`, `REPARTITION.md`.
 
 ## Outils

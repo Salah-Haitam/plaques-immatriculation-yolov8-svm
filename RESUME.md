@@ -93,4 +93,5 @@ Les scores du test sont proches de ceux de la validation : les réglages ne sont
 - Code : `src/`.
 - Notebook exécuté : `notebooks/projet_plaques.ipynb`.
 - Dashboard Streamlit : `app/app.py`, avec 3 pages (Démo, Résultats, Erreurs) ; il se lance aussi avec `docker compose up`.
+- **Application Android PlaqueScan** (`mobile/`) : la chaîne figée, portée en Kotlin, lit les plaques sur le téléphone, sans connexion, en environ 130 ms par image (Galaxy A52). Sur 214 images de validation, elle trouve les mêmes boîtes que le PC et atteint la même précision de lecture (27/144 plaques justes contre 26/144) ; détails dans `mobile/README.md`.
 - Documents : `README.md` (détails et tous les chiffres) et `REPARTITION.md`.

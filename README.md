@@ -12,6 +12,8 @@ Le système détecte les plaques de tout pays avec YOLOv8-nano. Il lit ensuite, 
 | **Maroc provisoire (WW)**, véhicules neufs | `609008WW` | 609008 WW | chiffres, lettres latines |
 | **Latine** (Europe, Amérique, Inde, Vietnam…) | `AL652AE` | AL652AE | chiffres, lettres latines |
 
+**Application Android** : la chaîne figée tourne aussi sur téléphone, hors ligne (APK `mobile/PlaqueScan.apk`, testé sur Samsung Galaxy A52 et Galaxy A35). Résumé en section 9 ; portage, installation et parité avec le PC : [mobile/README.md](mobile/README.md).
+
 Tous les chiffres de ce document viennent d'exécutions réelles. Résumé en français pour la présentation : [RESUME.md](RESUME.md). Notebook principal, exécuté : `notebooks/projet_plaques.ipynb`.
 
 ## Résultats finaux (test, évaluation unique)
@@ -59,6 +61,7 @@ projet_CV/
 ├── models/            modèles entraînés (YOLO, K-NN, SVM)
 ├── results/           figures, métriques, journaux ; scores_finaux.json, configuration_figee.json
 ├── app/               dashboard Streamlit (app.py), outils d'annotation (annoter.py, verifier_hf.py)
+├── mobile/            application Android PlaqueScan (lecture sur le téléphone, hors ligne) : mobile/README.md
 ├── requirements.txt, Dockerfile, docker-compose.yml
 └── README.md, RESUME.md, REPARTITION.md
 ```
@@ -907,6 +910,7 @@ Fichiers : `results/maroc_validation_chaine_figee.json` et `.csv`. Ces chiffres 
 - **Caractères synthétiques** : on perd 6 à 10 points entre le test synthétique (0,963) et de vrais caractères (0,860 à 0,903). Les vrais caractères de test sont tous latins : il n'existe aucune mesure sur de vraies lettres arabes découpées.
 - **Plaques sur 2 lignes** : seulement 2,3 % de plaques entièrement justes sur la validation Hugging Face (section 8.5).
 - **Barres « | » marocaines pâles** : la binarisation les casse en petits morceaux (9 à 26 % de la hauteur des chiffres), qui sont écartés comme « trop petits ». C'est le cas de 14 des 44 barres de la validation marocaine (section 8.5 bis). Nous ne les recollons pas, car ces morceaux ne se distinguent pas du bruit, des vis ou du point d'une lettre arabe. Ce choix ne coûte rien au score : **une barre perdue ne coûte rien, car les barres sont retirées avant la comparaison ; une barre mal lue, par exemple prise pour un « 1 », coûte une erreur.** C'est donc la lecture des barres trouvées que nous corrigeons (S1), pas la récupération des barres perdues.
+- **Métadonnées des poids YOLO** : `models/yolo_plaques.pt` (figé) et les deux poids de `models/yolo_runs/` gardent, dans leurs arguments d'entraînement écrits par Ultralytics, le chemin local d'entraînement (nom du compte Windows) ; ils sont laissés tels quels pour ne pas casser le gel.
 
 ### 8.7 Perspectives
 
@@ -943,3 +947,35 @@ L'écart entre plaques latines et marocaines (0,880 contre 0,972) est à peine p
 | Caractères | SVM + HOG, 150 par classe, 1/3 de « 1 » et « 4 » dessinés | 300 par classe (pas de gain net) ; K-NN, pixels bruts (moins robustes sur de vrais caractères) |
 | Reconstruction | Type par structure, classes autorisées, correction 0/O, 1/I, 8/B à deux voisins | Correction à un seul voisin (faisait plus de mal que de bien) |
 | Marocaines v2 | **S1** (structure, seuil 2,5), **S2** (WW recoupé, 2e version avec l'espace) | Seuil S1 à 2,00876 (sur-ajusté sur une photo) ; **S1-bis** (traits fins, CER en hausse) ; S2 1re version (34 latines → WW) ; **S3** (angle par les bords, condition 3 non remplie) ; recoller les barres pâles (non tenté : une barre perdue ne coûte rien) |
+
+## 9. Application mobile PlaqueScan
+
+**PlaqueScan** est une application Android. Elle fait tourner **la chaîne figée sur le téléphone**, sans connexion et sans aucun nouvel entraînement ni réglage. Détails complets : [mobile/README.md](mobile/README.md).
+
+- **Portage.**
+  - YOLOv8n est exporté en ONNX et lancé par ONNX Runtime.
+  - La segmentation est portée en Kotlin avec OpenCV 5.0.0, la même version que sur le PC.
+  - HOG et SVM sont réécrits en Kotlin et donnent les mêmes résultats que scikit (identiques au bit près pour HOG, scores à 3e-14 près pour le SVM).
+  - Les règles de reconstruction (types, S1, S2) sont aussi portées.
+  - Aucun fichier figé n'a changé : le gel est vérifié avant et après l'export (`mobile/outils/exporter_modeles.py`).
+- **Écrans** :
+  - bienvenue, avec une animation qui résume la chaîne ;
+  - accueil : photo, galerie et les 4 exemples du dashboard ;
+  - caméra ;
+  - résultat avec les étapes (plaque rognée, segmentation, caractères 20 × 20, texte et type).
+- **Installation.**
+  - Le fichier `PlaqueScan.apk` (49 Mo, Android 8.0 ou plus, processeur arm64) est publié dans une *Release* GitHub ; il suffit de l'ouvrir sur le téléphone.
+  - Téléphone branché en USB : `mobile\installer_apk.bat` construit l'APK et l'installe. Il faut le JDK 17 et le SDK Android.
+  - Testé sur Samsung Galaxy A52 (Android 14) et Galaxy A35 (Android 17).
+- **Parité PC / téléphone**, sur 214 images de validation (aucune image de test), Galaxy A52 :
+
+| Contrôle | Résultat |
+|---|---|
+| Boîtes YOLO identiques au pixel près | 225 / 225 |
+| Texte identique à la chaîne figée du PC | 180 / 225 |
+| Texte identique au PC quand Intel IPP est désactivé | **224 / 225** |
+| Plaques justes, images étiquetées (PC / téléphone) | 26 / 144 et **27 / 144** |
+
+Sur Windows, OpenCV agrandit les petites plaques à 93 px avec Intel IPP, qui arrondit autrement que le téléphone (±1 niveau de gris). CLAHE amplifie ensuite cet écart, et Otsu bascule quelques pixels. Avec IPP désactivé sur le PC, le téléphone lit le même texte sur 224 plaques sur 225 : le portage est exact. Les écarts ne changent pas la précision : les 26/144 du PC sont exactement les scores de validation officiels.
+
+- **Temps de lecture** : environ **130 ms par image** en médiane sur le Galaxy A52, YOLO compris (build de test). Le PC met 81 ms sur le même lot.

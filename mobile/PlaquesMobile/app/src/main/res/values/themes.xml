@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme de la fenetre (avant que Compose ne dessine) -->
+    <style name="Theme.Plaques" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="fond">#F5F7FA</color>
+    <color name="bleu">#185FA5</color>
+</resources>
