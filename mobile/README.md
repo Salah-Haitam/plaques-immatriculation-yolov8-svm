@@ -34,7 +34,7 @@ Pour construire, il faut le JDK 17 et le SDK Android (platform 35). Le chemin du
 
 ## 2. Ce que fait l'application
 
-1. La photo vient de la caméra (1920 × 1440), de la galerie ou des exemples. Elle est décodée en BGR comme `cv2.imdecode`, sans redimensionnement. Ensuite, la même fonction que sur le PC lit l'image entière.
+1. La photo vient de la caméra (1920 × 1440), de la galerie ou des exemples. Elle est décodée en BGR comme `cv2.imdecode`, sans redimensionnement. Les photos **HEIC/HEIF** (format par défaut de l'appareil photo des Samsung), qu'OpenCV ne sait pas lire, passent par le décodeur d'Android (version 1.1, orientation EXIF appliquée, côté réduit à 4096 px au plus) ; les JPEG et PNG ne sont jamais décodés ainsi, la parité avec le PC est donc inchangée. Ensuite, la même fonction que sur le PC lit l'image entière.
 2. L'écran Résultat affiche :
    - la photo avec les boîtes, le texte lu au format plaque, le type et la confiance YOLO ;
    - les étapes : plaque rognée, image binaire avec les caractères gardés (vert) et les formes écartées (rouge), puis les caractères 20 × 20 avec la lecture brute du SVM ;
