@@ -91,9 +91,23 @@ class PlaquesViewModel(application: Application) : AndroidViewModel(application)
     private val _etat = MutableStateFlow<EtatLecture>(EtatLecture.Inactif)
     val etat: StateFlow<EtatLecture> = _etat
 
+    /** Historique des lectures, gardé seulement sur le téléphone (voir Historique). */
+    val historique = Historique(application)
+    private val _entrees = MutableStateFlow<List<EntreeHistorique>>(emptyList())
+    val entrees: StateFlow<List<EntreeHistorique>> = _entrees
+
     init {
         // Chargement des modèles en arrière-plan dès l'ouverture : la première lecture est plus rapide.
         viewModelScope.launch(Dispatchers.Default) { runCatching { Chaine.charger(getApplication()) } }
+        viewModelScope.launch(Dispatchers.IO) { _entrees.value = historique.lire() }
+    }
+
+    fun supprimerDeLHistorique(id: Long) {
+        viewModelScope.launch(Dispatchers.IO) { _entrees.value = historique.supprimer(id) }
+    }
+
+    fun effacerHistorique() {
+        viewModelScope.launch(Dispatchers.IO) { _entrees.value = historique.toutEffacer() }
     }
 
     fun analyserPhoto(uri: Uri, source: String) = analyser(source, null) {
@@ -112,13 +126,19 @@ class PlaquesViewModel(application: Application) : AndroidViewModel(application)
     private fun analyser(source: String, note: NoteExemple?, lireOctets: () -> ByteArray) {
         _etat.value = EtatLecture.EnCours(source)
         viewModelScope.launch {
-            _etat.value = withContext(Dispatchers.Default) {
+            val nouvel = withContext(Dispatchers.Default) {
                 runCatching {
                     val lecteur = Chaine.charger(getApplication())
                     val image = Chaine.decoder(lireOctets()) ?: error("Image illisible")
                     val lecture = lecteur.lireImage(image)
                     EtatLecture.Resultat(preparer(image, lecture, source, note)).also { image.release() }
                 }.getOrElse { EtatLecture.Erreur(it.message ?: "Erreur pendant la lecture") }
+            }
+            _etat.value = nouvel
+            // L'historique est écrit APRÈS l'affichage du résultat : il ne ralentit pas la lecture.
+            if (nouvel is EtatLecture.Resultat) {
+                withContext(Dispatchers.IO) { runCatching { historique.ajouter(nouvel.resultat) }.getOrNull() }
+                    ?.let { _entrees.value = it }
             }
         }
     }

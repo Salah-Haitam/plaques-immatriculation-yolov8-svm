@@ -14,7 +14,7 @@ Installée et testée sur deux téléphones : **Samsung Galaxy A52 (SM-A525F, An
 | APK | `mobile/PlaqueScan.apk` (48,8 Mo, release, arm64-v8a, Android 8.0 ou plus) |
 | Permissions | caméra seulement (pas d'accès Internet) |
 | Temps de lecture | environ 130 ms par image en médiane, YOLO compris (environ 80 ms sur le PC) |
-| Écrans | bienvenue (animation en boucle qui résume la chaîne : détection, rognage, segmentation, lecture ; bouton « Commencer »), accueil (photo, galerie, 4 exemples), caméra avec cadre de visée, résultat avec les étapes |
+| Écrans | bienvenue (animation en boucle qui résume la chaîne : détection, rognage, segmentation, lecture ; bouton « Commencer »), accueil (photo, galerie, historique, 4 exemples), caméra avec cadre de visée, résultat avec les étapes, historique (version 1.3 : les 50 dernières lectures, avec photo réduite, plaque, texte, type et date, gardées seulement dans le dossier privé de l'application ; suppression d'une lecture ou de tout l'historique ; l'historique n'a aucun effet sur la lecture) |
 
 ## 1. Installer
 
@@ -144,7 +144,7 @@ mobile/
         ├── main/java/ma/emsi/plaques/
         │   ├── ml/              Py.kt (arrondis Python), Pretraitement, Detecteur (ONNX), Segmentation,
         │   │                    Hog, Svm, Regles, Lecture, Chaine
-        │   └── ui/              écrans bienvenue, accueil, caméra, résultat ; PlaquesViewModel
+        │   └── ui/              écrans bienvenue, accueil, caméra, résultat, historique ; PlaquesViewModel, Historique
         ├── main/assets/         yolo_plaques.onnx, svm_hog.bin, modele.json, exemples/
         ├── test/                ReglesTest, HogSvmTest (40 vrais caractères, sorties scikit)
         └── androidTest/         PariteTest, EtapesTest

@@ -9,6 +9,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import ma.emsi.plaques.ui.PlaquesViewModel
 import ma.emsi.plaques.ui.screens.CameraScreen
+import ma.emsi.plaques.ui.screens.HistoryScreen
 import ma.emsi.plaques.ui.screens.HomeScreen
 import ma.emsi.plaques.ui.screens.ResultScreen
 import ma.emsi.plaques.ui.screens.WelcomeScreen
@@ -18,12 +19,14 @@ object Routes {
     const val ACCUEIL = "accueil"
     const val CAMERA = "camera"
     const val RESULTAT = "resultat"
+    const val HISTORIQUE = "historique"
 }
 
 @Composable
 fun AppNavigation(vm: PlaquesViewModel = viewModel()) {
     val nav = rememberNavController()
     val etat by vm.etat.collectAsState()
+    val entrees by vm.entrees.collectAsState()
     val versResultat = { nav.navigate(Routes.RESULTAT) { popUpTo(Routes.ACCUEIL) } }
 
     NavHost(navController = nav, startDestination = Routes.BIENVENUE) {
@@ -36,6 +39,17 @@ fun AppNavigation(vm: PlaquesViewModel = viewModel()) {
                 onPrendrePhoto = { nav.navigate(Routes.CAMERA) },
                 onImageChoisie = { uri -> vm.analyserPhoto(uri, "Photo de la galerie"); versResultat() },
                 onExemple = { nom, legende -> vm.analyserExemple(nom, legende); versResultat() },
+                nbHistorique = entrees.size,
+                onHistorique = { nav.navigate(Routes.HISTORIQUE) },
+            )
+        }
+        composable(Routes.HISTORIQUE) {
+            HistoryScreen(
+                entrees = entrees,
+                image = vm.historique::image,
+                onSupprimer = vm::supprimerDeLHistorique,
+                onToutEffacer = vm::effacerHistorique,
+                onRetour = { nav.popBackStack() },
             )
         }
         composable(Routes.CAMERA) {

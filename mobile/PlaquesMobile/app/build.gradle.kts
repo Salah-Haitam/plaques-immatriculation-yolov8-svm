@@ -12,8 +12,8 @@ android {
         applicationId = "ma.emsi.plaques"
         minSdk = 26          // Android 8.0
         targetSdk = 34       // Android 14
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Telephones Android 64 bits (Galaxy A52 et la quasi-totalite des telephones recents) :
         // une seule architecture garde l'APK leger (OpenCV et ONNX Runtime sont des bibliotheques natives).

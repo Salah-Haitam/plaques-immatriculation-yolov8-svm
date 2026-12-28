@@ -22,7 +22,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.CloudOff
+import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material3.Button
@@ -52,7 +54,13 @@ val EXEMPLES = listOf(
 )
 
 @Composable
-fun HomeScreen(onPrendrePhoto: () -> Unit, onImageChoisie: (Uri) -> Unit, onExemple: (String, String) -> Unit) {
+fun HomeScreen(
+    onPrendrePhoto: () -> Unit,
+    onImageChoisie: (Uri) -> Unit,
+    onExemple: (String, String) -> Unit,
+    nbHistorique: Int,
+    onHistorique: () -> Unit,
+) {
     val galerie = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         if (uri != null) onImageChoisie(uri)
     }
@@ -94,6 +102,27 @@ fun HomeScreen(onPrendrePhoto: () -> Unit, onImageChoisie: (Uri) -> Unit, onExem
             }
         }
 
+        Spacer(Modifier.height(12.dp))
+        Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), shape = MaterialTheme.shapes.large,
+            modifier = Modifier.fillMaxWidth().clickable(onClick = onHistorique)) {
+            Row(Modifier.padding(horizontal = 18.dp, vertical = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.History, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Historique", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        when (nbHistorique) {
+                            0 -> "Aucune lecture pour l'instant"
+                            1 -> "1 lecture, gardée sur le téléphone"
+                            else -> "$nbHistorique lectures, gardées sur le téléphone"
+                        },
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Icon(Icons.Outlined.ChevronRight, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+
         Spacer(Modifier.height(22.dp))
         Text("Exemples", style = MaterialTheme.typography.titleLarge)
         Spacer(Modifier.height(4.dp))
@@ -120,7 +149,7 @@ fun HomeScreen(onPrendrePhoto: () -> Unit, onImageChoisie: (Uri) -> Unit, onExem
         }
         Spacer(Modifier.height(6.dp))
         Text(
-            "Chaîne figée le 25/12/2026 · YOLOv8n + segmentation OpenCV + SVM HOG · EMSI, Vision Artificielle",
+            "Version 1.3 · chaîne figée le 25/12/2026 (version 2 le 28/12) · YOLOv8n + segmentation OpenCV + SVM HOG · EMSI, Vision Artificielle",
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(12.dp))
