@@ -43,6 +43,8 @@ OPTIONS = {
     "recuperer_cadre": False,  # B  : récupérer les caractères collés au cadre (ÉCARTÉ : faisait baisser le score)
     "fusion_casses": True,     # C  : fusionner les morceaux d'un caractère cassé (gardé)
     "angle_bords": False,      # S3 : angle d'après les bords de la plaque (essai unique, NON retenu : condition 3)
+    "bout_rangee": True,       # V2 : récupérer UN caractère collé au cadre au bout de la rangée (ajouté le
+                               #      28/12/2026, APRÈS le test final : mesuré sur la validation seulement, README 8.10)
 }
 ANGLE_MIN = 4.0       # A1 : on redresse si la plaque penche d'au moins 4°
 BANDE_VIDE_MAX = 0.05  # A2 : la rangée de coupe doit avoir moins de 5 % de blanc
@@ -465,6 +467,10 @@ def _segmenter_un_sens(plaque_bgr, texte_clair, marge):
         gardees += [(num_ligne, b) for b in garde_ligne]
         rejets += rejets_ligne
     gardees.sort(key=lambda t: (t[0], t[1][0]))      # par ligne, puis de gauche à droite
+    if OPTIONS["bout_rangee"] and len(lignes) == 1 and len(gardees) >= 3:
+        ajout, source = recuperer_bout_rangee(etapes["fermeture"], propre, [b for _, b in gardees], rejets, source)
+        gardees = sorted(gardees + [(0, b) for b in ajout], key=lambda t: (t[0], t[1][0]))
+        recuperes += ajout
     etapes["caracteres_source"] = source
     return {"caracteres": [normaliser_caractere(source[y:y + h, x:x + w]) for _, (x, y, w, h) in gardees],
             "recuperes": recuperes,
@@ -474,6 +480,57 @@ def _segmenter_un_sens(plaque_bgr, texte_clair, marge):
             "rejets": rejets,
             "etapes": etapes,
             "texte_clair": texte_clair}
+
+
+def recuperer_bout_rangee(fermeture_img, propre, garde, rejets, source):
+    """V2 : le premier ou le dernier caractère d'une plaque à 1 ligne touche parfois le cadre (exemple :
+    le « 6 » de 54598 | أ | 6, collé au bord du bas). La forme « caractère + cadre » est alors jetée
+    (« trop grand » ou « touche le bord »). On regarde seulement juste après le dernier caractère et juste
+    avant le premier, on ne garde que la bande des autres caractères, et on accepte le plus grand morceau
+    s'il a la taille d'un caractère « plein » : jamais un trait fin, qui pourrait être le bord vertical du
+    cadre (c'était le défaut de l'option B). Au plus un caractère de chaque côté.
+    Retourne (boîtes ajoutées, image source complétée)."""
+    H, W = propre.shape
+    h_med = float(np.median([b[3] for b in garde]))
+    larges = [b[2] for b in garde if b[2] / b[3] > 0.35] or [b[2] for b in garde]
+    w_med = float(np.median(larges))
+    t0 = max(0, int(np.median([b[1] for b in garde]) - 0.1 * h_med))
+    t1 = min(H, int(np.median([b[1] + b[3] for b in garde]) + 0.1 * h_med) + 1)
+    xs = sorted(garde, key=lambda b: b[0])
+    ecarts = [b[0] - (a[0] + a[2]) for a, b in zip(xs, xs[1:])]
+    ecart_max = 1.5 * max(2.0, float(np.median(ecarts))) + 0.5 * w_med
+    # candidats : encre effacée parce qu'elle touchait le bord + taches rejetées « trop grand »
+    cand = ((fermeture_img > 0) & (propre == 0)).astype(np.uint8) * 255
+    for (x, y, w, h), raison in rejets:
+        if raison == "trop grand":
+            cand[y:y + h, x:x + w] = np.maximum(cand[y:y + h, x:x + w], propre[y:y + h, x:x + w])
+    bande = np.zeros_like(cand)
+    bande[t0:t1] = cand[t0:t1]
+    n, etiq, st, _ = cv2.connectedComponentsWithStats(bande, connectivity=8)
+    fin_dernier, debut_premier = xs[-1][0] + xs[-1][2], xs[0][0]
+    ajout = []
+    for cote in ("droite", "gauche"):
+        meilleurs = []
+        for k in range(1, n):
+            x, y, w, h, aire = (int(v) for v in st[k])
+            if cote == "droite" and not (x >= fin_dernier - 2 and x - fin_dernier <= ecart_max):
+                continue
+            if cote == "gauche" and not (x + w <= debut_premier + 2 and debut_premier - (x + w) <= ecart_max):
+                continue
+            if not (0.75 * h_med <= h <= 1.2 * h_med and 0.35 <= w / h <= 1.0):
+                continue
+            if x <= 0 or x + w >= W or not 0.15 <= aire / float(w * h) <= 0.85:
+                continue
+            meilleurs.append((aire, k, [x, y, w, h]))
+        if meilleurs:
+            _, k, b = max(meilleurs)
+            ajout.append((k, b))
+    if not ajout:
+        return [], source
+    source = source.copy()
+    for k, (x, y, w, h) in ajout:
+        source[y:y + h, x:x + w] = np.where(etiq[y:y + h, x:x + w] == k, 255, source[y:y + h, x:x + w])
+    return [b for _, b in ajout], source
 
 
 def _score(resultat):

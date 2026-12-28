@@ -18,7 +18,7 @@ Tous les chiffres de ce document viennent d'exécutions réelles. Résumé en fr
 
 ## Résultats finaux (test, évaluation unique)
 
-La chaîne a été **figée** le 25/12/2026 (réglages et empreintes SHA-256 du code et des modèles : `results/configuration_figee.json`), puis évaluée **une seule fois** sur les tests (section 8.8). Entre crochets : **intervalle de confiance à 95 %**. Il est calculé par la méthode de Wilson pour les pourcentages, et par bootstrap pour le CER et la détection (2000 tirages avec remise des plaques ou des images). Les intervalles des caractères (Wilson) sont enregistrés dans `results/caracteres_test_IC95.json`.
+La chaîne a été **figée** le 25/12/2026 (réglages et empreintes SHA-256 du code et des modèles : `results/configuration_figee_v1.json`), puis évaluée **une seule fois** sur les tests (section 8.8). Une petite correction de la segmentation a été ajoutée **après** ce test, le 28/12/2026 (gel v2, `results/configuration_figee.json`) : elle est mesurée sur la validation seulement, les chiffres de test ci-dessous restent ceux du gel v1 (section 8.10). Entre crochets : **intervalle de confiance à 95 %**. Il est calculé par la méthode de Wilson pour les pourcentages, et par bootstrap pour le CER et la détection (2000 tirages avec remise des plaques ou des images). Les intervalles des caractères (Wilson) sont enregistrés dans `results/caracteres_test_IC95.json`.
 
 | Étape | Jeu de test | Nombre | Score | Marge (IC 95 %) |
 |---|---|---|---|---|
@@ -922,7 +922,7 @@ Fichiers : `results/maroc_validation_chaine_figee.json` et `.csv`. Ces chiffres 
 
 ### 8.8 Évaluation finale unique : gel de la chaîne et marges
 
-1. **Gel (25/12/2026, 15:24).** Réglages et empreintes SHA-256 des 8 fichiers `src/` de la chaîne, des 5 modèles et du jeu synthétique : `results/configuration_figee.json`. Options retenues : A1 (cisaillement), A2, C, S1 (seuil 2,5) et S2. Options non retenues : rotation, B, S1-bis et S3.
+1. **Gel (25/12/2026, 15:24).** Réglages et empreintes SHA-256 des 8 fichiers `src/` de la chaîne, des 5 modèles et du jeu synthétique : `results/configuration_figee_v1.json` (gel des tests, archivé ; le gel v2 de la section 8.10 le remplace pour l'usage). Options retenues : A1 (cisaillement), A2, C, S1 (seuil 2,5) et S2. Options non retenues : rotation, B, S1-bis et S3.
 2. **Contrôle avant le test** : avec la chaîne figée, la validation redonne exactement les chiffres déjà mesurés. On retrouve 291/1467 plaques HF et 10/60 photos marocaines, avec un CER de 0,4941 sur les plaques uniques.
 3. **Une seule exécution par test**, dans l'ordre : test HF (733 plaques + 100 vérifiées), caractères (3 graines), test marocain (lectures enregistrées). Chaque étape refuse de tourner si la chaîne a changé ou si elle a déjà tourné (`src/evaluation_finale.py`).
 4. **Marges** : intervalle de Wilson pour les pourcentages, et bootstrap pour le CER et les scores de détection (2000 tirages avec remise des plaques, des voitures ou des images, graine 42).
@@ -946,7 +946,33 @@ L'écart entre plaques latines et marocaines (0,880 contre 0,972) est à peine p
 | Segmentation | CLAHE, Otsu sur le centre, deux sens, A1 **cisaillement**, A2 bande vide, C fusion des cassés | Retrait du cadre (faux « 1 ») ; barres par taux de remplissage ; A1 par **rotation** (19,4 % → 15,6 %) ; **B** caractères collés au cadre (faux « 1 », 2 essais) |
 | Caractères | SVM + HOG, 150 par classe, 1/3 de « 1 » et « 4 » dessinés | 300 par classe (pas de gain net) ; K-NN, pixels bruts (moins robustes sur de vrais caractères) |
 | Reconstruction | Type par structure, classes autorisées, correction 0/O, 1/I, 8/B à deux voisins | Correction à un seul voisin (faisait plus de mal que de bien) |
+| Segmentation v2 (après le test) | **bout_rangee** : un caractère collé au cadre au bout de la rangée (section 8.10) | — |
 | Marocaines v2 | **S1** (structure, seuil 2,5), **S2** (WW recoupé, 2e version avec l'espace) | Seuil S1 à 2,00876 (sur-ajusté sur une photo) ; **S1-bis** (traits fins, CER en hausse) ; S2 1re version (34 latines → WW) ; **S3** (angle par les bords, condition 3 non remplie) ; recoller les barres pâles (non tenté : une barre perdue ne coûte rien) |
+
+### 8.10 Version 2, après le test final : un caractère collé au cadre au bout de la rangée
+
+**D'où vient la correction.** Une vraie plaque marocaine, **54598 | أ | 6**, photographiée avec l'application, a été lue « 54598 | أ ». Le « 6 », dernier caractère, touchait le bord du bas du cadre : la forme « 6 + cadre » était trop grande pour un caractère, et elle était jetée.
+
+**La règle (option `bout_rangee`, `src/segmentation.recuperer_bout_rangee`).** Sur une plaque à une ligne d'au moins 3 caractères, on regarde seulement **juste après le dernier caractère et juste avant le premier**, à un écart normal du voisin. Parmi les formes jetées parce qu'elles touchaient le bord ou parce qu'elles étaient trop grandes, on ne garde que la bande des autres caractères (haut et bas médians, ± 10 % de hauteur). On accepte le plus grand morceau s'il ressemble à un caractère « plein » :
+- hauteur entre 75 % et 120 % de la hauteur médiane des caractères ;
+- largeur / hauteur entre 0,35 et 1,0 : **jamais un trait fin**, qui pourrait être le bord vertical du cadre (c'était le défaut de l'option B, qui créait de faux « 1 ») ;
+- ne touche pas le bord gauche ou droit de l'image, remplissage entre 15 % et 85 %.
+
+Au plus un caractère est ajouté de chaque côté.
+
+**Mesure, sur la validation seulement** (`results/segmentation_v2_bout_rangee_val.json`) :
+
+| Validation | Plaques | v1 (gel des tests) | v2 |
+|---|---|---|---|
+| Hugging Face, plaques exactes | 1467 | 19,84 % ; CER 0,506 | **20,52 %** ; CER 0,5039 |
+| Vietnamiennes 1 ligne, exactes | 570 | 45,44 % ; CER 0,1514 | **46,67 %** ; CER 0,1487 |
+| Marocaines, photos exactes | 60 | 16,67 % ; CER 0,5126 | 16,67 % ; CER 0,5103 |
+| Marocaines, plaques uniques (score OPTIMISTE) | 35 | 17,52 % ; CER 0,4941 | 17,52 % ; CER 0,4921 |
+
+- Plaque par plaque (HF) : 45 textes changent, **10 plaques deviennent justes, aucune juste ne devient fausse**. Exemple : 1G37307 devient 51G37307, le « 5 » collé au cadre revient. Une seule photo marocaine change, et elle reste fausse.
+- Le gain est petit (+0,7 point, soit 10 plaques sur 1467) : il est du même ordre que les marges de la section 4.6.
+
+**Ce que cela change pour l'évaluation.** Le test n'est **pas relancé** : il ne tourne qu'une fois, et la règle a été ajoutée après. Les scores de test de ce document restent ceux du gel v1 (`results/configuration_figee_v1.json`, `results/scores_finaux.json`). Le gel v2 (`results/configuration_figee.json`, 28/12/2026) ne diffère du v1 que par `src/segmentation.py`. Le cas exact du « 6 » n'a pas pu être revérifié : la photo d'origine reste dans l'application.
 
 ## 9. Application mobile PlaqueScan
 
@@ -975,6 +1001,8 @@ L'écart entre plaques latines et marocaines (0,880 contre 0,972) est à peine p
 | Texte identique à la chaîne figée du PC | 180 / 225 |
 | Texte identique au PC quand Intel IPP est désactivé | **224 / 225** |
 | Plaques justes, images étiquetées (PC / téléphone) | 26 / 144 et **27 / 144** |
+
+**Version 1.2 (gel v2, section 8.10)**, parité refaite sur le Galaxy A35 avec le même lot : texte identique 180 / 225 (224 / 225 sans IPP, le même seul écart qu'avant) ; plaques justes 27 / 144 sur le PC et **28 / 144** sur le téléphone.
 
 Sur Windows, OpenCV agrandit les petites plaques à 93 px avec Intel IPP, qui arrondit autrement que le téléphone (±1 niveau de gris). CLAHE amplifie ensuite cet écart, et Otsu bascule quelques pixels. Avec IPP désactivé sur le PC, le téléphone lit le même texte sur 224 plaques sur 225 : le portage est exact. Les écarts ne changent pas la précision : les 26/144 du PC sont exactement les scores de validation officiels.
 

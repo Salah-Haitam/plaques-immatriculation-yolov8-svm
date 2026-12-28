@@ -122,7 +122,9 @@ def figer():
     if FICHIER_GEL.exists():
         sys.exit(f"La chaîne est déjà figée ({FICHIER_GEL.name}). Rien n'est changé.")
     gel = {"date": time.strftime("%Y-%m-%d %H:%M:%S"),
-           "decision": "S1 (seuil 2,5) et S2 activées ; S1-bis, S3, B et la rotation non retenues.",
+           "decision": ("S1 (seuil 2,5) et S2 activées ; S1-bis, S3, B et la rotation non retenues. "
+                        "V2 (28/12/2026, après le test final, mesurée sur la validation) : bout_rangee activée ; "
+                        "le gel v1 (celui des tests) est archivé dans configuration_figee_v1.json."),
            "options_maroc": pipeline.OPTIONS_MAROC,
            "options_segmentation": segmentation.OPTIONS,
            "reglages": {"IMG_SIZE": config.IMG_SIZE, "YOLO_CONF": config.YOLO_CONF, "SEED": config.SEED,

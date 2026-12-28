@@ -1,7 +1,7 @@
 # Parité PC (chaîne figée, réglages par défaut d'OpenCV) / téléphone
 
-- Téléphone : samsung SM-A525F (Android 14)
-- Lot : 214 images de VALIDATION (aucune image de test), chaîne figée le 2026-12-25 15:24:17
+- Téléphone : samsung SM-A356E (Android 17)
+- Lot : 214 images de VALIDATION (aucune image de test), chaîne figée le 2026-12-28 15:05:35
 - Images reçues identiques (SHA-256) : 214 / 214
 
 | Contrôle | Résultat |
@@ -15,7 +15,7 @@
 | Classes lues identiques | 167 / 225 |
 | Texte final identique | **180 / 225** |
 | Type de plaque identique | 224 / 225 |
-| Temps médian par image : PC / téléphone | 81.0 ms / 131.7 ms |
+| Temps médian par image : PC / téléphone | 81.6 ms / 62.8 ms |
 
 ## Écarts
 
@@ -48,11 +48,11 @@
 - kg_Cars154.png plaque 1 : PC « AIH18462 » (Latine, boîte [74, 203, 264, 266], 8 car.) / téléphone « AIH12462 » (Latine, boîte [74, 203, 264, 266], 8 car.)
 - kg_Cars165.png plaque 1 : PC « TN21AU1153 » (Latine, boîte [217, 217, 289, 244], 10 car.) / téléphone « TN21AU1153 » (Latine, boîte [217, 217, 289, 244], 10 car.)
 - kg_Cars170.png plaque 1 : PC « B5 » (Latine, boîte [310, 193, 351, 225], 2 car.) / téléphone « R5 » (Latine, boîte [310, 193, 351, 225], 2 car.)
-- kg_Cars19.png plaque 2 : PC « 701IE » (Latine, boîte [156, 30, 225, 50], 5 car.) / téléphone « 70IJE » (Latine, boîte [156, 30, 225, 50], 5 car.)
+- kg_Cars19.png plaque 2 : PC « J701IE » (Latine, boîte [156, 30, 225, 50], 6 car.) / téléphone « 170IJE » (Latine, boîte [156, 30, 225, 50], 6 car.)
 - kg_Cars22.png plaque 1 : PC « YAMRAJ » (Latine, boîte [203, 103, 259, 118], 6 car.) / téléphone « YAMRAJ » (Latine, boîte [203, 103, 259, 118], 6 car.)
 - kg_Cars241.png plaque 1 : PC « 5S4WJZ5 » (Latine, boîte [127, 137, 243, 200], 7 car.) / téléphone « 5S4WIZ5 » (Latine, boîte [127, 137, 243, 200], 7 car.)
 - kg_Cars277.png plaque 1 : PC « B313MYSIOCKPNOIO » (Latine, boîte [18, 266, 161, 289], 16 car.) / téléphone « B313MYSIOCKPWOIO » (Latine, boîte [18, 266, 161, 289], 16 car.)
-- kg_Cars277.png plaque 2 : PC « 09VDU » (Latine, boîte [48, 219, 70, 227], 5 car.) / téléphone « 09VPV » (Latine, boîte [48, 219, 70, 227], 5 car.)
+- kg_Cars277.png plaque 2 : PC « V09VDU » (Latine, boîte [48, 219, 70, 227], 6 car.) / téléphone « V09VPV » (Latine, boîte [48, 219, 70, 227], 6 car.)
 - kg_Cars280.png plaque 1 : PC « 9R » (Latine, boîte [189, 182, 214, 195], 2 car.) / téléphone « 9R » (Latine, boîte [189, 182, 214, 195], 2 car.)
 - kg_Cars319.png plaque 1 : PC « FALNYPJ » (Latine, boîte [168, 227, 232, 259], 7 car.) / téléphone « FALNYPJ » (Latine, boîte [168, 227, 232, 259], 7 car.)
 - kg_Cars321.png plaque 1 : PC « OLOJ » (Latine, boîte [131, 234, 169, 246], 4 car.) / téléphone « OLOJ » (Latine, boîte [131, 234, 169, 246], 4 car.)
@@ -74,7 +74,7 @@
 - hf_val_472.jpg plaque 1 : PC « 47FCWNBI » (Latine, boîte [286, 164, 323, 179], 8 car.) / téléphone « 4TFCWNBI » (Latine, boîte [286, 164, 323, 179], 8 car.)
 - hf_val_419.jpg plaque 1 : PC « 51F4Z611Z » (Latine, boîte [200, 123, 308, 153], 9 car.) / téléphone « 51F4Z617Z » (Latine, boîte [200, 123, 308, 153], 9 car.)
 - hf_val_254.jpg plaque 1 : PC « INEN » (Latine, boîte [249, 183, 351, 258], 4 car.) / téléphone « J » (Latine, boîte [249, 183, 351, 258], 1 car.)
-- hf_val_889.jpg plaque 1 : PC « TI3F » (Latine, boîte [85, 42, 179, 80], 4 car.) / téléphone « TN4F » (Latine, boîte [85, 42, 179, 80], 4 car.)
+- hf_val_889.jpg plaque 1 : PC « TI3FW » (Latine, boîte [85, 42, 179, 80], 5 car.) / téléphone « TN4FW » (Latine, boîte [85, 42, 179, 80], 5 car.)
 - hf_val_855.jpg plaque 1 : PC « 5TFFO9881 » (Latine, boîte [173, 202, 263, 231], 9 car.) / téléphone « 5IFFO9881 » (Latine, boîte [173, 202, 263, 231], 9 car.)
 - hf_val_762.jpg plaque 1 : PC « 51F22267 » (Latine, boîte [244, 175, 334, 201], 8 car.) / téléphone « 51F22261 » (Latine, boîte [244, 175, 334, 201], 8 car.)
 - hf_val_373.jpg plaque 1 : PC « EI » (Latine, boîte [280, 132, 330, 158], 2 car.) / téléphone « EI » (Latine, boîte [280, 132, 330, 158], 2 car.)
@@ -86,7 +86,7 @@
 - hf_val_537.jpg plaque 1 : PC « 59V158723 » (Latine, boîte [214, 171, 261, 198], 9 car.) / téléphone « 59V158723 » (Latine, boîte [214, 171, 261, 198], 9 car.)
 - hf_val_947.jpg plaque 1 : PC « IV » (Latine, boîte [465, 215, 502, 235], 2 car.) / téléphone « IV » (Latine, boîte [465, 215, 502, 235], 2 car.)
 - hf_val_1486.jpg plaque 1 : PC « S11Z59 » (Latine, boîte [213, 119, 252, 146], 6 car.) / téléphone « S11Z19 » (Latine, boîte [213, 119, 252, 146], 6 car.)
-- hf_val_9.jpg plaque 1 : PC « E4IG6100 » (Latine, boîte [173, 134, 227, 149], 8 car.) / téléphone « 4DIG6100 » (Latine, boîte [173, 134, 227, 149], 8 car.)
+- hf_val_9.jpg plaque 1 : PC « E4IG61008 » (Latine, boîte [173, 134, 227, 149], 9 car.) / téléphone « 4DIG61008 » (Latine, boîte [173, 134, 227, 149], 9 car.)
 - hf_val_140.jpg plaque 1 : PC « 79Z1T8599 » (Latine, boîte [241, 117, 287, 151], 9 car.) / téléphone « 79Z1T8539 » (Latine, boîte [241, 117, 287, 151], 9 car.)
 - hf_val_584.jpg plaque 2 : PC « NENNN » (Latine, boîte [14, 256, 53, 281], 5 car.) / téléphone « NENN4 » (Latine, boîte [14, 256, 53, 281], 5 car.)
 - hf_val_796.jpg plaque 1 : PC « 7569014 » (Latine, boîte [225, 135, 273, 166], 7 car.) / téléphone « 7569014 » (Latine, boîte [225, 135, 273, 166], 7 car.)

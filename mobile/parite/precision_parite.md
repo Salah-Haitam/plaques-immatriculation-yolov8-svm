@@ -4,9 +4,9 @@ Photos marocaines de validation annotées et lisibles : 60 ; plaques Hugging Fac
 
 | Lecture | Maroc : normales | Maroc : WW | Maroc : étrangères | Maroc : total | HF | Total |
 |---|---|---|---|---|---|---|
-| PC (chaîne figée) | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 16 / 84 | **26 / 144** (18.1 %) |
-| PC sans IPP | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 17 / 84 | **27 / 144** (18.8 %) |
-| Téléphone | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 17 / 84 | **27 / 144** (18.8 %) |
+| PC (chaîne figée) | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 17 / 84 | **27 / 144** (18.8 %) |
+| PC sans IPP | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 18 / 84 | **28 / 144** (19.4 %) |
+| Téléphone | 4 / 50 | 6 / 9 | 0 / 1 | 10 / 60 | 18 / 84 | **28 / 144** (19.4 %) |
 
 Plaques justes sur le téléphone seulement : 1 ; justes sur le PC seulement : 0.
 

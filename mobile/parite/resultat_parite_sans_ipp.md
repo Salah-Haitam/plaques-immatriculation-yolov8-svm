@@ -1,7 +1,7 @@
 # Parité PC sans Intel IPP / téléphone
 
-- Téléphone : samsung SM-A525F (Android 14)
-- Lot : 214 images de VALIDATION (aucune image de test), chaîne figée le 2026-12-25 15:24:17
+- Téléphone : samsung SM-A356E (Android 17)
+- Lot : 214 images de VALIDATION (aucune image de test), chaîne figée le 2026-12-28 15:05:35
 - Images reçues identiques (SHA-256) : 214 / 214
 
 | Contrôle | Résultat |
@@ -15,7 +15,7 @@
 | Classes lues identiques | 224 / 225 |
 | Texte final identique | **224 / 225** |
 | Type de plaque identique | 224 / 225 |
-| Temps médian par image : PC / téléphone | 82.8 ms / 131.7 ms |
+| Temps médian par image : PC / téléphone | 80.8 ms / 62.8 ms |
 
 ## Écarts
 

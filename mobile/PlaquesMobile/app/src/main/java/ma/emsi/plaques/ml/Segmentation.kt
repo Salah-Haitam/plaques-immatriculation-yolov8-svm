@@ -33,7 +33,7 @@ class ImageGris(val l: Int, val h: Int, val px: ByteArray) {
     }
 }
 
-class Etapes(val couleur: Mat, val sansBords: ImageGris)
+class Etapes(val couleur: Mat, val sansBords: ImageGris, val fermeture: ImageGris)
 
 class Segmentation(
     val caracteres: List<ByteArray>,          // images 20 x 20 (ordre de lecture)
@@ -51,6 +51,7 @@ class Segmentation(
  * PHASE 2b : segmentation des caractères par contours. Traduction de src/segmentation.py (fichier figé),
  * avec les options FIGÉES le 25/12/2026 : redresser (cisaillement), bande vide, fusion des cassés ;
  * « recuperer_cadre », « redresser_si_mieux » et « angle_bords » sont désactivées dans la chaîne figée.
+ * Version 1.2 (gel v2 du 28/12/2026) : option « bout_rangee » activée (recupererBoutRangee).
  */
 object Segmenteur {
     const val MARGE_PLAQUE = 0.08
@@ -137,8 +138,9 @@ object Segmenteur {
         val ferm = Pretraitement.fermeture(ouv)
         ouv.release()
         val sansBords = effacerBords(ferm)
+        val fermeture = ImageGris.de(ferm)
         ferm.release()
-        return Etapes(couleur, sansBords)
+        return Etapes(couleur, sansBords, fermeture)
     }
 
     /** Diagnostic (test de parité) : images intermédiaires de la binarisation, pour un sens. */
@@ -348,17 +350,94 @@ object Segmenteur {
                 if (r == null) gardees += num to b else rejets += b to r
             }
         }
-        val triees = gardees.sortedWith(compareBy({ it.first }, { it.second.x }))
+        var triees = gardees.sortedWith(compareBy({ it.first }, { it.second.x }))
+        var source = propre
+        if (lignes.size == 1 && triees.size >= 3) {                          // option « bout_rangee » (gel v2 : oui)
+            val (ajout, src) = recupererBoutRangee(etapes.fermeture, propre, triees.map { it.second }, rejets, propre)
+            if (ajout.isNotEmpty()) {
+                triees = (triees + ajout.map { 0 to it }).sortedWith(compareBy({ it.first }, { it.second.x }))
+                source = src
+            }
+        }
         return Segmentation(
-            caracteres = triees.map { normaliserCaractere(propre, it.second) },
+            caracteres = triees.map { normaliserCaractere(source, it.second) },
             boites = triees.map { it.second },
             lignes = triees.map { it.first },
             nbLignes = lignes.size,
             rejets = rejets,
             etapes = etapes,
-            source = propre,
+            source = source,
             texteClair = texteClair,
         )
+    }
+
+    /**
+     * V2 (src/segmentation.recuperer_bout_rangee) : le premier ou le dernier caractère d'une plaque à 1 ligne
+     * touche parfois le cadre (le « 6 » de 54598 | أ | 6). On cherche, juste après le dernier caractère et juste
+     * avant le premier, dans la bande des autres caractères, un morceau de la taille d'un caractère « plein »
+     * (jamais un trait fin, qui pourrait être le bord du cadre). Au plus un de chaque côté.
+     */
+    private fun recupererBoutRangee(
+        fermeture: ImageGris, propre: ImageGris, garde: List<Boite>, rejets: List<Pair<Boite, String>>, source: ImageGris,
+    ): Pair<List<Boite>, ImageGris> {
+        val hh = propre.h
+        val ww = propre.l
+        val hMed = Py.medianInt(garde.map { it.h })
+        val larges = garde.filter { it.w.toDouble() / it.h > 0.35 }.map { it.w }.ifEmpty { garde.map { it.w } }
+        val wMed = Py.medianInt(larges)
+        val t0 = max(0, Py.int(Py.medianInt(garde.map { it.y }) - 0.1 * hMed))
+        val t1 = min(hh, Py.int(Py.medianInt(garde.map { it.y + it.h }) + 0.1 * hMed) + 1)
+        val xs = garde.sortedBy { it.x }
+        val ecarts = xs.zipWithNext { a, b -> b.x - (a.x + a.w) }
+        val ecartMax = 1.5 * max(2.0, Py.medianInt(ecarts)) + 0.5 * wMed
+        // candidats : encre effacée parce qu'elle touchait le bord + taches rejetées « trop grand »
+        val cand = ByteArray(ww * hh)
+        for (i in cand.indices) if (fermeture.px[i] != 0.toByte() && propre.px[i] == 0.toByte()) cand[i] = 255.toByte()
+        for ((b, raison) in rejets) {
+            if (raison != "trop grand") continue
+            for (y in b.y until b.y + b.h) for (x in b.x until b.x + b.w) {
+                val i = y * ww + x
+                if (propre.px[i] != 0.toByte()) cand[i] = 255.toByte()   // max(cand, propre) : valeurs 0 ou 255
+            }
+        }
+        val bande = Mat(hh, ww, CvType.CV_8UC1, Scalar(0.0))
+        if (t1 > t0) bande.put(t0, 0, cand.copyOfRange(t0 * ww, t1 * ww))
+        val etiquettes = Mat()
+        val stats = Mat()
+        val centres = Mat()
+        val n = Imgproc.connectedComponentsWithStats(bande, etiquettes, stats, centres, 8)
+        val st = IntArray(n * 5)
+        stats.get(0, 0, st)
+        val finDernier = xs.last().x + xs.last().w
+        val debutPremier = xs.first().x
+        val ajout = mutableListOf<Pair<Int, Boite>>()
+        for (cote in listOf("droite", "gauche")) {
+            var meilleur: Triple<Int, Int, Boite>? = null
+            for (k in 1 until n) {
+                val x = st[5 * k]; val y = st[5 * k + 1]; val w = st[5 * k + 2]; val h = st[5 * k + 3]; val aire = st[5 * k + 4]
+                if (cote == "droite" && !(x >= finDernier - 2 && x - finDernier <= ecartMax)) continue
+                if (cote == "gauche" && !(x + w <= debutPremier + 2 && debutPremier - (x + w) <= ecartMax)) continue
+                if (!(0.75 * hMed <= h && h <= 1.2 * hMed && 0.35 <= w.toDouble() / h && w.toDouble() / h <= 1.0)) continue
+                val remplissage = aire.toDouble() / (w * h)
+                if (x <= 0 || x + w >= ww || remplissage < 0.15 || remplissage > 0.85) continue
+                val m = meilleur
+                if (m == null || aire > m.first || (aire == m.first && k > m.second)) meilleur = Triple(aire, k, Boite(x, y, w, h))
+            }
+            meilleur?.let { ajout += it.second to it.third }
+        }
+        if (ajout.isEmpty()) {
+            bande.release(); etiquettes.release(); stats.release(); centres.release()
+            return emptyList<Boite>() to source
+        }
+        val lab = IntArray(hh * ww)
+        etiquettes.get(0, 0, lab)
+        bande.release(); etiquettes.release(); stats.release(); centres.release()
+        val sortie = ImageGris(ww, hh, source.px.copyOf())
+        for ((k, b) in ajout) for (y in b.y until b.y + b.h) for (x in b.x until b.x + b.w) {
+            val i = y * ww + x
+            if (lab[i] == k) sortie.px[i] = 255.toByte()
+        }
+        return ajout.map { it.second } to sortie
     }
 
     private fun score(s: Segmentation): Double {

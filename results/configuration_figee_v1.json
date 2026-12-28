@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-25 15:24:17",
+ "decision": "S1 (seuil 2,5) et S2 activées ; S1-bis, S3, B et la rotation non retenues.",
+ "options_maroc": {
+  "structure": true,
+  "seuil_confiance_arabe": 2.5,
+  "traits_fins": false,
+  "hauteur_min_trait": 0.4,
+  "largeur_max_trait": 0.5,
+  "ww_recoupe": true
+ },
+ "options_segmentation": {
+  "redresser": true,
+  "cisailler": true,
+  "redresser_si_mieux": false,
+  "bande_vide": true,
+  "recuperer_cadre": false,
+  "fusion_casses": true,
+  "angle_bords": false
+ },
+ "reglages": {
+  "IMG_SIZE": 320,
+  "YOLO_CONF": 0.25,
+  "SEED": 42,
+  "MARGE_PLAQUE": 0.08,
+  "HAUTEUR_CAR_MIN": 0.35,
+  "HAUTEUR_CAR_MAX": 0.9,
+  "TAILLE_CAR": 20,
+  "IMAGES_PAR_CLASSE": 150,
+  "PART_VARIANTES_1_4": 0.3333333333333333,
+  "BARRE_MAX": 0.12,
+  "HAUTEUR_MIN_LARGE": 0.25,
+  "ANGLE_MIN": 4.0,
+  "BANDE_VIDE_MAX": 0.05,
+  "DEVICE": "cpu"
+ },
+ "modele_caracteres": "models\\caracteres_svm_hog.joblib",
+ "environnement": {
+  "python": "3.11.9",
+  "systeme": "Windows-10-10.0.26300-SP0",
+  "processeur": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+ },
+ "empreintes_sha256": {
+  "src/config.py": "dffd426b332133f555f8345a319dc4d0ed447f5fbbd001450daefd2aa64d4f57",
+  "src/preprocessing.py": "ccb6ebe387dc251e2fbbdf7ee1f4cd4f8cf90696b6a734d8e2a1aa44e46dff30",
+  "src/detection.py": "f9caa1ebda5004122571092a29cf5bae2b9f08e63112f3cc87089ac46d10c635",
+  "src/segmentation.py": "0a2029ebc95f6e87e9139a2543806d6878bc792510a38f063acdb3dd81c54733",
+  "src/features.py": "665f318264444d0ae4e3ad8ee4b90c9e4c98f90e7a5726cc002c0a4fd7d07c96",
+  "src/classifier.py": "05a47228066dc3f8b7fb16d45db4c227f2cc6a035c67ca2a7e2df57208e2d15e",
+  "src/recognition.py": "2d201d1771c9e03d4c1b6cb6691799092356f5bb3154906ff7f0dd43e68b8aa6",
+  "src/pipeline.py": "58d98edce13f3946d2c414db7c9594d40337f46a8c57a842b516aeb819ada868",
+  "models/yolo_plaques.pt": "388cb46700bd4fdcdcf0c52ab676783b96f4bdd60b396538127e0c2855b79942",
+  "models/caracteres_svm_hog.joblib": "8d02097155144e93e7527ed29919479a8a1169cce73ba25b68501b103f5477fe",
+  "models/caracteres_svm_pixels.joblib": "667f9b47cf4949766396144bc8f156b3e52dd6942114ab5c50b9a86a0f7ea1b6",
+  "models/caracteres_knn_hog.joblib": "6344aa2a3c5369792c5321cc0223346d667a1a3a0f8ce7da06753c167368347f",
+  "models/caracteres_knn_pixels.joblib": "315a538cf92819726df2b69bc9958f2c95ece6fb7fe6697751b847ac81e7b896",
+  "data/caracteres_synthetiques.npz": "564edd42f157e0dba68901e2bd138ce419934f649c6acb07bd4972fad6346fa0"
+ }
+}

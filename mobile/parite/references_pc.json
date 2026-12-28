@@ -1,6 +1,7 @@
 {
- "chaine_figee_le": "2026-12-25 15:24:17",
+ "chaine_figee_le": "2026-12-28 15:05:35",
  "opencv": "5.0.0",
+ "ipp": true,
  "images": [
   {
    "image": "ma_20200614_131904_contrast.jpg",
@@ -3301,10 +3302,11 @@
       113.029
      ],
      "confiance": 0.751599,
-     "texte": "464|A|7",
-     "affichage": "464 | أ | 7",
+     "texte": "4464|A|7",
+     "affichage": "4464 | أ | 7",
      "type": "Maroc normale",
      "classes_toutes": [
+      "4",
       "4",
       "6",
       "4",
@@ -3314,6 +3316,7 @@
      ],
      "classes": [
       "4",
+      "4",
       "6",
       "4",
       "ar_A",
@@ -3322,6 +3325,12 @@
      ],
      "segmentation": {
       "boites": [
+       [
+        36,
+        34,
+        31,
+        31
+       ],
        [
         70,
         34,
@@ -3360,6 +3369,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -11794,10 +11804,11 @@
       103.407
      ],
      "confiance": 0.533492,
-     "texte": "701IE",
-     "affichage": "701IE",
+     "texte": "J701IE",
+     "affichage": "J701IE",
      "type": "Latine",
      "classes_toutes": [
+      "J",
       "7",
       "0",
       "I",
@@ -11805,6 +11816,7 @@
       "E"
      ],
      "classes": [
+      "J",
       "7",
       "0",
       "1",
@@ -11813,6 +11825,12 @@
      ],
      "segmentation": {
       "boites": [
+       [
+        148,
+        32,
+        15,
+        25
+       ],
        [
         175,
         41,
@@ -11845,6 +11863,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -13164,10 +13183,11 @@
       224.053
      ],
      "confiance": 0.396198,
-     "texte": "09VDU",
-     "affichage": "09VDU",
+     "texte": "V09VDU",
+     "affichage": "V09VDU",
      "type": "Latine",
      "classes_toutes": [
+      "M",
       "0",
       "9",
       "V",
@@ -13175,6 +13195,7 @@
       "U"
      ],
      "classes": [
+      "V",
       "0",
       "9",
       "V",
@@ -13183,6 +13204,12 @@
      ],
      "segmentation": {
       "boites": [
+       [
+        13,
+        14,
+        24,
+        36
+       ],
        [
         55,
         17,
@@ -13215,6 +13242,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -14287,21 +14315,29 @@
       202.867
      ],
      "confiance": 0.736501,
-     "texte": "AJD",
-     "affichage": "AJD",
+     "texte": "BAJD",
+     "affichage": "BAJD",
      "type": "Latine",
      "classes_toutes": [
+      "B",
       "ar_H",
       "J",
       "D"
      ],
      "classes": [
+      "B",
       "A",
       "J",
       "D"
      ],
      "segmentation": {
       "boites": [
+       [
+        71,
+        37,
+        33,
+        49
+       ],
        [
         114,
         53,
@@ -14322,6 +14358,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0
@@ -14365,18 +14402,20 @@
       213.196
      ],
      "confiance": 0.811302,
-     "texte": "IIR",
-     "affichage": "IIR",
+     "texte": "IIRM",
+     "affichage": "IIRM",
      "type": "Latine",
      "classes_toutes": [
       "ar_A",
       "I",
-      "R"
+      "R",
+      "M"
      ],
      "classes": [
       "I",
       "I",
-      "R"
+      "R",
+      "M"
      ],
      "segmentation": {
       "boites": [
@@ -14397,9 +14436,16 @@
         43,
         11,
         31
+       ],
+       [
+        137,
+        48,
+        22,
+        25
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0
@@ -17047,10 +17093,11 @@
       221.41
      ],
      "confiance": 0.764623,
-     "texte": "F86486",
-     "affichage": "F86486",
+     "texte": "9F86486",
+     "affichage": "9F86486",
      "type": "Latine",
      "classes_toutes": [
+      "9",
       "F",
       "8",
       "6",
@@ -17059,6 +17106,7 @@
       "6"
      ],
      "classes": [
+      "9",
       "F",
       "8",
       "6",
@@ -17068,6 +17116,12 @@
      ],
      "segmentation": {
       "boites": [
+       [
+        22,
+        29,
+        25,
+        42
+       ],
        [
         57,
         27,
@@ -17106,6 +17160,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -20765,20 +20820,22 @@
       90.795
      ],
      "confiance": 0.522723,
-     "texte": "TI3F",
-     "affichage": "TI3F",
+     "texte": "TI3FW",
+     "affichage": "TI3FW",
      "type": "Latine",
      "classes_toutes": [
       "T",
       "I",
       "3",
-      "F"
+      "F",
+      "W"
      ],
      "classes": [
       "T",
       "I",
       "3",
-      "F"
+      "F",
+      "W"
      ],
      "segmentation": {
       "boites": [
@@ -20805,9 +20862,16 @@
         9,
         38,
         67
+       ],
+       [
+        156,
+        21,
+        46,
+        52
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -25962,8 +26026,8 @@
       157.575
      ],
      "confiance": 0.728675,
-     "texte": "E4IG6100",
-     "affichage": "E4IG6100",
+     "texte": "E4IG61008",
+     "affichage": "E4IG61008",
      "type": "Latine",
      "classes_toutes": [
       "E",
@@ -25973,7 +26037,8 @@
       "6",
       "1",
       "0",
-      "0"
+      "0",
+      "B"
      ],
      "classes": [
       "E",
@@ -25983,7 +26048,8 @@
       "6",
       "1",
       "0",
-      "0"
+      "0",
+      "8"
      ],
      "segmentation": {
       "boites": [
@@ -26034,9 +26100,16 @@
         32,
         22,
         39
+       ],
+       [
+        260,
+        32,
+        22,
+        37
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -27471,10 +27544,11 @@
       145.63
      ],
      "confiance": 0.605652,
-     "texte": "1F69259",
-     "affichage": "1F69259",
+     "texte": "51F69259",
+     "affichage": "51F69259",
      "type": "Latine",
      "classes_toutes": [
+      "5",
       "1",
       "F",
       "6",
@@ -27484,6 +27558,7 @@
       "9"
      ],
      "classes": [
+      "5",
       "1",
       "F",
       "6",
@@ -27494,6 +27569,12 @@
      ],
      "segmentation": {
       "boites": [
+       [
+        55,
+        45,
+        26,
+        34
+       ],
        [
         89,
         45,
@@ -27538,6 +27619,7 @@
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -27951,8 +28033,8 @@
       257.647
      ],
      "confiance": 0.789626,
-     "texte": "CH01ANOOO",
-     "affichage": "CH01ANOOO",
+     "texte": "CH01ANOO07",
+     "affichage": "CH01ANOO07",
      "type": "Latine",
      "classes_toutes": [
       "C",
@@ -27963,7 +28045,8 @@
       "N",
       "O",
       "O",
-      "0"
+      "0",
+      "7"
      ],
      "classes": [
       "C",
@@ -27974,7 +28057,8 @@
       "N",
       "O",
       "O",
-      "O"
+      "0",
+      "7"
      ],
      "segmentation": {
       "boites": [
@@ -28031,9 +28115,16 @@
         43,
         20,
         28
+       ],
+       [
+        278,
+        39,
+        16,
+        33
        ]
       ],
       "lignes": [
+       0,
        0,
        0,
        0,
@@ -31632,5 +31723,5 @@
    ]
   }
  ],
- "duree_mediane_ms_pc": 81.0
+ "duree_mediane_ms_pc": 81.6
 }

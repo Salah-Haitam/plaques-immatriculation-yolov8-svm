@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25 15:24:17",
- "decision": "S1 (seuil 2,5) et S2 activées ; S1-bis, S3, B et la rotation non retenues.",
+ "date": "2026-12-28 15:12:46",
+ "decision": "S1 (seuil 2,5) et S2 activées ; S1-bis, S3, B et la rotation non retenues. V2 (28/12/2026, après le test final, mesurée sur la validation) : bout_rangee activée ; le gel v1 (celui des tests) est archivé dans configuration_figee_v1.json.",
  "options_maroc": {
   "structure": true,
   "seuil_confiance_arabe": 2.5,
@@ -16,7 +16,8 @@
   "bande_vide": true,
   "recuperer_cadre": false,
   "fusion_casses": true,
-  "angle_bords": false
+  "angle_bords": false,
+  "bout_rangee": true
  },
  "reglages": {
   "IMG_SIZE": 320,
@@ -44,7 +45,7 @@
   "src/config.py": "dffd426b332133f555f8345a319dc4d0ed447f5fbbd001450daefd2aa64d4f57",
   "src/preprocessing.py": "ccb6ebe387dc251e2fbbdf7ee1f4cd4f8cf90696b6a734d8e2a1aa44e46dff30",
   "src/detection.py": "f9caa1ebda5004122571092a29cf5bae2b9f08e63112f3cc87089ac46d10c635",
-  "src/segmentation.py": "0a2029ebc95f6e87e9139a2543806d6878bc792510a38f063acdb3dd81c54733",
+  "src/segmentation.py": "cb581c2827afa5bd266f3cc9b9d94a613c90727bcf1610d672491e3bf3ceacdd",
   "src/features.py": "665f318264444d0ae4e3ad8ee4b90c9e4c98f90e7a5726cc002c0a4fd7d07c96",
   "src/classifier.py": "05a47228066dc3f8b7fb16d45db4c227f2cc6a035c67ca2a7e2df57208e2d15e",
   "src/recognition.py": "2d201d1771c9e03d4c1b6cb6691799092356f5bb3154906ff7f0dd43e68b8aa6",

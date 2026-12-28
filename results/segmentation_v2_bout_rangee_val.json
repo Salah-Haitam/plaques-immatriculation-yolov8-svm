@@ -1,0 +1,128 @@
+{
+ "quoi": "V2 de la segmentation : option bout_rangee (récupérer UN caractère collé au cadre au bout de la rangée), ajoutée le 28/12/2026 APRÈS l'évaluation finale unique.",
+ "mesure": "VALIDATION seulement (Hugging Face 1467 plaques, Maroc 60 photos). Le test n'est pas relancé : les scores de test (scores_finaux.json) restent ceux de la chaîne v1 (configuration_figee_v1.json).",
+ "origine": "Plaque réelle 54598 | أ | 6 photographiée avec le téléphone : le 6, collé au bord du bas du cadre, était jeté (« trop grand »).",
+ "avant_v1": {
+  "hf_val": {
+   "toutes": {
+    "plaques": 1467,
+    "exactes": 0.1984,
+    "exactes_sans_correction": 0.184,
+    "CER": 0.506,
+    "CER_sans_correction": 0.5068,
+    "causes": {
+     "correcte": 291,
+     "mauvaise segmentation": 733,
+     "caractère mal lu": 315,
+     "trop petite (< 30 px)": 31,
+     "non détectée": 97
+    }
+   },
+   "format vietnamien, 1 ligne": {
+    "plaques": 570,
+    "exactes": 0.4544,
+    "exactes_sans_correction": 0.4246,
+    "CER": 0.1514,
+    "CER_sans_correction": 0.1535,
+    "causes": {
+     "correcte": 259,
+     "caractère mal lu": 145,
+     "mauvaise segmentation": 162,
+     "non détectée": 4
+    }
+   }
+  },
+  "maroc_val": {
+   "photos_exactes": 0.1667,
+   "uniques": {
+    "plaques_uniques": 35,
+    "photos_par_plaque_max": 5,
+    "exactes": 0.1752,
+    "CER": 0.4941
+   },
+   "causes": {
+    "correcte": 10,
+    "caractère mal lu": 17,
+    "mauvaise segmentation": 33
+   },
+   "CER": 0.5126
+  }
+ },
+ "apres_v2": {
+  "hf_val": {
+   "toutes": {
+    "plaques": 1467,
+    "exactes": 0.2052,
+    "exactes_sans_correction": 0.1902,
+    "CER": 0.5039,
+    "CER_sans_correction": 0.5049,
+    "causes": {
+     "correcte": 301,
+     "mauvaise segmentation": 710,
+     "caractère mal lu": 328,
+     "trop petite (< 30 px)": 31,
+     "non détectée": 97
+    }
+   },
+   "format vietnamien, 1 ligne": {
+    "plaques": 570,
+    "exactes": 0.4667,
+    "exactes_sans_correction": 0.4368,
+    "CER": 0.1487,
+    "CER_sans_correction": 0.1507,
+    "causes": {
+     "correcte": 266,
+     "caractère mal lu": 152,
+     "mauvaise segmentation": 148,
+     "non détectée": 4
+    }
+   }
+  },
+  "maroc_val": {
+   "photos_exactes": 0.1667,
+   "CER": 0.5103,
+   "uniques": {
+    "plaques_uniques": 35,
+    "photos_par_plaque_max": 5,
+    "exactes": 0.1752,
+    "CER": 0.4921
+   },
+   "causes": {
+    "correcte": 10,
+    "caractère mal lu": 17,
+    "mauvaise segmentation": 33
+   }
+  }
+ },
+ "plaque_par_plaque_hf_val": {
+  "textes_changes": 45,
+  "plaques_gagnees": 10,
+  "plaques_perdues": 0,
+  "gagnees": [
+   "1F69259→51F69259",
+   "1F88270→51F88270",
+   "1G20536→51G20536",
+   "51F7890→51F78904",
+   "1F64665→51F64665",
+   "6642→06642",
+   "1A72078→51A72078",
+   "1G37307→SIG37307",
+   "1F22029→51F22029",
+   "1F04275→51F04275"
+  ]
+ },
+ "plaque_par_plaque_maroc_val": {
+  "textes_changes": 1,
+  "plaques_gagnees": 0,
+  "plaques_perdues": 0,
+  "detail": "ma_20200614_161359_contrast.jpg : 464A7 → 4464A7 (vrai 46464A7), toujours fausse"
+ },
+ "parite_telephone_v1_2": {
+  "telephone": "Galaxy A35 (SM-A356E)",
+  "lot": "214 images de validation",
+  "texte_identique_pc_avec_ipp": "180 / 225",
+  "texte_identique_pc_sans_ipp": "224 / 225",
+  "plaques_justes_pc_telephone": "27 / 144 et 28 / 144",
+  "fichiers": "mobile/parite/"
+ }
+}

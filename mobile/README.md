@@ -81,6 +81,8 @@ Le lot contient **214 images de validation**, aucune image de test :
 
 Le PC lit ces images avec la chaîne figée (`mobile/parite/references_pc.json`). Le téléphone relit exactement les mêmes octets dans un test instrumenté (`PariteTest.kt`).
 
+**Version 1.2 (gel v2 du 28/12/2026, README principal section 8.10).** La segmentation récupère un caractère collé au cadre au bout de la rangée (option `bout_rangee`, `recupererBoutRangee` dans `Segmentation.kt`). La parité a été refaite sur le **Galaxy A35** avec le même lot ; les fichiers de `mobile/parite/` sont ceux de la v1.2. Résultat : **même accord PC / téléphone qu'en v1.0** (texte identique 180 / 225 avec IPP, **224 / 225** sans IPP, le même seul écart dû à CLAHE), et plaques justes **27 / 144 sur le PC, 28 / 144 sur le téléphone** (`hf_val_762`, juste sur le téléphone seulement, comme avant). Les tableaux ci-dessous sont ceux de la v1.0 (Galaxy A52).
+
 | Contrôle | PC (chaîne figée) / téléphone | PC sans Intel IPP / téléphone |
 |---|---|---|
 | Images reçues identiques (SHA-256) | 214 / 214 | 214 / 214 |
