@@ -29,9 +29,3 @@
 - Dashboard Streamlit : `app/app.py` (local avec `lancer_dashboard.bat`, ou `docker compose up`).
 - Application Android PlaqueScan : `mobile/` ; le fichier `PlaqueScan.apk` est dans la Release GitHub.
 - Documents : `README.md`, `RESUME.md`, `REPARTITION.md`.
-
-## Outils
-
-Développement réalisé avec l'assistance de Claude Code (Anthropic). Les choix de
-méthode, les décisions à chaque phase, les annotations et la vérification des
-résultats ont été faits par le binôme.
